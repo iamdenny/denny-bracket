@@ -249,3 +249,29 @@ export function csv(rows) {
       .join("\r\n")
   );
 }
+
+// Lines for the shareable result-card image. Labels are passed in so this
+// stays language-agnostic and testable.
+export function cardLines({ names, mode, rounds, labels }) {
+  const lines = [];
+  if (mode === "league") {
+    lines.push(labels.standings);
+    standings(names, rounds).forEach((r, i) => {
+      lines.push(`${i + 1}. ${r.name} — ${r.pts}${labels.points} (${r.w}${labels.wins} · ${r.p}${labels.played} · ${r.pf - r.pa >= 0 ? "+" : ""}${r.pf - r.pa})`);
+    });
+    return lines;
+  }
+  rounds.forEach((round, r) => {
+    lines.push(`${labels.round} ${r + 1}`);
+    for (const m of round) {
+      const a = m.a === null ? labels.bye : names[m.a];
+      const b = m.b === null ? labels.bye : names[m.b];
+      const score = Number.isInteger(m.sa) && Number.isInteger(m.sb) ? `  ${m.sa} : ${m.sb}` : "";
+      lines.push(`  ${a} vs ${b}${score}`);
+    }
+  });
+  const last = rounds.at(-1);
+  if (last?.length === 1 && last[0].winner !== null && last[0].winner !== undefined)
+    lines.push(`🏆 ${labels.champion}: ${names[last[0].winner]}`);
+  return lines;
+}

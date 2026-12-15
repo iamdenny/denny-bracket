@@ -6,6 +6,7 @@ import {
   elimination,
   advance,
   standings,
+  cardLines,
   escape,
   csv,
 } from "./core.js";
@@ -46,7 +47,7 @@ function create() {
     mode = nextMode;
     rounds = mode === "league" ? roundRobin(names) : elimination(names);
     render();
-    track("create_tournament");
+    track("create_tournament", { mode: mode === "league" ? "league" : "tournament", participants_count: names.length });
     status(t("generate"));
   } catch {
     status(t("bracketInvalid"));
@@ -197,6 +198,53 @@ $("download").onclick = () =>
       ),
     ]),
   );
+$("download-card").onclick = () => {
+  const lines = cardLines({
+    names, mode, rounds,
+    labels: {
+      standings: t("standings"), points: " " + t("points"), wins: " " + t("wins"),
+      played: " " + t("played"), round: t("round"), bye: t("bye"), champion: t("champion"),
+    },
+  });
+  const scale = 2, width = 1080, pad = 64, lineHeight = 52;
+  const height = pad * 2 + 120 + lines.length * lineHeight + 72;
+  const canvas = document.createElement("canvas");
+  canvas.width = width * scale;
+  canvas.height = height * scale;
+  const ctx = canvas.getContext("2d");
+  ctx.scale(scale, scale);
+  ctx.fillStyle = "#faf7ef";
+  ctx.fillRect(0, 0, width, height);
+  ctx.fillStyle = "#754bce";
+  ctx.fillRect(0, 0, width, 14);
+  ctx.fillStyle = "#292a25";
+  ctx.font = "700 52px sans-serif";
+  ctx.fillText(mode === "league" ? t("league") : t("knockout"), pad, pad + 56);
+  ctx.font = "400 34px sans-serif";
+  lines.forEach((line, i) => {
+    const heading = !line.startsWith(" ") && !/^\d+\./.test(line);
+    ctx.font = heading ? "700 38px sans-serif" : "400 34px sans-serif";
+    ctx.fillStyle = heading ? "#754bce" : "#292a25";
+    let text = line;
+    while (ctx.measureText(text).width > width - pad * 2 && text.length > 4)
+      text = text.slice(0, -2);
+    if (text !== line) text += "…";
+    ctx.fillText(text, pad, pad + 120 + (i + 1) * lineHeight);
+  });
+  ctx.fillStyle = "#66685e";
+  ctx.font = "400 30px sans-serif";
+  ctx.fillText("bracket.iamdenny.com", pad, height - pad + 8);
+  canvas.toBlob((blob) => {
+    if (!blob) return;
+    const url = URL.createObjectURL(blob), a = document.createElement("a");
+    a.href = url;
+    a.download = "denny-bracket-card.png";
+    a.click();
+    setTimeout(() => URL.revokeObjectURL(url), 1000);
+    track("download_card");
+    status(t("cardSaved"));
+  }, "image/png");
+};
 wireStorage(state, restore);
 const shared = readShared();
 if (shared) restore(shared);

@@ -158,3 +158,17 @@ test("league state accepts preset sizes up to 35 and rejects 36", () => {
   const names36 = Array.from({ length: 36 }, (_, i) => "참가자 " + (i + 1));
   assert.throws(() => safeState("bracket", { v: 1, kind: "bracket", mode: "league", names: names36 }));
 });
+test("result card lines cover league standings and knockout champion", async () => {
+  const { cardLines, roundRobin, elimination } = await import("../src/core.js");
+  const labels = { standings: "순위표", points: " 승점", wins: " 승", played: " 경기", round: "라운드", bye: "부전승", champion: "우승" };
+  const names = ["가", "나", "다"];
+  const league = roundRobin(names);
+  league[0][0].sa = 3; league[0][0].sb = 1;
+  const lines = cardLines({ names, mode: "league", rounds: league, labels });
+  assert.equal(lines[0], "순위표");
+  assert.match(lines[1], /^1\. .+ — 3 승점 \(1 승 · 1 경기 · \+2\)$/);
+  const ko = elimination(["가", "나"]);
+  ko[0][0].sa = 2; ko[0][0].sb = 0; ko[0][0].winner = ko[0][0].a;
+  const koLines = cardLines({ names: ["가", "나"], mode: "knockout", rounds: ko, labels });
+  assert.deepEqual(koLines, ["라운드 1", "  가 vs 나  2 : 0", "🏆 우승: 가"]);
+});

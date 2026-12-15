@@ -373,6 +373,8 @@ const rows = {
   points: ["Points", "승점", "勝点", "Puntos"],
   diff: ["Difference", "득실차", "得失点差", "Diferencia"],
   champion: ["Champion", "우승", "優勝", "Campeón"],
+  downloadCard: ["Download result card (PNG)", "결과 카드 이미지 다운로드", "結果カード画像をダウンロード", "Descargar tarjeta de resultados (PNG)"],
+  cardSaved: ["Result card image downloaded.", "결과 카드 이미지를 다운로드했어요.", "結果カード画像をダウンロードしました。", "Tarjeta de resultados descargada."],
   result: ["Save result", "결과 저장", "結果を保存", "Guardar resultado"],
   locked: ["Earlier rounds lock after advancing. Undo returns to an earlier round during this visit.", "다음 라운드로 진행하면 이전 결과는 잠깁니다. 실행 취소로 이전 라운드에 돌아가 수정할 수 있습니다.", "次のラウンドに進むと前の結果は固定されます。このページでは「元に戻す」で前のラウンドに戻れます。", "Al avanzar se bloquean las rondas anteriores. Usa Deshacer para volver durante esta visita."],
   leagueRules: [

@@ -58,19 +58,40 @@ const events = new Set([
   "print_result",
   "select_preset",
   "select_discovery",
+  "shared_link_open",
+  "download_card",
 ]);
-window.dennyTrack = (event) => {
-  if (valid && loaded && choice === "granted" && events.has(event))
-    send("event", event, {
-      tool: config.kind,
-      language: config.lang,
-      page_location: location.origin + location.pathname,
-    });
+window.dennyTrack = (event, extra = {}) => {
+  if (!(valid && loaded && choice === "granted" && events.has(event))) return;
+  const params = {
+    tool: config.kind,
+    language: config.lang,
+    page_location: location.origin + location.pathname,
+  };
+  // Only aggregate values leave the browser: format and participant count.
+  if (event === "create_tournament") {
+    if (["tournament", "league"].includes(extra.mode)) params.mode = extra.mode;
+    if (Number.isInteger(extra.participants_count) &&
+        extra.participants_count >= 2 && extra.participants_count <= 64)
+      params.participants_count = extra.participants_count;
+  }
+  if (event === "shared_link_open") params.has_shared_hash = true;
+  send("event", event, params);
 };
+// Shared-link arrivals are counted by hash presence only; the encoded
+// state in the hash is never sent.
+let sharedLinkCounted = false;
+function countSharedLink() {
+  if (sharedLinkCounted || !location.hash.startsWith("#s=")) return;
+  if (!(valid && loaded && choice === "granted")) return;
+  sharedLinkCounted = true;
+  window.dennyTrack("shared_link_open");
+}
 window.addEventListener("denny-consent-changed", (event) => {
   const previous = choice;
   choice = event.detail.analytics ? "granted" : "denied";
   apply();
+  countSharedLink();
   if (loaded && previous === "granted" && choice !== "granted") {
     send("consent", "update", {
       analytics_storage: "denied",
@@ -81,5 +102,6 @@ window.addEventListener("denny-consent-changed", (event) => {
   }
 });
 apply();
+countSharedLink();
 
 document.addEventListener("click",event=>{if(event.target.closest("[data-discovery-link]")) window.dennyTrack("select_discovery");});
