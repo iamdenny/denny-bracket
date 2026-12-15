@@ -38,7 +38,7 @@ function create() {
       nextMode = $("format").value;
     if (
       new Set(parsed).size !== parsed.length ||
-      (nextMode === "league" && parsed.length > 20)
+      (nextMode === "league" && parsed.length > 35)
     )
       throw Error();
     undoHistory.push(snapshot());

@@ -187,7 +187,7 @@ export function safeState(kind, s) {
     if (
       !["knockout", "league"].includes(s.mode) ||
       new Set(s.names).size !== s.names.length ||
-      (s.mode === "league" && s.names.length > 20)
+      (s.mode === "league" && s.names.length > 35)
     )
       throw Error("state");
     out.mode = s.mode;

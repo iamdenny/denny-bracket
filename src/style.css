@@ -1254,3 +1254,8 @@ caption {
 .privacy-actions [data-consent-customize] {
   grid-column: 1 / -1;
 }
+
+.site-footer { flex-wrap: wrap; }
+.sister-sites { flex-basis: 100%; display: flex; flex-wrap: wrap; gap: 8px 18px; align-items: center; }
+.sister-sites span { font-weight: 700; }
+.sister-sites a { display: inline-flex; align-items: center; min-height: 44px; }

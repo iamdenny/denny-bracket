@@ -36,7 +36,7 @@ test("shuffle preserves entries and groups stay balanced", () => {
   assert.throws(() => groups(a, 0));
 });
 test("round robin pairs occur exactly once with no double booking", () => {
-  for (let n = 2; n <= 20; n++) {
+  for (let n = 2; n <= 35; n++) {
     const rounds = roundRobin(Array.from({ length: n }, (_, i) => "" + i)),
       pairs = new Set();
     for (const round of rounds) {
@@ -146,4 +146,15 @@ test("CSV neutralizes spreadsheet formulas and quotes", () => {
   assert(csv([['=HYPERLINK("x")']]).includes("'=HYPERLINK"));
   assert.throws(() => entries("only one"));
   assert.throws(() => entries("a\n" + "b".repeat(61)));
+});
+
+test("league state accepts preset sizes up to 35 and rejects 36", () => {
+  for (const n of [28, 35]) {
+    const names = Array.from({ length: n }, (_, i) => "참가자 " + (i + 1));
+    const state = safeState("bracket", { v: 1, kind: "bracket", mode: "league", names });
+    assert.equal(state.rounds.flat().length, (n * (n - 1)) / 2);
+    assert.equal(standings(names, state.rounds).length, n);
+  }
+  const names36 = Array.from({ length: 36 }, (_, i) => "참가자 " + (i + 1));
+  assert.throws(() => safeState("bracket", { v: 1, kind: "bracket", mode: "league", names: names36 }));
 });

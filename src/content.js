@@ -125,7 +125,7 @@ export const sites = {
     ],
     description: [
       "Build a free tournament bracket or round-robin schedule. Record scores, follow standings, and share a printable snapshot with your group.",
-      "무료 토너먼트 대진표와 풀리그 일정표. 점수를 기록하고 순위를 확인하며, 모임에 인쇄 가능한 대진표를 공유하세요.",
+      "무료 토너먼트 대진표·풀리그 일정표 만들기. 점수를 기록하고 순위를 확인하며, 모임에 인쇄 가능한 대진표를 공유하세요.",
       "無料トーナメント表と総当たり日程。スコアを記録して順位を確認し、印刷できる状態を仲間と共有。",
       "Crea cuadros de torneo y calendarios de liga gratis. Registra resultados, consulta la clasificación y comparte una versión imprimible.",
     ],
@@ -146,10 +146,10 @@ export const sites = {
     ],
     stepBody: [
       [
-        "Enter unique names. Elimination supports 2–64 participants; round robin supports 2–20.",
-        "서로 다른 이름을 입력하세요. 토너먼트는 2~64명, 풀리그는 2~20명을 지원합니다.",
-        "重複しない名前を入力。トーナメントは2～64名、総当たりは2～20名に対応。",
-        "Introduce nombres únicos: 2–64 en eliminación directa o 2–20 en todos contra todos.",
+        "Enter unique names. Elimination supports 2–64 participants; round robin supports 2–35.",
+        "서로 다른 이름을 입력하세요. 토너먼트는 2~64명, 풀리그는 2~35명을 지원합니다.",
+        "重複しない名前を入力。トーナメントは2～64名、総当たりは2～35名に対応。",
+        "Introduce nombres únicos: 2–64 en eliminación directa o 2–35 en todos contra todos.",
       ],
       [
         "Keep input order for seeding or shuffle. Elimination gives byes to the highest seeds when needed; leagues give everyone one match against each opponent.",
