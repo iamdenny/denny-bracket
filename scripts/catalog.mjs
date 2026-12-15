@@ -13013,10 +13013,10 @@ export const expandedPresets = {
         "9 participantes, 36 partidos y 9 rondas. Cada pareja se enfrenta una vez."
       ],
       "guide": [
-        "With one playing area and a 15-minute slot per match, allow 540 minutes of playing slots, before breaks. Run independent matches in a round at the same time only if enough playing areas are available. Odd participant counts leave one player resting each round.",
-        "경기장 한 곳에서 경기당 15분을 배정하면 휴식 제외 540분이 필요합니다. 경기장이 충분할 때 같은 라운드의 경기를 동시에 진행하세요. 홀수 인원이면 라운드마다 한 명이 쉽니다.",
-        "1会場で1試合15分なら、休憩を除いて540分の枠が必要です。会場が足りる場合は同じラウンドの試合を同時進行できます。奇数人数では毎回1人が休みます。",
-        "Con una zona de juego y turnos de 15 minutos por partido, reserva 540 minutos sin descansos. Juega partidos de la misma ronda a la vez solo si hay zonas suficientes. Con un número impar, una persona descansa cada ronda."
+        "That is too many matches for one day: run one round per weekly session (9 weeks), or split each round across parallel courts or tables. Odd participant counts leave one player resting each round.",
+        "하루에 끝낼 경기 수가 아니므로 라운드당 주 1회씩 9주 리그로 운영하거나, 여러 코트·탁구대에 나누어 진행하세요. 홀수 인원이면 라운드마다 한 명이 쉽니다.",
+        "1日で終える試合数ではないため、週1ラウンドで9週間のリーグにするか、複数のコートや台に分けて運営してください。奇数人数では毎回1人が休みます。",
+        "Son demasiados partidos para un día: juega una ronda por semana durante 9 semanas o reparte cada ronda entre varias pistas o mesas. Con un número impar, una persona descansa cada ronda."
       ],
       "count": 9,
       "mode": "league"
@@ -13036,10 +13036,10 @@ export const expandedPresets = {
         "10 participantes, 45 partidos y 9 rondas. Cada pareja se enfrenta una vez."
       ],
       "guide": [
-        "With one playing area and a 15-minute slot per match, allow 675 minutes of playing slots, before breaks. Run independent matches in a round at the same time only if enough playing areas are available. Odd participant counts leave one player resting each round.",
-        "경기장 한 곳에서 경기당 15분을 배정하면 휴식 제외 675분이 필요합니다. 경기장이 충분할 때 같은 라운드의 경기를 동시에 진행하세요. 홀수 인원이면 라운드마다 한 명이 쉽니다.",
-        "1会場で1試合15分なら、休憩を除いて675分の枠が必要です。会場が足りる場合は同じラウンドの試合を同時進行できます。奇数人数では毎回1人が休みます。",
-        "Con una zona de juego y turnos de 15 minutos por partido, reserva 675 minutos sin descansos. Juega partidos de la misma ronda a la vez solo si hay zonas suficientes. Con un número impar, una persona descansa cada ronda."
+        "That is too many matches for one day: run one round per weekly session (9 weeks), or split each round across parallel courts or tables. Odd participant counts leave one player resting each round.",
+        "하루에 끝낼 경기 수가 아니므로 라운드당 주 1회씩 9주 리그로 운영하거나, 여러 코트·탁구대에 나누어 진행하세요. 홀수 인원이면 라운드마다 한 명이 쉽니다.",
+        "1日で終える試合数ではないため、週1ラウンドで9週間のリーグにするか、複数のコートや台に分けて運営してください。奇数人数では毎回1人が休みます。",
+        "Son demasiados partidos para un día: juega una ronda por semana durante 9 semanas o reparte cada ronda entre varias pistas o mesas. Con un número impar, una persona descansa cada ronda."
       ],
       "count": 10,
       "mode": "league"
@@ -13059,10 +13059,10 @@ export const expandedPresets = {
         "11 participantes, 55 partidos y 11 rondas. Cada pareja se enfrenta una vez."
       ],
       "guide": [
-        "With one playing area and a 15-minute slot per match, allow 825 minutes of playing slots, before breaks. Run independent matches in a round at the same time only if enough playing areas are available. Odd participant counts leave one player resting each round.",
-        "경기장 한 곳에서 경기당 15분을 배정하면 휴식 제외 825분이 필요합니다. 경기장이 충분할 때 같은 라운드의 경기를 동시에 진행하세요. 홀수 인원이면 라운드마다 한 명이 쉽니다.",
-        "1会場で1試合15分なら、休憩を除いて825分の枠が必要です。会場が足りる場合は同じラウンドの試合を同時進行できます。奇数人数では毎回1人が休みます。",
-        "Con una zona de juego y turnos de 15 minutos por partido, reserva 825 minutos sin descansos. Juega partidos de la misma ronda a la vez solo si hay zonas suficientes. Con un número impar, una persona descansa cada ronda."
+        "That is too many matches for one day: run one round per weekly session (11 weeks), or split each round across parallel courts or tables. Odd participant counts leave one player resting each round.",
+        "하루에 끝낼 경기 수가 아니므로 라운드당 주 1회씩 11주 리그로 운영하거나, 여러 코트·탁구대에 나누어 진행하세요. 홀수 인원이면 라운드마다 한 명이 쉽니다.",
+        "1日で終える試合数ではないため、週1ラウンドで11週間のリーグにするか、複数のコートや台に分けて運営してください。奇数人数では毎回1人が休みます。",
+        "Son demasiados partidos para un día: juega una ronda por semana durante 11 semanas o reparte cada ronda entre varias pistas o mesas. Con un número impar, una persona descansa cada ronda."
       ],
       "count": 11,
       "mode": "league"
@@ -13082,10 +13082,10 @@ export const expandedPresets = {
         "12 participantes, 66 partidos y 11 rondas. Cada pareja se enfrenta una vez."
       ],
       "guide": [
-        "With one playing area and a 15-minute slot per match, allow 990 minutes of playing slots, before breaks. Run independent matches in a round at the same time only if enough playing areas are available. Odd participant counts leave one player resting each round.",
-        "경기장 한 곳에서 경기당 15분을 배정하면 휴식 제외 990분이 필요합니다. 경기장이 충분할 때 같은 라운드의 경기를 동시에 진행하세요. 홀수 인원이면 라운드마다 한 명이 쉽니다.",
-        "1会場で1試合15分なら、休憩を除いて990分の枠が必要です。会場が足りる場合は同じラウンドの試合を同時進行できます。奇数人数では毎回1人が休みます。",
-        "Con una zona de juego y turnos de 15 minutos por partido, reserva 990 minutos sin descansos. Juega partidos de la misma ronda a la vez solo si hay zonas suficientes. Con un número impar, una persona descansa cada ronda."
+        "That is too many matches for one day: run one round per weekly session (11 weeks), or split each round across parallel courts or tables. Odd participant counts leave one player resting each round.",
+        "하루에 끝낼 경기 수가 아니므로 라운드당 주 1회씩 11주 리그로 운영하거나, 여러 코트·탁구대에 나누어 진행하세요. 홀수 인원이면 라운드마다 한 명이 쉽니다.",
+        "1日で終える試合数ではないため、週1ラウンドで11週間のリーグにするか、複数のコートや台に分けて運営してください。奇数人数では毎回1人が休みます。",
+        "Son demasiados partidos para un día: juega una ronda por semana durante 11 semanas o reparte cada ronda entre varias pistas o mesas. Con un número impar, una persona descansa cada ronda."
       ],
       "count": 12,
       "mode": "league"
@@ -13105,10 +13105,10 @@ export const expandedPresets = {
         "13 participantes, 78 partidos y 13 rondas. Cada pareja se enfrenta una vez."
       ],
       "guide": [
-        "With one playing area and a 15-minute slot per match, allow 1170 minutes of playing slots, before breaks. Run independent matches in a round at the same time only if enough playing areas are available. Odd participant counts leave one player resting each round.",
-        "경기장 한 곳에서 경기당 15분을 배정하면 휴식 제외 1170분이 필요합니다. 경기장이 충분할 때 같은 라운드의 경기를 동시에 진행하세요. 홀수 인원이면 라운드마다 한 명이 쉽니다.",
-        "1会場で1試合15分なら、休憩を除いて1170分の枠が必要です。会場が足りる場合は同じラウンドの試合を同時進行できます。奇数人数では毎回1人が休みます。",
-        "Con una zona de juego y turnos de 15 minutos por partido, reserva 1170 minutos sin descansos. Juega partidos de la misma ronda a la vez solo si hay zonas suficientes. Con un número impar, una persona descansa cada ronda."
+        "That is too many matches for one day: run one round per weekly session (13 weeks), or split each round across parallel courts or tables. Odd participant counts leave one player resting each round.",
+        "하루에 끝낼 경기 수가 아니므로 라운드당 주 1회씩 13주 리그로 운영하거나, 여러 코트·탁구대에 나누어 진행하세요. 홀수 인원이면 라운드마다 한 명이 쉽니다.",
+        "1日で終える試合数ではないため、週1ラウンドで13週間のリーグにするか、複数のコートや台に分けて運営してください。奇数人数では毎回1人が休みます。",
+        "Son demasiados partidos para un día: juega una ronda por semana durante 13 semanas o reparte cada ronda entre varias pistas o mesas. Con un número impar, una persona descansa cada ronda."
       ],
       "count": 13,
       "mode": "league"
@@ -13128,10 +13128,10 @@ export const expandedPresets = {
         "14 participantes, 91 partidos y 13 rondas. Cada pareja se enfrenta una vez."
       ],
       "guide": [
-        "With one playing area and a 15-minute slot per match, allow 1365 minutes of playing slots, before breaks. Run independent matches in a round at the same time only if enough playing areas are available. Odd participant counts leave one player resting each round.",
-        "경기장 한 곳에서 경기당 15분을 배정하면 휴식 제외 1365분이 필요합니다. 경기장이 충분할 때 같은 라운드의 경기를 동시에 진행하세요. 홀수 인원이면 라운드마다 한 명이 쉽니다.",
-        "1会場で1試合15分なら、休憩を除いて1365分の枠が必要です。会場が足りる場合は同じラウンドの試合を同時進行できます。奇数人数では毎回1人が休みます。",
-        "Con una zona de juego y turnos de 15 minutos por partido, reserva 1365 minutos sin descansos. Juega partidos de la misma ronda a la vez solo si hay zonas suficientes. Con un número impar, una persona descansa cada ronda."
+        "That is too many matches for one day: run one round per weekly session (13 weeks), or split each round across parallel courts or tables. Odd participant counts leave one player resting each round.",
+        "하루에 끝낼 경기 수가 아니므로 라운드당 주 1회씩 13주 리그로 운영하거나, 여러 코트·탁구대에 나누어 진행하세요. 홀수 인원이면 라운드마다 한 명이 쉽니다.",
+        "1日で終える試合数ではないため、週1ラウンドで13週間のリーグにするか、複数のコートや台に分けて運営してください。奇数人数では毎回1人が休みます。",
+        "Son demasiados partidos para un día: juega una ronda por semana durante 13 semanas o reparte cada ronda entre varias pistas o mesas. Con un número impar, una persona descansa cada ronda."
       ],
       "count": 14,
       "mode": "league"
@@ -13151,10 +13151,10 @@ export const expandedPresets = {
         "15 participantes, 105 partidos y 15 rondas. Cada pareja se enfrenta una vez."
       ],
       "guide": [
-        "With one playing area and a 15-minute slot per match, allow 1575 minutes of playing slots, before breaks. Run independent matches in a round at the same time only if enough playing areas are available. Odd participant counts leave one player resting each round.",
-        "경기장 한 곳에서 경기당 15분을 배정하면 휴식 제외 1575분이 필요합니다. 경기장이 충분할 때 같은 라운드의 경기를 동시에 진행하세요. 홀수 인원이면 라운드마다 한 명이 쉽니다.",
-        "1会場で1試合15分なら、休憩を除いて1575分の枠が必要です。会場が足りる場合は同じラウンドの試合を同時進行できます。奇数人数では毎回1人が休みます。",
-        "Con una zona de juego y turnos de 15 minutos por partido, reserva 1575 minutos sin descansos. Juega partidos de la misma ronda a la vez solo si hay zonas suficientes. Con un número impar, una persona descansa cada ronda."
+        "That is too many matches for one day: run one round per weekly session (15 weeks), or split each round across parallel courts or tables. Odd participant counts leave one player resting each round.",
+        "하루에 끝낼 경기 수가 아니므로 라운드당 주 1회씩 15주 리그로 운영하거나, 여러 코트·탁구대에 나누어 진행하세요. 홀수 인원이면 라운드마다 한 명이 쉽니다.",
+        "1日で終える試合数ではないため、週1ラウンドで15週間のリーグにするか、複数のコートや台に分けて運営してください。奇数人数では毎回1人が休みます。",
+        "Son demasiados partidos para un día: juega una ronda por semana durante 15 semanas o reparte cada ronda entre varias pistas o mesas. Con un número impar, una persona descansa cada ronda."
       ],
       "count": 15,
       "mode": "league"
@@ -13174,10 +13174,10 @@ export const expandedPresets = {
         "16 participantes, 120 partidos y 15 rondas. Cada pareja se enfrenta una vez."
       ],
       "guide": [
-        "With one playing area and a 15-minute slot per match, allow 1800 minutes of playing slots, before breaks. Run independent matches in a round at the same time only if enough playing areas are available. Odd participant counts leave one player resting each round.",
-        "경기장 한 곳에서 경기당 15분을 배정하면 휴식 제외 1800분이 필요합니다. 경기장이 충분할 때 같은 라운드의 경기를 동시에 진행하세요. 홀수 인원이면 라운드마다 한 명이 쉽니다.",
-        "1会場で1試合15分なら、休憩を除いて1800分の枠が必要です。会場が足りる場合は同じラウンドの試合を同時進行できます。奇数人数では毎回1人が休みます。",
-        "Con una zona de juego y turnos de 15 minutos por partido, reserva 1800 minutos sin descansos. Juega partidos de la misma ronda a la vez solo si hay zonas suficientes. Con un número impar, una persona descansa cada ronda."
+        "That is too many matches for one day: run one round per weekly session (15 weeks), or split each round across parallel courts or tables. Odd participant counts leave one player resting each round.",
+        "하루에 끝낼 경기 수가 아니므로 라운드당 주 1회씩 15주 리그로 운영하거나, 여러 코트·탁구대에 나누어 진행하세요. 홀수 인원이면 라운드마다 한 명이 쉽니다.",
+        "1日で終える試合数ではないため、週1ラウンドで15週間のリーグにするか、複数のコートや台に分けて運営してください。奇数人数では毎回1人が休みます。",
+        "Son demasiados partidos para un día: juega una ronda por semana durante 15 semanas o reparte cada ronda entre varias pistas o mesas. Con un número impar, una persona descansa cada ronda."
       ],
       "count": 16,
       "mode": "league"
@@ -13197,10 +13197,10 @@ export const expandedPresets = {
         "17 participantes, 136 partidos y 17 rondas. Cada pareja se enfrenta una vez."
       ],
       "guide": [
-        "With one playing area and a 15-minute slot per match, allow 2040 minutes of playing slots, before breaks. Run independent matches in a round at the same time only if enough playing areas are available. Odd participant counts leave one player resting each round.",
-        "경기장 한 곳에서 경기당 15분을 배정하면 휴식 제외 2040분이 필요합니다. 경기장이 충분할 때 같은 라운드의 경기를 동시에 진행하세요. 홀수 인원이면 라운드마다 한 명이 쉽니다.",
-        "1会場で1試合15分なら、休憩を除いて2040分の枠が必要です。会場が足りる場合は同じラウンドの試合を同時進行できます。奇数人数では毎回1人が休みます。",
-        "Con una zona de juego y turnos de 15 minutos por partido, reserva 2040 minutos sin descansos. Juega partidos de la misma ronda a la vez solo si hay zonas suficientes. Con un número impar, una persona descansa cada ronda."
+        "That is too many matches for one day: run one round per weekly session (17 weeks), or split each round across parallel courts or tables. Odd participant counts leave one player resting each round.",
+        "하루에 끝낼 경기 수가 아니므로 라운드당 주 1회씩 17주 리그로 운영하거나, 여러 코트·탁구대에 나누어 진행하세요. 홀수 인원이면 라운드마다 한 명이 쉽니다.",
+        "1日で終える試合数ではないため、週1ラウンドで17週間のリーグにするか、複数のコートや台に分けて運営してください。奇数人数では毎回1人が休みます。",
+        "Son demasiados partidos para un día: juega una ronda por semana durante 17 semanas o reparte cada ronda entre varias pistas o mesas. Con un número impar, una persona descansa cada ronda."
       ],
       "count": 17,
       "mode": "league"
@@ -13220,10 +13220,10 @@ export const expandedPresets = {
         "18 participantes, 153 partidos y 17 rondas. Cada pareja se enfrenta una vez."
       ],
       "guide": [
-        "With one playing area and a 15-minute slot per match, allow 2295 minutes of playing slots, before breaks. Run independent matches in a round at the same time only if enough playing areas are available. Odd participant counts leave one player resting each round.",
-        "경기장 한 곳에서 경기당 15분을 배정하면 휴식 제외 2295분이 필요합니다. 경기장이 충분할 때 같은 라운드의 경기를 동시에 진행하세요. 홀수 인원이면 라운드마다 한 명이 쉽니다.",
-        "1会場で1試合15分なら、休憩を除いて2295分の枠が必要です。会場が足りる場合は同じラウンドの試合を同時進行できます。奇数人数では毎回1人が休みます。",
-        "Con una zona de juego y turnos de 15 minutos por partido, reserva 2295 minutos sin descansos. Juega partidos de la misma ronda a la vez solo si hay zonas suficientes. Con un número impar, una persona descansa cada ronda."
+        "That is too many matches for one day: run one round per weekly session (17 weeks), or split each round across parallel courts or tables. Odd participant counts leave one player resting each round.",
+        "하루에 끝낼 경기 수가 아니므로 라운드당 주 1회씩 17주 리그로 운영하거나, 여러 코트·탁구대에 나누어 진행하세요. 홀수 인원이면 라운드마다 한 명이 쉽니다.",
+        "1日で終える試合数ではないため、週1ラウンドで17週間のリーグにするか、複数のコートや台に分けて運営してください。奇数人数では毎回1人が休みます。",
+        "Son demasiados partidos para un día: juega una ronda por semana durante 17 semanas o reparte cada ronda entre varias pistas o mesas. Con un número impar, una persona descansa cada ronda."
       ],
       "count": 18,
       "mode": "league"
@@ -13243,10 +13243,10 @@ export const expandedPresets = {
         "19 participantes, 171 partidos y 19 rondas. Cada pareja se enfrenta una vez."
       ],
       "guide": [
-        "With one playing area and a 15-minute slot per match, allow 2565 minutes of playing slots, before breaks. Run independent matches in a round at the same time only if enough playing areas are available. Odd participant counts leave one player resting each round.",
-        "경기장 한 곳에서 경기당 15분을 배정하면 휴식 제외 2565분이 필요합니다. 경기장이 충분할 때 같은 라운드의 경기를 동시에 진행하세요. 홀수 인원이면 라운드마다 한 명이 쉽니다.",
-        "1会場で1試合15分なら、休憩を除いて2565分の枠が必要です。会場が足りる場合は同じラウンドの試合を同時進行できます。奇数人数では毎回1人が休みます。",
-        "Con una zona de juego y turnos de 15 minutos por partido, reserva 2565 minutos sin descansos. Juega partidos de la misma ronda a la vez solo si hay zonas suficientes. Con un número impar, una persona descansa cada ronda."
+        "That is too many matches for one day: run one round per weekly session (19 weeks), or split each round across parallel courts or tables. Odd participant counts leave one player resting each round.",
+        "하루에 끝낼 경기 수가 아니므로 라운드당 주 1회씩 19주 리그로 운영하거나, 여러 코트·탁구대에 나누어 진행하세요. 홀수 인원이면 라운드마다 한 명이 쉽니다.",
+        "1日で終える試合数ではないため、週1ラウンドで19週間のリーグにするか、複数のコートや台に分けて運営してください。奇数人数では毎回1人が休みます。",
+        "Son demasiados partidos para un día: juega una ronda por semana durante 19 semanas o reparte cada ronda entre varias pistas o mesas. Con un número impar, una persona descansa cada ronda."
       ],
       "count": 19,
       "mode": "league"
@@ -13335,10 +13335,10 @@ export const expandedPresets = {
         "33 partidos en 6 rondas. Introduce nombres y registra resultados."
       ],
       "guide": [
-        "33 matches across 6 rounds. Enter participant names and record results. The first round has 30 byes. At an illustrative 15 minutes per match on one court, allow 495 minutes before breaks. Parallel courts can shorten the schedule.",
-        "6라운드, 총 33경기입니다. 참가자 이름을 넣고 결과를 기록하세요. 첫 라운드 부전승은 30명입니다. 예시로 한 코트에서 경기당 15분을 잡으면 휴식 제외 495분이 필요합니다. 여러 코트로 나누어 운영하세요.",
-        "6ラウンド、合計33試合。参加者名を入力して結果を記録できます。 初戦の不戦勝は30人です。1面で1試合15分と仮定すると休憩を除いて495分。複数のコートに分けて運営できます。",
-        "33 partidos en 6 rondas. Introduce nombres y registra resultados. Hay 30 pases libres en la primera ronda. Con 15 minutos por partido en una pista, son 495 minutos sin pausas. Varias pistas reducen el tiempo."
+        "33 matches across 6 rounds. Enter participant names and record results. The first round has 30 byes. At an illustrative 15 minutes per match across four courts, allow about 150 minutes before breaks.",
+        "6라운드, 총 33경기입니다. 참가자 이름을 넣고 결과를 기록하세요. 첫 라운드 부전승은 30명입니다. 예시로 코트 4곳에서 경기당 15분을 잡으면 휴식 제외 약 150분이 필요합니다.",
+        "6ラウンド、合計33試合。参加者名を入力して結果を記録できます。 初戦の不戦勝は30人です。4面で1試合15分と仮定すると休憩を除いて約150分です。",
+        "33 partidos en 6 rondas. Introduce nombres y registra resultados. Hay 30 pases libres en la primera ronda. Con 15 minutos por partido en cuatro pistas, son unos 150 minutos sin pausas."
       ],
       "mode": "knockout",
       "count": 34
@@ -13358,10 +13358,10 @@ export const expandedPresets = {
         "34 partidos en 6 rondas. Introduce nombres y registra resultados."
       ],
       "guide": [
-        "34 matches across 6 rounds. Enter participant names and record results. The first round has 29 byes. At an illustrative 15 minutes per match on one court, allow 510 minutes before breaks. Parallel courts can shorten the schedule.",
-        "6라운드, 총 34경기입니다. 참가자 이름을 넣고 결과를 기록하세요. 첫 라운드 부전승은 29명입니다. 예시로 한 코트에서 경기당 15분을 잡으면 휴식 제외 510분이 필요합니다. 여러 코트로 나누어 운영하세요.",
-        "6ラウンド、合計34試合。参加者名を入力して結果を記録できます。 初戦の不戦勝は29人です。1面で1試合15分と仮定すると休憩を除いて510分。複数のコートに分けて運営できます。",
-        "34 partidos en 6 rondas. Introduce nombres y registra resultados. Hay 29 pases libres en la primera ronda. Con 15 minutos por partido en una pista, son 510 minutos sin pausas. Varias pistas reducen el tiempo."
+        "34 matches across 6 rounds. Enter participant names and record results. The first round has 29 byes. At an illustrative 15 minutes per match across four courts, allow about 150 minutes before breaks.",
+        "6라운드, 총 34경기입니다. 참가자 이름을 넣고 결과를 기록하세요. 첫 라운드 부전승은 29명입니다. 예시로 코트 4곳에서 경기당 15분을 잡으면 휴식 제외 약 150분이 필요합니다.",
+        "6ラウンド、合計34試合。参加者名を入力して結果を記録できます。 初戦の不戦勝は29人です。4面で1試合15分と仮定すると休憩を除いて約150分です。",
+        "34 partidos en 6 rondas. Introduce nombres y registra resultados. Hay 29 pases libres en la primera ronda. Con 15 minutos por partido en cuatro pistas, son unos 150 minutos sin pausas."
       ],
       "mode": "knockout",
       "count": 35
@@ -13381,10 +13381,10 @@ export const expandedPresets = {
         "35 partidos en 6 rondas. Introduce nombres y registra resultados."
       ],
       "guide": [
-        "35 matches across 6 rounds. Enter participant names and record results. The first round has 28 byes. At an illustrative 15 minutes per match on one court, allow 525 minutes before breaks. Parallel courts can shorten the schedule.",
-        "6라운드, 총 35경기입니다. 참가자 이름을 넣고 결과를 기록하세요. 첫 라운드 부전승은 28명입니다. 예시로 한 코트에서 경기당 15분을 잡으면 휴식 제외 525분이 필요합니다. 여러 코트로 나누어 운영하세요.",
-        "6ラウンド、合計35試合。参加者名を入力して結果を記録できます。 初戦の不戦勝は28人です。1面で1試合15分と仮定すると休憩を除いて525分。複数のコートに分けて運営できます。",
-        "35 partidos en 6 rondas. Introduce nombres y registra resultados. Hay 28 pases libres en la primera ronda. Con 15 minutos por partido en una pista, son 525 minutos sin pausas. Varias pistas reducen el tiempo."
+        "35 matches across 6 rounds. Enter participant names and record results. The first round has 28 byes. At an illustrative 15 minutes per match across four courts, allow about 150 minutes before breaks.",
+        "6라운드, 총 35경기입니다. 참가자 이름을 넣고 결과를 기록하세요. 첫 라운드 부전승은 28명입니다. 예시로 코트 4곳에서 경기당 15분을 잡으면 휴식 제외 약 150분이 필요합니다.",
+        "6ラウンド、合計35試合。参加者名を入力して結果を記録できます。 初戦の不戦勝は28人です。4面で1試合15分と仮定すると休憩を除いて約150分です。",
+        "35 partidos en 6 rondas. Introduce nombres y registra resultados. Hay 28 pases libres en la primera ronda. Con 15 minutos por partido en cuatro pistas, son unos 150 minutos sin pausas."
       ],
       "mode": "knockout",
       "count": 36
@@ -13404,10 +13404,10 @@ export const expandedPresets = {
         "36 partidos en 6 rondas. Introduce nombres y registra resultados."
       ],
       "guide": [
-        "36 matches across 6 rounds. Enter participant names and record results. The first round has 27 byes. At an illustrative 15 minutes per match on one court, allow 540 minutes before breaks. Parallel courts can shorten the schedule.",
-        "6라운드, 총 36경기입니다. 참가자 이름을 넣고 결과를 기록하세요. 첫 라운드 부전승은 27명입니다. 예시로 한 코트에서 경기당 15분을 잡으면 휴식 제외 540분이 필요합니다. 여러 코트로 나누어 운영하세요.",
-        "6ラウンド、合計36試合。参加者名を入力して結果を記録できます。 初戦の不戦勝は27人です。1面で1試合15分と仮定すると休憩を除いて540分。複数のコートに分けて運営できます。",
-        "36 partidos en 6 rondas. Introduce nombres y registra resultados. Hay 27 pases libres en la primera ronda. Con 15 minutos por partido en una pista, son 540 minutos sin pausas. Varias pistas reducen el tiempo."
+        "36 matches across 6 rounds. Enter participant names and record results. The first round has 27 byes. At an illustrative 15 minutes per match across four courts, allow about 165 minutes before breaks.",
+        "6라운드, 총 36경기입니다. 참가자 이름을 넣고 결과를 기록하세요. 첫 라운드 부전승은 27명입니다. 예시로 코트 4곳에서 경기당 15분을 잡으면 휴식 제외 약 165분이 필요합니다.",
+        "6ラウンド、合計36試合。参加者名を入力して結果を記録できます。 初戦の不戦勝は27人です。4面で1試合15分と仮定すると休憩を除いて約165分です。",
+        "36 partidos en 6 rondas. Introduce nombres y registra resultados. Hay 27 pases libres en la primera ronda. Con 15 minutos por partido en cuatro pistas, son unos 165 minutos sin pausas."
       ],
       "mode": "knockout",
       "count": 37
@@ -13427,10 +13427,10 @@ export const expandedPresets = {
         "37 partidos en 6 rondas. Introduce nombres y registra resultados."
       ],
       "guide": [
-        "37 matches across 6 rounds. Enter participant names and record results. The first round has 26 byes. At an illustrative 15 minutes per match on one court, allow 555 minutes before breaks. Parallel courts can shorten the schedule.",
-        "6라운드, 총 37경기입니다. 참가자 이름을 넣고 결과를 기록하세요. 첫 라운드 부전승은 26명입니다. 예시로 한 코트에서 경기당 15분을 잡으면 휴식 제외 555분이 필요합니다. 여러 코트로 나누어 운영하세요.",
-        "6ラウンド、合計37試合。参加者名を入力して結果を記録できます。 初戦の不戦勝は26人です。1面で1試合15分と仮定すると休憩を除いて555分。複数のコートに分けて運営できます。",
-        "37 partidos en 6 rondas. Introduce nombres y registra resultados. Hay 26 pases libres en la primera ronda. Con 15 minutos por partido en una pista, son 555 minutos sin pausas. Varias pistas reducen el tiempo."
+        "37 matches across 6 rounds. Enter participant names and record results. The first round has 26 byes. At an illustrative 15 minutes per match across four courts, allow about 165 minutes before breaks.",
+        "6라운드, 총 37경기입니다. 참가자 이름을 넣고 결과를 기록하세요. 첫 라운드 부전승은 26명입니다. 예시로 코트 4곳에서 경기당 15분을 잡으면 휴식 제외 약 165분이 필요합니다.",
+        "6ラウンド、合計37試合。参加者名を入力して結果を記録できます。 初戦の不戦勝は26人です。4面で1試合15分と仮定すると休憩を除いて約165分です。",
+        "37 partidos en 6 rondas. Introduce nombres y registra resultados. Hay 26 pases libres en la primera ronda. Con 15 minutos por partido en cuatro pistas, son unos 165 minutos sin pausas."
       ],
       "mode": "knockout",
       "count": 38
@@ -13450,10 +13450,10 @@ export const expandedPresets = {
         "38 partidos en 6 rondas. Introduce nombres y registra resultados."
       ],
       "guide": [
-        "38 matches across 6 rounds. Enter participant names and record results. The first round has 25 byes. At an illustrative 15 minutes per match on one court, allow 570 minutes before breaks. Parallel courts can shorten the schedule.",
-        "6라운드, 총 38경기입니다. 참가자 이름을 넣고 결과를 기록하세요. 첫 라운드 부전승은 25명입니다. 예시로 한 코트에서 경기당 15분을 잡으면 휴식 제외 570분이 필요합니다. 여러 코트로 나누어 운영하세요.",
-        "6ラウンド、合計38試合。参加者名を入力して結果を記録できます。 初戦の不戦勝は25人です。1面で1試合15分と仮定すると休憩を除いて570分。複数のコートに分けて運営できます。",
-        "38 partidos en 6 rondas. Introduce nombres y registra resultados. Hay 25 pases libres en la primera ronda. Con 15 minutos por partido en una pista, son 570 minutos sin pausas. Varias pistas reducen el tiempo."
+        "38 matches across 6 rounds. Enter participant names and record results. The first round has 25 byes. At an illustrative 15 minutes per match across four courts, allow about 165 minutes before breaks.",
+        "6라운드, 총 38경기입니다. 참가자 이름을 넣고 결과를 기록하세요. 첫 라운드 부전승은 25명입니다. 예시로 코트 4곳에서 경기당 15분을 잡으면 휴식 제외 약 165분이 필요합니다.",
+        "6ラウンド、合計38試合。参加者名を入力して結果を記録できます。 初戦の不戦勝は25人です。4面で1試合15分と仮定すると休憩を除いて約165分です。",
+        "38 partidos en 6 rondas. Introduce nombres y registra resultados. Hay 25 pases libres en la primera ronda. Con 15 minutos por partido en cuatro pistas, son unos 165 minutos sin pausas."
       ],
       "mode": "knockout",
       "count": 39
@@ -13473,10 +13473,10 @@ export const expandedPresets = {
         "39 partidos en 6 rondas. Introduce nombres y registra resultados."
       ],
       "guide": [
-        "39 matches across 6 rounds. Enter participant names and record results. The first round has 24 byes. At an illustrative 15 minutes per match on one court, allow 585 minutes before breaks. Parallel courts can shorten the schedule.",
-        "6라운드, 총 39경기입니다. 참가자 이름을 넣고 결과를 기록하세요. 첫 라운드 부전승은 24명입니다. 예시로 한 코트에서 경기당 15분을 잡으면 휴식 제외 585분이 필요합니다. 여러 코트로 나누어 운영하세요.",
-        "6ラウンド、合計39試合。参加者名を入力して結果を記録できます。 初戦の不戦勝は24人です。1面で1試合15分と仮定すると休憩を除いて585分。複数のコートに分けて運営できます。",
-        "39 partidos en 6 rondas. Introduce nombres y registra resultados. Hay 24 pases libres en la primera ronda. Con 15 minutos por partido en una pista, son 585 minutos sin pausas. Varias pistas reducen el tiempo."
+        "39 matches across 6 rounds. Enter participant names and record results. The first round has 24 byes. At an illustrative 15 minutes per match across four courts, allow about 165 minutes before breaks.",
+        "6라운드, 총 39경기입니다. 참가자 이름을 넣고 결과를 기록하세요. 첫 라운드 부전승은 24명입니다. 예시로 코트 4곳에서 경기당 15분을 잡으면 휴식 제외 약 165분이 필요합니다.",
+        "6ラウンド、合計39試合。参加者名を入力して結果を記録できます。 初戦の不戦勝は24人です。4面で1試合15分と仮定すると休憩を除いて約165分です。",
+        "39 partidos en 6 rondas. Introduce nombres y registra resultados. Hay 24 pases libres en la primera ronda. Con 15 minutos por partido en cuatro pistas, son unos 165 minutos sin pausas."
       ],
       "mode": "knockout",
       "count": 40
@@ -13496,10 +13496,10 @@ export const expandedPresets = {
         "40 partidos en 6 rondas. Introduce nombres y registra resultados."
       ],
       "guide": [
-        "40 matches across 6 rounds. Enter participant names and record results. The first round has 23 byes. At an illustrative 15 minutes per match on one court, allow 600 minutes before breaks. Parallel courts can shorten the schedule.",
-        "6라운드, 총 40경기입니다. 참가자 이름을 넣고 결과를 기록하세요. 첫 라운드 부전승은 23명입니다. 예시로 한 코트에서 경기당 15분을 잡으면 휴식 제외 600분이 필요합니다. 여러 코트로 나누어 운영하세요.",
-        "6ラウンド、合計40試合。参加者名を入力して結果を記録できます。 初戦の不戦勝は23人です。1面で1試合15分と仮定すると休憩を除いて600分。複数のコートに分けて運営できます。",
-        "40 partidos en 6 rondas. Introduce nombres y registra resultados. Hay 23 pases libres en la primera ronda. Con 15 minutos por partido en una pista, son 600 minutos sin pausas. Varias pistas reducen el tiempo."
+        "40 matches across 6 rounds. Enter participant names and record results. The first round has 23 byes. At an illustrative 15 minutes per match across four courts, allow about 180 minutes before breaks.",
+        "6라운드, 총 40경기입니다. 참가자 이름을 넣고 결과를 기록하세요. 첫 라운드 부전승은 23명입니다. 예시로 코트 4곳에서 경기당 15분을 잡으면 휴식 제외 약 180분이 필요합니다.",
+        "6ラウンド、合計40試合。参加者名を入力して結果を記録できます。 初戦の不戦勝は23人です。4面で1試合15分と仮定すると休憩を除いて約180分です。",
+        "40 partidos en 6 rondas. Introduce nombres y registra resultados. Hay 23 pases libres en la primera ronda. Con 15 minutos por partido en cuatro pistas, son unos 180 minutos sin pausas."
       ],
       "mode": "knockout",
       "count": 41
@@ -13519,10 +13519,10 @@ export const expandedPresets = {
         "41 partidos en 6 rondas. Introduce nombres y registra resultados."
       ],
       "guide": [
-        "41 matches across 6 rounds. Enter participant names and record results. The first round has 22 byes. At an illustrative 15 minutes per match on one court, allow 615 minutes before breaks. Parallel courts can shorten the schedule.",
-        "6라운드, 총 41경기입니다. 참가자 이름을 넣고 결과를 기록하세요. 첫 라운드 부전승은 22명입니다. 예시로 한 코트에서 경기당 15분을 잡으면 휴식 제외 615분이 필요합니다. 여러 코트로 나누어 운영하세요.",
-        "6ラウンド、合計41試合。参加者名を入力して結果を記録できます。 初戦の不戦勝は22人です。1面で1試合15分と仮定すると休憩を除いて615分。複数のコートに分けて運営できます。",
-        "41 partidos en 6 rondas. Introduce nombres y registra resultados. Hay 22 pases libres en la primera ronda. Con 15 minutos por partido en una pista, son 615 minutos sin pausas. Varias pistas reducen el tiempo."
+        "41 matches across 6 rounds. Enter participant names and record results. The first round has 22 byes. At an illustrative 15 minutes per match across four courts, allow about 180 minutes before breaks.",
+        "6라운드, 총 41경기입니다. 참가자 이름을 넣고 결과를 기록하세요. 첫 라운드 부전승은 22명입니다. 예시로 코트 4곳에서 경기당 15분을 잡으면 휴식 제외 약 180분이 필요합니다.",
+        "6ラウンド、合計41試合。参加者名を入力して結果を記録できます。 初戦の不戦勝は22人です。4面で1試合15分と仮定すると休憩を除いて約180分です。",
+        "41 partidos en 6 rondas. Introduce nombres y registra resultados. Hay 22 pases libres en la primera ronda. Con 15 minutos por partido en cuatro pistas, son unos 180 minutos sin pausas."
       ],
       "mode": "knockout",
       "count": 42
@@ -13542,10 +13542,10 @@ export const expandedPresets = {
         "42 partidos en 6 rondas. Introduce nombres y registra resultados."
       ],
       "guide": [
-        "42 matches across 6 rounds. Enter participant names and record results. The first round has 21 byes. At an illustrative 15 minutes per match on one court, allow 630 minutes before breaks. Parallel courts can shorten the schedule.",
-        "6라운드, 총 42경기입니다. 참가자 이름을 넣고 결과를 기록하세요. 첫 라운드 부전승은 21명입니다. 예시로 한 코트에서 경기당 15분을 잡으면 휴식 제외 630분이 필요합니다. 여러 코트로 나누어 운영하세요.",
-        "6ラウンド、合計42試合。参加者名を入力して結果を記録できます。 初戦の不戦勝は21人です。1面で1試合15分と仮定すると休憩を除いて630分。複数のコートに分けて運営できます。",
-        "42 partidos en 6 rondas. Introduce nombres y registra resultados. Hay 21 pases libres en la primera ronda. Con 15 minutos por partido en una pista, son 630 minutos sin pausas. Varias pistas reducen el tiempo."
+        "42 matches across 6 rounds. Enter participant names and record results. The first round has 21 byes. At an illustrative 15 minutes per match across four courts, allow about 180 minutes before breaks.",
+        "6라운드, 총 42경기입니다. 참가자 이름을 넣고 결과를 기록하세요. 첫 라운드 부전승은 21명입니다. 예시로 코트 4곳에서 경기당 15분을 잡으면 휴식 제외 약 180분이 필요합니다.",
+        "6ラウンド、合計42試合。参加者名を入力して結果を記録できます。 初戦の不戦勝は21人です。4面で1試合15分と仮定すると休憩を除いて約180分です。",
+        "42 partidos en 6 rondas. Introduce nombres y registra resultados. Hay 21 pases libres en la primera ronda. Con 15 minutos por partido en cuatro pistas, son unos 180 minutos sin pausas."
       ],
       "mode": "knockout",
       "count": 43
@@ -13565,10 +13565,10 @@ export const expandedPresets = {
         "43 partidos en 6 rondas. Introduce nombres y registra resultados."
       ],
       "guide": [
-        "43 matches across 6 rounds. Enter participant names and record results. The first round has 20 byes. At an illustrative 15 minutes per match on one court, allow 645 minutes before breaks. Parallel courts can shorten the schedule.",
-        "6라운드, 총 43경기입니다. 참가자 이름을 넣고 결과를 기록하세요. 첫 라운드 부전승은 20명입니다. 예시로 한 코트에서 경기당 15분을 잡으면 휴식 제외 645분이 필요합니다. 여러 코트로 나누어 운영하세요.",
-        "6ラウンド、合計43試合。参加者名を入力して結果を記録できます。 初戦の不戦勝は20人です。1面で1試合15分と仮定すると休憩を除いて645分。複数のコートに分けて運営できます。",
-        "43 partidos en 6 rondas. Introduce nombres y registra resultados. Hay 20 pases libres en la primera ronda. Con 15 minutos por partido en una pista, son 645 minutos sin pausas. Varias pistas reducen el tiempo."
+        "43 matches across 6 rounds. Enter participant names and record results. The first round has 20 byes. At an illustrative 15 minutes per match across four courts, allow about 180 minutes before breaks.",
+        "6라운드, 총 43경기입니다. 참가자 이름을 넣고 결과를 기록하세요. 첫 라운드 부전승은 20명입니다. 예시로 코트 4곳에서 경기당 15분을 잡으면 휴식 제외 약 180분이 필요합니다.",
+        "6ラウンド、合計43試合。参加者名を入力して結果を記録できます。 初戦の不戦勝は20人です。4面で1試合15分と仮定すると休憩を除いて約180分です。",
+        "43 partidos en 6 rondas. Introduce nombres y registra resultados. Hay 20 pases libres en la primera ronda. Con 15 minutos por partido en cuatro pistas, son unos 180 minutos sin pausas."
       ],
       "mode": "knockout",
       "count": 44
@@ -13588,10 +13588,10 @@ export const expandedPresets = {
         "44 partidos en 6 rondas. Introduce nombres y registra resultados."
       ],
       "guide": [
-        "44 matches across 6 rounds. Enter participant names and record results. The first round has 19 byes. At an illustrative 15 minutes per match on one court, allow 660 minutes before breaks. Parallel courts can shorten the schedule.",
-        "6라운드, 총 44경기입니다. 참가자 이름을 넣고 결과를 기록하세요. 첫 라운드 부전승은 19명입니다. 예시로 한 코트에서 경기당 15분을 잡으면 휴식 제외 660분이 필요합니다. 여러 코트로 나누어 운영하세요.",
-        "6ラウンド、合計44試合。参加者名を入力して結果を記録できます。 初戦の不戦勝は19人です。1面で1試合15分と仮定すると休憩を除いて660分。複数のコートに分けて運営できます。",
-        "44 partidos en 6 rondas. Introduce nombres y registra resultados. Hay 19 pases libres en la primera ronda. Con 15 minutos por partido en una pista, son 660 minutos sin pausas. Varias pistas reducen el tiempo."
+        "44 matches across 6 rounds. Enter participant names and record results. The first round has 19 byes. At an illustrative 15 minutes per match across four courts, allow about 195 minutes before breaks.",
+        "6라운드, 총 44경기입니다. 참가자 이름을 넣고 결과를 기록하세요. 첫 라운드 부전승은 19명입니다. 예시로 코트 4곳에서 경기당 15분을 잡으면 휴식 제외 약 195분이 필요합니다.",
+        "6ラウンド、合計44試合。参加者名を入力して結果を記録できます。 初戦の不戦勝は19人です。4面で1試合15分と仮定すると休憩を除いて約195分です。",
+        "44 partidos en 6 rondas. Introduce nombres y registra resultados. Hay 19 pases libres en la primera ronda. Con 15 minutos por partido en cuatro pistas, son unos 195 minutos sin pausas."
       ],
       "mode": "knockout",
       "count": 45
@@ -13611,10 +13611,10 @@ export const expandedPresets = {
         "45 partidos en 6 rondas. Introduce nombres y registra resultados."
       ],
       "guide": [
-        "45 matches across 6 rounds. Enter participant names and record results. The first round has 18 byes. At an illustrative 15 minutes per match on one court, allow 675 minutes before breaks. Parallel courts can shorten the schedule.",
-        "6라운드, 총 45경기입니다. 참가자 이름을 넣고 결과를 기록하세요. 첫 라운드 부전승은 18명입니다. 예시로 한 코트에서 경기당 15분을 잡으면 휴식 제외 675분이 필요합니다. 여러 코트로 나누어 운영하세요.",
-        "6ラウンド、合計45試合。参加者名を入力して結果を記録できます。 初戦の不戦勝は18人です。1面で1試合15分と仮定すると休憩を除いて675分。複数のコートに分けて運営できます。",
-        "45 partidos en 6 rondas. Introduce nombres y registra resultados. Hay 18 pases libres en la primera ronda. Con 15 minutos por partido en una pista, son 675 minutos sin pausas. Varias pistas reducen el tiempo."
+        "45 matches across 6 rounds. Enter participant names and record results. The first round has 18 byes. At an illustrative 15 minutes per match across four courts, allow about 195 minutes before breaks.",
+        "6라운드, 총 45경기입니다. 참가자 이름을 넣고 결과를 기록하세요. 첫 라운드 부전승은 18명입니다. 예시로 코트 4곳에서 경기당 15분을 잡으면 휴식 제외 약 195분이 필요합니다.",
+        "6ラウンド、合計45試合。参加者名を入力して結果を記録できます。 初戦の不戦勝は18人です。4面で1試合15分と仮定すると休憩を除いて約195分です。",
+        "45 partidos en 6 rondas. Introduce nombres y registra resultados. Hay 18 pases libres en la primera ronda. Con 15 minutos por partido en cuatro pistas, son unos 195 minutos sin pausas."
       ],
       "mode": "knockout",
       "count": 46
@@ -13634,10 +13634,10 @@ export const expandedPresets = {
         "46 partidos en 6 rondas. Introduce nombres y registra resultados."
       ],
       "guide": [
-        "46 matches across 6 rounds. Enter participant names and record results. The first round has 17 byes. At an illustrative 15 minutes per match on one court, allow 690 minutes before breaks. Parallel courts can shorten the schedule.",
-        "6라운드, 총 46경기입니다. 참가자 이름을 넣고 결과를 기록하세요. 첫 라운드 부전승은 17명입니다. 예시로 한 코트에서 경기당 15분을 잡으면 휴식 제외 690분이 필요합니다. 여러 코트로 나누어 운영하세요.",
-        "6ラウンド、合計46試合。参加者名を入力して結果を記録できます。 初戦の不戦勝は17人です。1面で1試合15分と仮定すると休憩を除いて690分。複数のコートに分けて運営できます。",
-        "46 partidos en 6 rondas. Introduce nombres y registra resultados. Hay 17 pases libres en la primera ronda. Con 15 minutos por partido en una pista, son 690 minutos sin pausas. Varias pistas reducen el tiempo."
+        "46 matches across 6 rounds. Enter participant names and record results. The first round has 17 byes. At an illustrative 15 minutes per match across four courts, allow about 195 minutes before breaks.",
+        "6라운드, 총 46경기입니다. 참가자 이름을 넣고 결과를 기록하세요. 첫 라운드 부전승은 17명입니다. 예시로 코트 4곳에서 경기당 15분을 잡으면 휴식 제외 약 195분이 필요합니다.",
+        "6ラウンド、合計46試合。参加者名を入力して結果を記録できます。 初戦の不戦勝は17人です。4面で1試合15分と仮定すると休憩を除いて約195分です。",
+        "46 partidos en 6 rondas. Introduce nombres y registra resultados. Hay 17 pases libres en la primera ronda. Con 15 minutos por partido en cuatro pistas, son unos 195 minutos sin pausas."
       ],
       "mode": "knockout",
       "count": 47
@@ -13657,10 +13657,10 @@ export const expandedPresets = {
         "47 partidos en 6 rondas. Introduce nombres y registra resultados."
       ],
       "guide": [
-        "47 matches across 6 rounds. Enter participant names and record results. The first round has 16 byes. At an illustrative 15 minutes per match on one court, allow 705 minutes before breaks. Parallel courts can shorten the schedule.",
-        "6라운드, 총 47경기입니다. 참가자 이름을 넣고 결과를 기록하세요. 첫 라운드 부전승은 16명입니다. 예시로 한 코트에서 경기당 15분을 잡으면 휴식 제외 705분이 필요합니다. 여러 코트로 나누어 운영하세요.",
-        "6ラウンド、合計47試合。参加者名を入力して結果を記録できます。 初戦の不戦勝は16人です。1面で1試合15分と仮定すると休憩を除いて705分。複数のコートに分けて運営できます。",
-        "47 partidos en 6 rondas. Introduce nombres y registra resultados. Hay 16 pases libres en la primera ronda. Con 15 minutos por partido en una pista, son 705 minutos sin pausas. Varias pistas reducen el tiempo."
+        "47 matches across 6 rounds. Enter participant names and record results. The first round has 16 byes. At an illustrative 15 minutes per match across four courts, allow about 195 minutes before breaks.",
+        "6라운드, 총 47경기입니다. 참가자 이름을 넣고 결과를 기록하세요. 첫 라운드 부전승은 16명입니다. 예시로 코트 4곳에서 경기당 15분을 잡으면 휴식 제외 약 195분이 필요합니다.",
+        "6ラウンド、合計47試合。参加者名を入力して結果を記録できます。 初戦の不戦勝は16人です。4面で1試合15分と仮定すると休憩を除いて約195分です。",
+        "47 partidos en 6 rondas. Introduce nombres y registra resultados. Hay 16 pases libres en la primera ronda. Con 15 minutos por partido en cuatro pistas, son unos 195 minutos sin pausas."
       ],
       "mode": "knockout",
       "count": 48
@@ -13680,10 +13680,10 @@ export const expandedPresets = {
         "48 partidos en 6 rondas. Introduce nombres y registra resultados."
       ],
       "guide": [
-        "48 matches across 6 rounds. Enter participant names and record results. The first round has 15 byes. At an illustrative 15 minutes per match on one court, allow 720 minutes before breaks. Parallel courts can shorten the schedule.",
-        "6라운드, 총 48경기입니다. 참가자 이름을 넣고 결과를 기록하세요. 첫 라운드 부전승은 15명입니다. 예시로 한 코트에서 경기당 15분을 잡으면 휴식 제외 720분이 필요합니다. 여러 코트로 나누어 운영하세요.",
-        "6ラウンド、合計48試合。参加者名を入力して結果を記録できます。 初戦の不戦勝は15人です。1面で1試合15分と仮定すると休憩を除いて720分。複数のコートに分けて運営できます。",
-        "48 partidos en 6 rondas. Introduce nombres y registra resultados. Hay 15 pases libres en la primera ronda. Con 15 minutos por partido en una pista, son 720 minutos sin pausas. Varias pistas reducen el tiempo."
+        "48 matches across 6 rounds. Enter participant names and record results. The first round has 15 byes. At an illustrative 15 minutes per match across four courts, allow about 210 minutes before breaks.",
+        "6라운드, 총 48경기입니다. 참가자 이름을 넣고 결과를 기록하세요. 첫 라운드 부전승은 15명입니다. 예시로 코트 4곳에서 경기당 15분을 잡으면 휴식 제외 약 210분이 필요합니다.",
+        "6ラウンド、合計48試合。参加者名を入力して結果を記録できます。 初戦の不戦勝は15人です。4面で1試合15分と仮定すると休憩を除いて約210分です。",
+        "48 partidos en 6 rondas. Introduce nombres y registra resultados. Hay 15 pases libres en la primera ronda. Con 15 minutos por partido en cuatro pistas, son unos 210 minutos sin pausas."
       ],
       "mode": "knockout",
       "count": 49
@@ -13703,10 +13703,10 @@ export const expandedPresets = {
         "49 partidos en 6 rondas. Introduce nombres y registra resultados."
       ],
       "guide": [
-        "49 matches across 6 rounds. Enter participant names and record results. The first round has 14 byes. At an illustrative 15 minutes per match on one court, allow 735 minutes before breaks. Parallel courts can shorten the schedule.",
-        "6라운드, 총 49경기입니다. 참가자 이름을 넣고 결과를 기록하세요. 첫 라운드 부전승은 14명입니다. 예시로 한 코트에서 경기당 15분을 잡으면 휴식 제외 735분이 필요합니다. 여러 코트로 나누어 운영하세요.",
-        "6ラウンド、合計49試合。参加者名を入力して結果を記録できます。 初戦の不戦勝は14人です。1面で1試合15分と仮定すると休憩を除いて735分。複数のコートに分けて運営できます。",
-        "49 partidos en 6 rondas. Introduce nombres y registra resultados. Hay 14 pases libres en la primera ronda. Con 15 minutos por partido en una pista, son 735 minutos sin pausas. Varias pistas reducen el tiempo."
+        "49 matches across 6 rounds. Enter participant names and record results. The first round has 14 byes. At an illustrative 15 minutes per match across four courts, allow about 210 minutes before breaks.",
+        "6라운드, 총 49경기입니다. 참가자 이름을 넣고 결과를 기록하세요. 첫 라운드 부전승은 14명입니다. 예시로 코트 4곳에서 경기당 15분을 잡으면 휴식 제외 약 210분이 필요합니다.",
+        "6ラウンド、合計49試合。参加者名を入力して結果を記録できます。 初戦の不戦勝は14人です。4面で1試合15分と仮定すると休憩を除いて約210分です。",
+        "49 partidos en 6 rondas. Introduce nombres y registra resultados. Hay 14 pases libres en la primera ronda. Con 15 minutos por partido en cuatro pistas, son unos 210 minutos sin pausas."
       ],
       "mode": "knockout",
       "count": 50
@@ -13726,10 +13726,10 @@ export const expandedPresets = {
         "50 partidos en 6 rondas. Introduce nombres y registra resultados."
       ],
       "guide": [
-        "50 matches across 6 rounds. Enter participant names and record results. The first round has 13 byes. At an illustrative 15 minutes per match on one court, allow 750 minutes before breaks. Parallel courts can shorten the schedule.",
-        "6라운드, 총 50경기입니다. 참가자 이름을 넣고 결과를 기록하세요. 첫 라운드 부전승은 13명입니다. 예시로 한 코트에서 경기당 15분을 잡으면 휴식 제외 750분이 필요합니다. 여러 코트로 나누어 운영하세요.",
-        "6ラウンド、合計50試合。参加者名を入力して結果を記録できます。 初戦の不戦勝は13人です。1面で1試合15分と仮定すると休憩を除いて750分。複数のコートに分けて運営できます。",
-        "50 partidos en 6 rondas. Introduce nombres y registra resultados. Hay 13 pases libres en la primera ronda. Con 15 minutos por partido en una pista, son 750 minutos sin pausas. Varias pistas reducen el tiempo."
+        "50 matches across 6 rounds. Enter participant names and record results. The first round has 13 byes. At an illustrative 15 minutes per match across four courts, allow about 210 minutes before breaks.",
+        "6라운드, 총 50경기입니다. 참가자 이름을 넣고 결과를 기록하세요. 첫 라운드 부전승은 13명입니다. 예시로 코트 4곳에서 경기당 15분을 잡으면 휴식 제외 약 210분이 필요합니다.",
+        "6ラウンド、合計50試合。参加者名を入力して結果を記録できます。 初戦の不戦勝は13人です。4面で1試合15分と仮定すると休憩を除いて約210分です。",
+        "50 partidos en 6 rondas. Introduce nombres y registra resultados. Hay 13 pases libres en la primera ronda. Con 15 minutos por partido en cuatro pistas, son unos 210 minutos sin pausas."
       ],
       "mode": "knockout",
       "count": 51
@@ -13749,10 +13749,10 @@ export const expandedPresets = {
         "51 partidos en 6 rondas. Introduce nombres y registra resultados."
       ],
       "guide": [
-        "51 matches across 6 rounds. Enter participant names and record results. The first round has 12 byes. At an illustrative 15 minutes per match on one court, allow 765 minutes before breaks. Parallel courts can shorten the schedule.",
-        "6라운드, 총 51경기입니다. 참가자 이름을 넣고 결과를 기록하세요. 첫 라운드 부전승은 12명입니다. 예시로 한 코트에서 경기당 15분을 잡으면 휴식 제외 765분이 필요합니다. 여러 코트로 나누어 운영하세요.",
-        "6ラウンド、合計51試合。参加者名を入力して結果を記録できます。 初戦の不戦勝は12人です。1面で1試合15分と仮定すると休憩を除いて765分。複数のコートに分けて運営できます。",
-        "51 partidos en 6 rondas. Introduce nombres y registra resultados. Hay 12 pases libres en la primera ronda. Con 15 minutos por partido en una pista, son 765 minutos sin pausas. Varias pistas reducen el tiempo."
+        "51 matches across 6 rounds. Enter participant names and record results. The first round has 12 byes. At an illustrative 15 minutes per match across four courts, allow about 210 minutes before breaks.",
+        "6라운드, 총 51경기입니다. 참가자 이름을 넣고 결과를 기록하세요. 첫 라운드 부전승은 12명입니다. 예시로 코트 4곳에서 경기당 15분을 잡으면 휴식 제외 약 210분이 필요합니다.",
+        "6ラウンド、合計51試合。参加者名を入力して結果を記録できます。 初戦の不戦勝は12人です。4面で1試合15分と仮定すると休憩を除いて約210分です。",
+        "51 partidos en 6 rondas. Introduce nombres y registra resultados. Hay 12 pases libres en la primera ronda. Con 15 minutos por partido en cuatro pistas, son unos 210 minutos sin pausas."
       ],
       "mode": "knockout",
       "count": 52
@@ -13772,10 +13772,10 @@ export const expandedPresets = {
         "52 partidos en 6 rondas. Introduce nombres y registra resultados."
       ],
       "guide": [
-        "52 matches across 6 rounds. Enter participant names and record results. The first round has 11 byes. At an illustrative 15 minutes per match on one court, allow 780 minutes before breaks. Parallel courts can shorten the schedule.",
-        "6라운드, 총 52경기입니다. 참가자 이름을 넣고 결과를 기록하세요. 첫 라운드 부전승은 11명입니다. 예시로 한 코트에서 경기당 15분을 잡으면 휴식 제외 780분이 필요합니다. 여러 코트로 나누어 운영하세요.",
-        "6ラウンド、合計52試合。参加者名を入力して結果を記録できます。 初戦の不戦勝は11人です。1面で1試合15分と仮定すると休憩を除いて780分。複数のコートに分けて運営できます。",
-        "52 partidos en 6 rondas. Introduce nombres y registra resultados. Hay 11 pases libres en la primera ronda. Con 15 minutos por partido en una pista, son 780 minutos sin pausas. Varias pistas reducen el tiempo."
+        "52 matches across 6 rounds. Enter participant names and record results. The first round has 11 byes. At an illustrative 15 minutes per match across four courts, allow about 225 minutes before breaks.",
+        "6라운드, 총 52경기입니다. 참가자 이름을 넣고 결과를 기록하세요. 첫 라운드 부전승은 11명입니다. 예시로 코트 4곳에서 경기당 15분을 잡으면 휴식 제외 약 225분이 필요합니다.",
+        "6ラウンド、合計52試合。参加者名を入力して結果を記録できます。 初戦の不戦勝は11人です。4面で1試合15分と仮定すると休憩を除いて約225分です。",
+        "52 partidos en 6 rondas. Introduce nombres y registra resultados. Hay 11 pases libres en la primera ronda. Con 15 minutos por partido en cuatro pistas, son unos 225 minutos sin pausas."
       ],
       "mode": "knockout",
       "count": 53
@@ -13795,10 +13795,10 @@ export const expandedPresets = {
         "53 partidos en 6 rondas. Introduce nombres y registra resultados."
       ],
       "guide": [
-        "53 matches across 6 rounds. Enter participant names and record results. The first round has 10 byes. At an illustrative 15 minutes per match on one court, allow 795 minutes before breaks. Parallel courts can shorten the schedule.",
-        "6라운드, 총 53경기입니다. 참가자 이름을 넣고 결과를 기록하세요. 첫 라운드 부전승은 10명입니다. 예시로 한 코트에서 경기당 15분을 잡으면 휴식 제외 795분이 필요합니다. 여러 코트로 나누어 운영하세요.",
-        "6ラウンド、合計53試合。参加者名を入力して結果を記録できます。 初戦の不戦勝は10人です。1面で1試合15分と仮定すると休憩を除いて795分。複数のコートに分けて運営できます。",
-        "53 partidos en 6 rondas. Introduce nombres y registra resultados. Hay 10 pases libres en la primera ronda. Con 15 minutos por partido en una pista, son 795 minutos sin pausas. Varias pistas reducen el tiempo."
+        "53 matches across 6 rounds. Enter participant names and record results. The first round has 10 byes. At an illustrative 15 minutes per match across four courts, allow about 225 minutes before breaks.",
+        "6라운드, 총 53경기입니다. 참가자 이름을 넣고 결과를 기록하세요. 첫 라운드 부전승은 10명입니다. 예시로 코트 4곳에서 경기당 15분을 잡으면 휴식 제외 약 225분이 필요합니다.",
+        "6ラウンド、合計53試合。参加者名を入力して結果を記録できます。 初戦の不戦勝は10人です。4面で1試合15分と仮定すると休憩を除いて約225分です。",
+        "53 partidos en 6 rondas. Introduce nombres y registra resultados. Hay 10 pases libres en la primera ronda. Con 15 minutos por partido en cuatro pistas, son unos 225 minutos sin pausas."
       ],
       "mode": "knockout",
       "count": 54
@@ -13818,10 +13818,10 @@ export const expandedPresets = {
         "54 partidos en 6 rondas. Introduce nombres y registra resultados."
       ],
       "guide": [
-        "54 matches across 6 rounds. Enter participant names and record results. The first round has 9 byes. At an illustrative 15 minutes per match on one court, allow 810 minutes before breaks. Parallel courts can shorten the schedule.",
-        "6라운드, 총 54경기입니다. 참가자 이름을 넣고 결과를 기록하세요. 첫 라운드 부전승은 9명입니다. 예시로 한 코트에서 경기당 15분을 잡으면 휴식 제외 810분이 필요합니다. 여러 코트로 나누어 운영하세요.",
-        "6ラウンド、合計54試合。参加者名を入力して結果を記録できます。 初戦の不戦勝は9人です。1面で1試合15分と仮定すると休憩を除いて810分。複数のコートに分けて運営できます。",
-        "54 partidos en 6 rondas. Introduce nombres y registra resultados. Hay 9 pases libres en la primera ronda. Con 15 minutos por partido en una pista, son 810 minutos sin pausas. Varias pistas reducen el tiempo."
+        "54 matches across 6 rounds. Enter participant names and record results. The first round has 9 byes. At an illustrative 15 minutes per match across four courts, allow about 225 minutes before breaks.",
+        "6라운드, 총 54경기입니다. 참가자 이름을 넣고 결과를 기록하세요. 첫 라운드 부전승은 9명입니다. 예시로 코트 4곳에서 경기당 15분을 잡으면 휴식 제외 약 225분이 필요합니다.",
+        "6ラウンド、合計54試合。参加者名を入力して結果を記録できます。 初戦の不戦勝は9人です。4面で1試合15分と仮定すると休憩を除いて約225分です。",
+        "54 partidos en 6 rondas. Introduce nombres y registra resultados. Hay 9 pases libres en la primera ronda. Con 15 minutos por partido en cuatro pistas, son unos 225 minutos sin pausas."
       ],
       "mode": "knockout",
       "count": 55
@@ -13841,10 +13841,10 @@ export const expandedPresets = {
         "55 partidos en 6 rondas. Introduce nombres y registra resultados."
       ],
       "guide": [
-        "55 matches across 6 rounds. Enter participant names and record results. The first round has 8 byes. At an illustrative 15 minutes per match on one court, allow 825 minutes before breaks. Parallel courts can shorten the schedule.",
-        "6라운드, 총 55경기입니다. 참가자 이름을 넣고 결과를 기록하세요. 첫 라운드 부전승은 8명입니다. 예시로 한 코트에서 경기당 15분을 잡으면 휴식 제외 825분이 필요합니다. 여러 코트로 나누어 운영하세요.",
-        "6ラウンド、合計55試合。参加者名を入力して結果を記録できます。 初戦の不戦勝は8人です。1面で1試合15分と仮定すると休憩を除いて825分。複数のコートに分けて運営できます。",
-        "55 partidos en 6 rondas. Introduce nombres y registra resultados. Hay 8 pases libres en la primera ronda. Con 15 minutos por partido en una pista, son 825 minutos sin pausas. Varias pistas reducen el tiempo."
+        "55 matches across 6 rounds. Enter participant names and record results. The first round has 8 byes. At an illustrative 15 minutes per match across four courts, allow about 225 minutes before breaks.",
+        "6라운드, 총 55경기입니다. 참가자 이름을 넣고 결과를 기록하세요. 첫 라운드 부전승은 8명입니다. 예시로 코트 4곳에서 경기당 15분을 잡으면 휴식 제외 약 225분이 필요합니다.",
+        "6ラウンド、合計55試合。参加者名を入力して結果を記録できます。 初戦の不戦勝は8人です。4面で1試合15分と仮定すると休憩を除いて約225分です。",
+        "55 partidos en 6 rondas. Introduce nombres y registra resultados. Hay 8 pases libres en la primera ronda. Con 15 minutos por partido en cuatro pistas, son unos 225 minutos sin pausas."
       ],
       "mode": "knockout",
       "count": 56
@@ -13864,10 +13864,10 @@ export const expandedPresets = {
         "56 partidos en 6 rondas. Introduce nombres y registra resultados."
       ],
       "guide": [
-        "56 matches across 6 rounds. Enter participant names and record results. The first round has 7 byes. At an illustrative 15 minutes per match on one court, allow 840 minutes before breaks. Parallel courts can shorten the schedule.",
-        "6라운드, 총 56경기입니다. 참가자 이름을 넣고 결과를 기록하세요. 첫 라운드 부전승은 7명입니다. 예시로 한 코트에서 경기당 15분을 잡으면 휴식 제외 840분이 필요합니다. 여러 코트로 나누어 운영하세요.",
-        "6ラウンド、合計56試合。参加者名を入力して結果を記録できます。 初戦の不戦勝は7人です。1面で1試合15分と仮定すると休憩を除いて840分。複数のコートに分けて運営できます。",
-        "56 partidos en 6 rondas. Introduce nombres y registra resultados. Hay 7 pases libres en la primera ronda. Con 15 minutos por partido en una pista, son 840 minutos sin pausas. Varias pistas reducen el tiempo."
+        "56 matches across 6 rounds. Enter participant names and record results. The first round has 7 byes. At an illustrative 15 minutes per match across four courts, allow about 240 minutes before breaks.",
+        "6라운드, 총 56경기입니다. 참가자 이름을 넣고 결과를 기록하세요. 첫 라운드 부전승은 7명입니다. 예시로 코트 4곳에서 경기당 15분을 잡으면 휴식 제외 약 240분이 필요합니다.",
+        "6ラウンド、合計56試合。参加者名を入力して結果を記録できます。 初戦の不戦勝は7人です。4面で1試合15分と仮定すると休憩を除いて約240分です。",
+        "56 partidos en 6 rondas. Introduce nombres y registra resultados. Hay 7 pases libres en la primera ronda. Con 15 minutos por partido en cuatro pistas, son unos 240 minutos sin pausas."
       ],
       "mode": "knockout",
       "count": 57
@@ -13887,10 +13887,10 @@ export const expandedPresets = {
         "57 partidos en 6 rondas. Introduce nombres y registra resultados."
       ],
       "guide": [
-        "57 matches across 6 rounds. Enter participant names and record results. The first round has 6 byes. At an illustrative 15 minutes per match on one court, allow 855 minutes before breaks. Parallel courts can shorten the schedule.",
-        "6라운드, 총 57경기입니다. 참가자 이름을 넣고 결과를 기록하세요. 첫 라운드 부전승은 6명입니다. 예시로 한 코트에서 경기당 15분을 잡으면 휴식 제외 855분이 필요합니다. 여러 코트로 나누어 운영하세요.",
-        "6ラウンド、合計57試合。参加者名を入力して結果を記録できます。 初戦の不戦勝は6人です。1面で1試合15分と仮定すると休憩を除いて855分。複数のコートに分けて運営できます。",
-        "57 partidos en 6 rondas. Introduce nombres y registra resultados. Hay 6 pases libres en la primera ronda. Con 15 minutos por partido en una pista, son 855 minutos sin pausas. Varias pistas reducen el tiempo."
+        "57 matches across 6 rounds. Enter participant names and record results. The first round has 6 byes. At an illustrative 15 minutes per match across four courts, allow about 240 minutes before breaks.",
+        "6라운드, 총 57경기입니다. 참가자 이름을 넣고 결과를 기록하세요. 첫 라운드 부전승은 6명입니다. 예시로 코트 4곳에서 경기당 15분을 잡으면 휴식 제외 약 240분이 필요합니다.",
+        "6ラウンド、合計57試合。参加者名を入力して結果を記録できます。 初戦の不戦勝は6人です。4面で1試合15分と仮定すると休憩を除いて約240分です。",
+        "57 partidos en 6 rondas. Introduce nombres y registra resultados. Hay 6 pases libres en la primera ronda. Con 15 minutos por partido en cuatro pistas, son unos 240 minutos sin pausas."
       ],
       "mode": "knockout",
       "count": 58
@@ -13910,10 +13910,10 @@ export const expandedPresets = {
         "58 partidos en 6 rondas. Introduce nombres y registra resultados."
       ],
       "guide": [
-        "58 matches across 6 rounds. Enter participant names and record results. The first round has 5 byes. At an illustrative 15 minutes per match on one court, allow 870 minutes before breaks. Parallel courts can shorten the schedule.",
-        "6라운드, 총 58경기입니다. 참가자 이름을 넣고 결과를 기록하세요. 첫 라운드 부전승은 5명입니다. 예시로 한 코트에서 경기당 15분을 잡으면 휴식 제외 870분이 필요합니다. 여러 코트로 나누어 운영하세요.",
-        "6ラウンド、合計58試合。参加者名を入力して結果を記録できます。 初戦の不戦勝は5人です。1面で1試合15分と仮定すると休憩を除いて870分。複数のコートに分けて運営できます。",
-        "58 partidos en 6 rondas. Introduce nombres y registra resultados. Hay 5 pases libres en la primera ronda. Con 15 minutos por partido en una pista, son 870 minutos sin pausas. Varias pistas reducen el tiempo."
+        "58 matches across 6 rounds. Enter participant names and record results. The first round has 5 byes. At an illustrative 15 minutes per match across four courts, allow about 240 minutes before breaks.",
+        "6라운드, 총 58경기입니다. 참가자 이름을 넣고 결과를 기록하세요. 첫 라운드 부전승은 5명입니다. 예시로 코트 4곳에서 경기당 15분을 잡으면 휴식 제외 약 240분이 필요합니다.",
+        "6ラウンド、合計58試合。参加者名を入力して結果を記録できます。 初戦の不戦勝は5人です。4面で1試合15分と仮定すると休憩を除いて約240分です。",
+        "58 partidos en 6 rondas. Introduce nombres y registra resultados. Hay 5 pases libres en la primera ronda. Con 15 minutos por partido en cuatro pistas, son unos 240 minutos sin pausas."
       ],
       "mode": "knockout",
       "count": 59
@@ -13933,10 +13933,10 @@ export const expandedPresets = {
         "59 partidos en 6 rondas. Introduce nombres y registra resultados."
       ],
       "guide": [
-        "59 matches across 6 rounds. Enter participant names and record results. The first round has 4 byes. At an illustrative 15 minutes per match on one court, allow 885 minutes before breaks. Parallel courts can shorten the schedule.",
-        "6라운드, 총 59경기입니다. 참가자 이름을 넣고 결과를 기록하세요. 첫 라운드 부전승은 4명입니다. 예시로 한 코트에서 경기당 15분을 잡으면 휴식 제외 885분이 필요합니다. 여러 코트로 나누어 운영하세요.",
-        "6ラウンド、合計59試合。参加者名を入力して結果を記録できます。 初戦の不戦勝は4人です。1面で1試合15分と仮定すると休憩を除いて885分。複数のコートに分けて運営できます。",
-        "59 partidos en 6 rondas. Introduce nombres y registra resultados. Hay 4 pases libres en la primera ronda. Con 15 minutos por partido en una pista, son 885 minutos sin pausas. Varias pistas reducen el tiempo."
+        "59 matches across 6 rounds. Enter participant names and record results. The first round has 4 byes. At an illustrative 15 minutes per match across four courts, allow about 240 minutes before breaks.",
+        "6라운드, 총 59경기입니다. 참가자 이름을 넣고 결과를 기록하세요. 첫 라운드 부전승은 4명입니다. 예시로 코트 4곳에서 경기당 15분을 잡으면 휴식 제외 약 240분이 필요합니다.",
+        "6ラウンド、合計59試合。参加者名を入力して結果を記録できます。 初戦の不戦勝は4人です。4面で1試合15分と仮定すると休憩を除いて約240分です。",
+        "59 partidos en 6 rondas. Introduce nombres y registra resultados. Hay 4 pases libres en la primera ronda. Con 15 minutos por partido en cuatro pistas, son unos 240 minutos sin pausas."
       ],
       "mode": "knockout",
       "count": 60
@@ -13956,10 +13956,10 @@ export const expandedPresets = {
         "60 partidos en 6 rondas. Introduce nombres y registra resultados."
       ],
       "guide": [
-        "60 matches across 6 rounds. Enter participant names and record results. The first round has 3 byes. At an illustrative 15 minutes per match on one court, allow 900 minutes before breaks. Parallel courts can shorten the schedule.",
-        "6라운드, 총 60경기입니다. 참가자 이름을 넣고 결과를 기록하세요. 첫 라운드 부전승은 3명입니다. 예시로 한 코트에서 경기당 15분을 잡으면 휴식 제외 900분이 필요합니다. 여러 코트로 나누어 운영하세요.",
-        "6ラウンド、合計60試合。参加者名を入力して結果を記録できます。 初戦の不戦勝は3人です。1面で1試合15分と仮定すると休憩を除いて900分。複数のコートに分けて運営できます。",
-        "60 partidos en 6 rondas. Introduce nombres y registra resultados. Hay 3 pases libres en la primera ronda. Con 15 minutos por partido en una pista, son 900 minutos sin pausas. Varias pistas reducen el tiempo."
+        "60 matches across 6 rounds. Enter participant names and record results. The first round has 3 byes. At an illustrative 15 minutes per match across four courts, allow about 255 minutes before breaks.",
+        "6라운드, 총 60경기입니다. 참가자 이름을 넣고 결과를 기록하세요. 첫 라운드 부전승은 3명입니다. 예시로 코트 4곳에서 경기당 15분을 잡으면 휴식 제외 약 255분이 필요합니다.",
+        "6ラウンド、合計60試合。参加者名を入力して結果を記録できます。 初戦の不戦勝は3人です。4面で1試合15分と仮定すると休憩を除いて約255分です。",
+        "60 partidos en 6 rondas. Introduce nombres y registra resultados. Hay 3 pases libres en la primera ronda. Con 15 minutos por partido en cuatro pistas, son unos 255 minutos sin pausas."
       ],
       "mode": "knockout",
       "count": 61
@@ -13979,10 +13979,10 @@ export const expandedPresets = {
         "61 partidos en 6 rondas. Introduce nombres y registra resultados."
       ],
       "guide": [
-        "61 matches across 6 rounds. Enter participant names and record results. The first round has 2 byes. At an illustrative 15 minutes per match on one court, allow 915 minutes before breaks. Parallel courts can shorten the schedule.",
-        "6라운드, 총 61경기입니다. 참가자 이름을 넣고 결과를 기록하세요. 첫 라운드 부전승은 2명입니다. 예시로 한 코트에서 경기당 15분을 잡으면 휴식 제외 915분이 필요합니다. 여러 코트로 나누어 운영하세요.",
-        "6ラウンド、合計61試合。参加者名を入力して結果を記録できます。 初戦の不戦勝は2人です。1面で1試合15分と仮定すると休憩を除いて915分。複数のコートに分けて運営できます。",
-        "61 partidos en 6 rondas. Introduce nombres y registra resultados. Hay 2 pases libres en la primera ronda. Con 15 minutos por partido en una pista, son 915 minutos sin pausas. Varias pistas reducen el tiempo."
+        "61 matches across 6 rounds. Enter participant names and record results. The first round has 2 byes. At an illustrative 15 minutes per match across four courts, allow about 255 minutes before breaks.",
+        "6라운드, 총 61경기입니다. 참가자 이름을 넣고 결과를 기록하세요. 첫 라운드 부전승은 2명입니다. 예시로 코트 4곳에서 경기당 15분을 잡으면 휴식 제외 약 255분이 필요합니다.",
+        "6ラウンド、合計61試合。参加者名を入力して結果を記録できます。 初戦の不戦勝は2人です。4面で1試合15分と仮定すると休憩を除いて約255分です。",
+        "61 partidos en 6 rondas. Introduce nombres y registra resultados. Hay 2 pases libres en la primera ronda. Con 15 minutos por partido en cuatro pistas, son unos 255 minutos sin pausas."
       ],
       "mode": "knockout",
       "count": 62
@@ -14002,10 +14002,10 @@ export const expandedPresets = {
         "62 partidos en 6 rondas. Introduce nombres y registra resultados."
       ],
       "guide": [
-        "62 matches across 6 rounds. Enter participant names and record results. The first round has 1 byes. At an illustrative 15 minutes per match on one court, allow 930 minutes before breaks. Parallel courts can shorten the schedule.",
-        "6라운드, 총 62경기입니다. 참가자 이름을 넣고 결과를 기록하세요. 첫 라운드 부전승은 1명입니다. 예시로 한 코트에서 경기당 15분을 잡으면 휴식 제외 930분이 필요합니다. 여러 코트로 나누어 운영하세요.",
-        "6ラウンド、合計62試合。参加者名を入力して結果を記録できます。 初戦の不戦勝は1人です。1面で1試合15分と仮定すると休憩を除いて930分。複数のコートに分けて運営できます。",
-        "62 partidos en 6 rondas. Introduce nombres y registra resultados. Hay 1 pases libres en la primera ronda. Con 15 minutos por partido en una pista, son 930 minutos sin pausas. Varias pistas reducen el tiempo."
+        "62 matches across 6 rounds. Enter participant names and record results. The first round has 1 byes. At an illustrative 15 minutes per match across four courts, allow about 255 minutes before breaks.",
+        "6라운드, 총 62경기입니다. 참가자 이름을 넣고 결과를 기록하세요. 첫 라운드 부전승은 1명입니다. 예시로 코트 4곳에서 경기당 15분을 잡으면 휴식 제외 약 255분이 필요합니다.",
+        "6ラウンド、合計62試合。参加者名を入力して結果を記録できます。 初戦の不戦勝は1人です。4面で1試合15分と仮定すると休憩を除いて約255分です。",
+        "62 partidos en 6 rondas. Introduce nombres y registra resultados. Hay 1 pases libres en la primera ronda. Con 15 minutos por partido en cuatro pistas, son unos 255 minutos sin pausas."
       ],
       "mode": "knockout",
       "count": 63
@@ -14025,10 +14025,10 @@ export const expandedPresets = {
         "63 partidos en 6 rondas. Introduce nombres y registra resultados."
       ],
       "guide": [
-        "63 matches across 6 rounds. Enter participant names and record results. The first round has 0 byes. At an illustrative 15 minutes per match on one court, allow 945 minutes before breaks. Parallel courts can shorten the schedule.",
-        "6라운드, 총 63경기입니다. 참가자 이름을 넣고 결과를 기록하세요. 첫 라운드 부전승은 0명입니다. 예시로 한 코트에서 경기당 15분을 잡으면 휴식 제외 945분이 필요합니다. 여러 코트로 나누어 운영하세요.",
-        "6ラウンド、合計63試合。参加者名を入力して結果を記録できます。 初戦の不戦勝は0人です。1面で1試合15分と仮定すると休憩を除いて945分。複数のコートに分けて運営できます。",
-        "63 partidos en 6 rondas. Introduce nombres y registra resultados. Hay 0 pases libres en la primera ronda. Con 15 minutos por partido en una pista, son 945 minutos sin pausas. Varias pistas reducen el tiempo."
+        "63 matches across 6 rounds. Enter participant names and record results. The first round has 0 byes. At an illustrative 15 minutes per match across four courts, allow about 255 minutes before breaks.",
+        "6라운드, 총 63경기입니다. 참가자 이름을 넣고 결과를 기록하세요. 첫 라운드 부전승은 0명입니다. 예시로 코트 4곳에서 경기당 15분을 잡으면 휴식 제외 약 255분이 필요합니다.",
+        "6ラウンド、合計63試合。参加者名を入力して結果を記録できます。 初戦の不戦勝は0人です。4面で1試合15分と仮定すると休憩を除いて約255分です。",
+        "63 partidos en 6 rondas. Introduce nombres y registra resultados. Hay 0 pases libres en la primera ronda. Con 15 minutos por partido en cuatro pistas, son unos 255 minutos sin pausas."
       ],
       "mode": "knockout",
       "count": 64
@@ -14048,10 +14048,10 @@ export const expandedPresets = {
         "190 partidos en 19 rondas. Introduce nombres y registra resultados."
       ],
       "guide": [
-        "190 matches across 19 rounds. Enter participant names and record results. Each participant plays 19 matches; each round has 0 resting participant(s). At an illustrative 15 minutes per match on one court, allow 2850 minutes before breaks. Parallel courts can shorten the schedule.",
-        "19라운드, 총 190경기입니다. 참가자 이름을 넣고 결과를 기록하세요. 1인당 19경기이며 매 라운드 휴식 인원은 0명입니다. 예시로 한 코트에서 경기당 15분을 잡으면 휴식 제외 2850분이 필요합니다. 여러 코트로 나누어 운영하세요.",
-        "19ラウンド、合計190試合。参加者名を入力して結果を記録できます。 1人19試合、各ラウンドの休みは0人です。1面で1試合15分と仮定すると休憩を除いて2850分。複数のコートに分けて運営できます。",
-        "190 partidos en 19 rondas. Introduce nombres y registra resultados. Cada participante juega 19 partidos; descansan 0 por ronda. Con 15 minutos por partido en una pista, son 2850 minutos sin pausas. Varias pistas reducen el tiempo."
+        "190 matches across 19 rounds. Enter participant names and record results. Each participant plays 19 matches; each round has 0 resting participant(s). That is too many matches for one day: run one round per weekly session (19 weeks), or split each round across parallel courts or tables.",
+        "19라운드, 총 190경기입니다. 참가자 이름을 넣고 결과를 기록하세요. 1인당 19경기이며 매 라운드 휴식 인원은 0명입니다. 하루에 끝낼 경기 수가 아니므로 라운드당 주 1회씩 19주 리그로 운영하거나, 여러 코트·탁구대에 나누어 진행하세요.",
+        "19ラウンド、合計190試合。参加者名を入力して結果を記録できます。 1人19試合、各ラウンドの休みは0人です。1日で終える試合数ではないため、週1ラウンドで19週間のリーグにするか、複数のコートや台に分けて運営してください。",
+        "190 partidos en 19 rondas. Introduce nombres y registra resultados. Cada participante juega 19 partidos; descansan 0 por ronda. Son demasiados partidos para un día: juega una ronda por semana durante 19 semanas o reparte cada ronda entre varias pistas o mesas."
       ],
       "mode": "league",
       "count": 20
@@ -14071,10 +14071,10 @@ export const expandedPresets = {
         "210 partidos en 21 rondas. Introduce nombres y registra resultados."
       ],
       "guide": [
-        "210 matches across 21 rounds. Enter participant names and record results. Each participant plays 20 matches; each round has 1 resting participant(s). At an illustrative 15 minutes per match on one court, allow 3150 minutes before breaks. Parallel courts can shorten the schedule.",
-        "21라운드, 총 210경기입니다. 참가자 이름을 넣고 결과를 기록하세요. 1인당 20경기이며 매 라운드 휴식 인원은 1명입니다. 예시로 한 코트에서 경기당 15분을 잡으면 휴식 제외 3150분이 필요합니다. 여러 코트로 나누어 운영하세요.",
-        "21ラウンド、合計210試合。参加者名を入力して結果を記録できます。 1人20試合、各ラウンドの休みは1人です。1面で1試合15分と仮定すると休憩を除いて3150分。複数のコートに分けて運営できます。",
-        "210 partidos en 21 rondas. Introduce nombres y registra resultados. Cada participante juega 20 partidos; descansan 1 por ronda. Con 15 minutos por partido en una pista, son 3150 minutos sin pausas. Varias pistas reducen el tiempo."
+        "210 matches across 21 rounds. Enter participant names and record results. Each participant plays 20 matches; each round has 1 resting participant(s). That is too many matches for one day: run one round per weekly session (21 weeks), or split each round across parallel courts or tables.",
+        "21라운드, 총 210경기입니다. 참가자 이름을 넣고 결과를 기록하세요. 1인당 20경기이며 매 라운드 휴식 인원은 1명입니다. 하루에 끝낼 경기 수가 아니므로 라운드당 주 1회씩 21주 리그로 운영하거나, 여러 코트·탁구대에 나누어 진행하세요.",
+        "21ラウンド、合計210試合。参加者名を入力して結果を記録できます。 1人20試合、各ラウンドの休みは1人です。1日で終える試合数ではないため、週1ラウンドで21週間のリーグにするか、複数のコートや台に分けて運営してください。",
+        "210 partidos en 21 rondas. Introduce nombres y registra resultados. Cada participante juega 20 partidos; descansan 1 por ronda. Son demasiados partidos para un día: juega una ronda por semana durante 21 semanas o reparte cada ronda entre varias pistas o mesas."
       ],
       "mode": "league",
       "count": 21
@@ -14094,10 +14094,10 @@ export const expandedPresets = {
         "231 partidos en 21 rondas. Introduce nombres y registra resultados."
       ],
       "guide": [
-        "231 matches across 21 rounds. Enter participant names and record results. Each participant plays 21 matches; each round has 0 resting participant(s). At an illustrative 15 minutes per match on one court, allow 3465 minutes before breaks. Parallel courts can shorten the schedule.",
-        "21라운드, 총 231경기입니다. 참가자 이름을 넣고 결과를 기록하세요. 1인당 21경기이며 매 라운드 휴식 인원은 0명입니다. 예시로 한 코트에서 경기당 15분을 잡으면 휴식 제외 3465분이 필요합니다. 여러 코트로 나누어 운영하세요.",
-        "21ラウンド、合計231試合。参加者名を入力して結果を記録できます。 1人21試合、各ラウンドの休みは0人です。1面で1試合15分と仮定すると休憩を除いて3465分。複数のコートに分けて運営できます。",
-        "231 partidos en 21 rondas. Introduce nombres y registra resultados. Cada participante juega 21 partidos; descansan 0 por ronda. Con 15 minutos por partido en una pista, son 3465 minutos sin pausas. Varias pistas reducen el tiempo."
+        "231 matches across 21 rounds. Enter participant names and record results. Each participant plays 21 matches; each round has 0 resting participant(s). That is too many matches for one day: run one round per weekly session (21 weeks), or split each round across parallel courts or tables.",
+        "21라운드, 총 231경기입니다. 참가자 이름을 넣고 결과를 기록하세요. 1인당 21경기이며 매 라운드 휴식 인원은 0명입니다. 하루에 끝낼 경기 수가 아니므로 라운드당 주 1회씩 21주 리그로 운영하거나, 여러 코트·탁구대에 나누어 진행하세요.",
+        "21ラウンド、合計231試合。参加者名を入力して結果を記録できます。 1人21試合、各ラウンドの休みは0人です。1日で終える試合数ではないため、週1ラウンドで21週間のリーグにするか、複数のコートや台に分けて運営してください。",
+        "231 partidos en 21 rondas. Introduce nombres y registra resultados. Cada participante juega 21 partidos; descansan 0 por ronda. Son demasiados partidos para un día: juega una ronda por semana durante 21 semanas o reparte cada ronda entre varias pistas o mesas."
       ],
       "mode": "league",
       "count": 22
@@ -14117,10 +14117,10 @@ export const expandedPresets = {
         "253 partidos en 23 rondas. Introduce nombres y registra resultados."
       ],
       "guide": [
-        "253 matches across 23 rounds. Enter participant names and record results. Each participant plays 22 matches; each round has 1 resting participant(s). At an illustrative 15 minutes per match on one court, allow 3795 minutes before breaks. Parallel courts can shorten the schedule.",
-        "23라운드, 총 253경기입니다. 참가자 이름을 넣고 결과를 기록하세요. 1인당 22경기이며 매 라운드 휴식 인원은 1명입니다. 예시로 한 코트에서 경기당 15분을 잡으면 휴식 제외 3795분이 필요합니다. 여러 코트로 나누어 운영하세요.",
-        "23ラウンド、合計253試合。参加者名を入力して結果を記録できます。 1人22試合、各ラウンドの休みは1人です。1面で1試合15分と仮定すると休憩を除いて3795分。複数のコートに分けて運営できます。",
-        "253 partidos en 23 rondas. Introduce nombres y registra resultados. Cada participante juega 22 partidos; descansan 1 por ronda. Con 15 minutos por partido en una pista, son 3795 minutos sin pausas. Varias pistas reducen el tiempo."
+        "253 matches across 23 rounds. Enter participant names and record results. Each participant plays 22 matches; each round has 1 resting participant(s). That is too many matches for one day: run one round per weekly session (23 weeks), or split each round across parallel courts or tables.",
+        "23라운드, 총 253경기입니다. 참가자 이름을 넣고 결과를 기록하세요. 1인당 22경기이며 매 라운드 휴식 인원은 1명입니다. 하루에 끝낼 경기 수가 아니므로 라운드당 주 1회씩 23주 리그로 운영하거나, 여러 코트·탁구대에 나누어 진행하세요.",
+        "23ラウンド、合計253試合。参加者名を入力して結果を記録できます。 1人22試合、各ラウンドの休みは1人です。1日で終える試合数ではないため、週1ラウンドで23週間のリーグにするか、複数のコートや台に分けて運営してください。",
+        "253 partidos en 23 rondas. Introduce nombres y registra resultados. Cada participante juega 22 partidos; descansan 1 por ronda. Son demasiados partidos para un día: juega una ronda por semana durante 23 semanas o reparte cada ronda entre varias pistas o mesas."
       ],
       "mode": "league",
       "count": 23
@@ -14140,10 +14140,10 @@ export const expandedPresets = {
         "276 partidos en 23 rondas. Introduce nombres y registra resultados."
       ],
       "guide": [
-        "276 matches across 23 rounds. Enter participant names and record results. Each participant plays 23 matches; each round has 0 resting participant(s). At an illustrative 15 minutes per match on one court, allow 4140 minutes before breaks. Parallel courts can shorten the schedule.",
-        "23라운드, 총 276경기입니다. 참가자 이름을 넣고 결과를 기록하세요. 1인당 23경기이며 매 라운드 휴식 인원은 0명입니다. 예시로 한 코트에서 경기당 15분을 잡으면 휴식 제외 4140분이 필요합니다. 여러 코트로 나누어 운영하세요.",
-        "23ラウンド、合計276試合。参加者名を入力して結果を記録できます。 1人23試合、各ラウンドの休みは0人です。1面で1試合15分と仮定すると休憩を除いて4140分。複数のコートに分けて運営できます。",
-        "276 partidos en 23 rondas. Introduce nombres y registra resultados. Cada participante juega 23 partidos; descansan 0 por ronda. Con 15 minutos por partido en una pista, son 4140 minutos sin pausas. Varias pistas reducen el tiempo."
+        "276 matches across 23 rounds. Enter participant names and record results. Each participant plays 23 matches; each round has 0 resting participant(s). That is too many matches for one day: run one round per weekly session (23 weeks), or split each round across parallel courts or tables.",
+        "23라운드, 총 276경기입니다. 참가자 이름을 넣고 결과를 기록하세요. 1인당 23경기이며 매 라운드 휴식 인원은 0명입니다. 하루에 끝낼 경기 수가 아니므로 라운드당 주 1회씩 23주 리그로 운영하거나, 여러 코트·탁구대에 나누어 진행하세요.",
+        "23ラウンド、合計276試合。参加者名を入力して結果を記録できます。 1人23試合、各ラウンドの休みは0人です。1日で終える試合数ではないため、週1ラウンドで23週間のリーグにするか、複数のコートや台に分けて運営してください。",
+        "276 partidos en 23 rondas. Introduce nombres y registra resultados. Cada participante juega 23 partidos; descansan 0 por ronda. Son demasiados partidos para un día: juega una ronda por semana durante 23 semanas o reparte cada ronda entre varias pistas o mesas."
       ],
       "mode": "league",
       "count": 24
@@ -14163,10 +14163,10 @@ export const expandedPresets = {
         "300 partidos en 25 rondas. Introduce nombres y registra resultados."
       ],
       "guide": [
-        "300 matches across 25 rounds. Enter participant names and record results. Each participant plays 24 matches; each round has 1 resting participant(s). At an illustrative 15 minutes per match on one court, allow 4500 minutes before breaks. Parallel courts can shorten the schedule.",
-        "25라운드, 총 300경기입니다. 참가자 이름을 넣고 결과를 기록하세요. 1인당 24경기이며 매 라운드 휴식 인원은 1명입니다. 예시로 한 코트에서 경기당 15분을 잡으면 휴식 제외 4500분이 필요합니다. 여러 코트로 나누어 운영하세요.",
-        "25ラウンド、合計300試合。参加者名を入力して結果を記録できます。 1人24試合、各ラウンドの休みは1人です。1面で1試合15分と仮定すると休憩を除いて4500分。複数のコートに分けて運営できます。",
-        "300 partidos en 25 rondas. Introduce nombres y registra resultados. Cada participante juega 24 partidos; descansan 1 por ronda. Con 15 minutos por partido en una pista, son 4500 minutos sin pausas. Varias pistas reducen el tiempo."
+        "300 matches across 25 rounds. Enter participant names and record results. Each participant plays 24 matches; each round has 1 resting participant(s). That is too many matches for one day: run one round per weekly session (25 weeks), or split each round across parallel courts or tables.",
+        "25라운드, 총 300경기입니다. 참가자 이름을 넣고 결과를 기록하세요. 1인당 24경기이며 매 라운드 휴식 인원은 1명입니다. 하루에 끝낼 경기 수가 아니므로 라운드당 주 1회씩 25주 리그로 운영하거나, 여러 코트·탁구대에 나누어 진행하세요.",
+        "25ラウンド、合計300試合。参加者名を入力して結果を記録できます。 1人24試合、各ラウンドの休みは1人です。1日で終える試合数ではないため、週1ラウンドで25週間のリーグにするか、複数のコートや台に分けて運営してください。",
+        "300 partidos en 25 rondas. Introduce nombres y registra resultados. Cada participante juega 24 partidos; descansan 1 por ronda. Son demasiados partidos para un día: juega una ronda por semana durante 25 semanas o reparte cada ronda entre varias pistas o mesas."
       ],
       "mode": "league",
       "count": 25
@@ -14186,10 +14186,10 @@ export const expandedPresets = {
         "325 partidos en 25 rondas. Introduce nombres y registra resultados."
       ],
       "guide": [
-        "325 matches across 25 rounds. Enter participant names and record results. Each participant plays 25 matches; each round has 0 resting participant(s). At an illustrative 15 minutes per match on one court, allow 4875 minutes before breaks. Parallel courts can shorten the schedule.",
-        "25라운드, 총 325경기입니다. 참가자 이름을 넣고 결과를 기록하세요. 1인당 25경기이며 매 라운드 휴식 인원은 0명입니다. 예시로 한 코트에서 경기당 15분을 잡으면 휴식 제외 4875분이 필요합니다. 여러 코트로 나누어 운영하세요.",
-        "25ラウンド、合計325試合。参加者名を入力して結果を記録できます。 1人25試合、各ラウンドの休みは0人です。1面で1試合15分と仮定すると休憩を除いて4875分。複数のコートに分けて運営できます。",
-        "325 partidos en 25 rondas. Introduce nombres y registra resultados. Cada participante juega 25 partidos; descansan 0 por ronda. Con 15 minutos por partido en una pista, son 4875 minutos sin pausas. Varias pistas reducen el tiempo."
+        "325 matches across 25 rounds. Enter participant names and record results. Each participant plays 25 matches; each round has 0 resting participant(s). That is too many matches for one day: run one round per weekly session (25 weeks), or split each round across parallel courts or tables.",
+        "25라운드, 총 325경기입니다. 참가자 이름을 넣고 결과를 기록하세요. 1인당 25경기이며 매 라운드 휴식 인원은 0명입니다. 하루에 끝낼 경기 수가 아니므로 라운드당 주 1회씩 25주 리그로 운영하거나, 여러 코트·탁구대에 나누어 진행하세요.",
+        "25ラウンド、合計325試合。参加者名を入力して結果を記録できます。 1人25試合、各ラウンドの休みは0人です。1日で終える試合数ではないため、週1ラウンドで25週間のリーグにするか、複数のコートや台に分けて運営してください。",
+        "325 partidos en 25 rondas. Introduce nombres y registra resultados. Cada participante juega 25 partidos; descansan 0 por ronda. Son demasiados partidos para un día: juega una ronda por semana durante 25 semanas o reparte cada ronda entre varias pistas o mesas."
       ],
       "mode": "league",
       "count": 26
@@ -14209,10 +14209,10 @@ export const expandedPresets = {
         "351 partidos en 27 rondas. Introduce nombres y registra resultados."
       ],
       "guide": [
-        "351 matches across 27 rounds. Enter participant names and record results. Each participant plays 26 matches; each round has 1 resting participant(s). At an illustrative 15 minutes per match on one court, allow 5265 minutes before breaks. Parallel courts can shorten the schedule.",
-        "27라운드, 총 351경기입니다. 참가자 이름을 넣고 결과를 기록하세요. 1인당 26경기이며 매 라운드 휴식 인원은 1명입니다. 예시로 한 코트에서 경기당 15분을 잡으면 휴식 제외 5265분이 필요합니다. 여러 코트로 나누어 운영하세요.",
-        "27ラウンド、合計351試合。参加者名を入力して結果を記録できます。 1人26試合、各ラウンドの休みは1人です。1面で1試合15分と仮定すると休憩を除いて5265分。複数のコートに分けて運営できます。",
-        "351 partidos en 27 rondas. Introduce nombres y registra resultados. Cada participante juega 26 partidos; descansan 1 por ronda. Con 15 minutos por partido en una pista, son 5265 minutos sin pausas. Varias pistas reducen el tiempo."
+        "351 matches across 27 rounds. Enter participant names and record results. Each participant plays 26 matches; each round has 1 resting participant(s). That is too many matches for one day: run one round per weekly session (27 weeks), or split each round across parallel courts or tables.",
+        "27라운드, 총 351경기입니다. 참가자 이름을 넣고 결과를 기록하세요. 1인당 26경기이며 매 라운드 휴식 인원은 1명입니다. 하루에 끝낼 경기 수가 아니므로 라운드당 주 1회씩 27주 리그로 운영하거나, 여러 코트·탁구대에 나누어 진행하세요.",
+        "27ラウンド、合計351試合。参加者名を入力して結果を記録できます。 1人26試合、各ラウンドの休みは1人です。1日で終える試合数ではないため、週1ラウンドで27週間のリーグにするか、複数のコートや台に分けて運営してください。",
+        "351 partidos en 27 rondas. Introduce nombres y registra resultados. Cada participante juega 26 partidos; descansan 1 por ronda. Son demasiados partidos para un día: juega una ronda por semana durante 27 semanas o reparte cada ronda entre varias pistas o mesas."
       ],
       "mode": "league",
       "count": 27
@@ -14232,10 +14232,10 @@ export const expandedPresets = {
         "378 partidos en 27 rondas. Introduce nombres y registra resultados."
       ],
       "guide": [
-        "378 matches across 27 rounds. Enter participant names and record results. Each participant plays 27 matches; each round has 0 resting participant(s). At an illustrative 15 minutes per match on one court, allow 5670 minutes before breaks. Parallel courts can shorten the schedule.",
-        "27라운드, 총 378경기입니다. 참가자 이름을 넣고 결과를 기록하세요. 1인당 27경기이며 매 라운드 휴식 인원은 0명입니다. 예시로 한 코트에서 경기당 15분을 잡으면 휴식 제외 5670분이 필요합니다. 여러 코트로 나누어 운영하세요.",
-        "27ラウンド、合計378試合。参加者名を入力して結果を記録できます。 1人27試合、各ラウンドの休みは0人です。1面で1試合15分と仮定すると休憩を除いて5670分。複数のコートに分けて運営できます。",
-        "378 partidos en 27 rondas. Introduce nombres y registra resultados. Cada participante juega 27 partidos; descansan 0 por ronda. Con 15 minutos por partido en una pista, son 5670 minutos sin pausas. Varias pistas reducen el tiempo."
+        "378 matches across 27 rounds. Enter participant names and record results. Each participant plays 27 matches; each round has 0 resting participant(s). That is too many matches for one day: run one round per weekly session (27 weeks), or split each round across parallel courts or tables.",
+        "27라운드, 총 378경기입니다. 참가자 이름을 넣고 결과를 기록하세요. 1인당 27경기이며 매 라운드 휴식 인원은 0명입니다. 하루에 끝낼 경기 수가 아니므로 라운드당 주 1회씩 27주 리그로 운영하거나, 여러 코트·탁구대에 나누어 진행하세요.",
+        "27ラウンド、合計378試合。参加者名を入力して結果を記録できます。 1人27試合、各ラウンドの休みは0人です。1日で終える試合数ではないため、週1ラウンドで27週間のリーグにするか、複数のコートや台に分けて運営してください。",
+        "378 partidos en 27 rondas. Introduce nombres y registra resultados. Cada participante juega 27 partidos; descansan 0 por ronda. Son demasiados partidos para un día: juega una ronda por semana durante 27 semanas o reparte cada ronda entre varias pistas o mesas."
       ],
       "mode": "league",
       "count": 28
@@ -14255,10 +14255,10 @@ export const expandedPresets = {
         "406 partidos en 29 rondas. Introduce nombres y registra resultados."
       ],
       "guide": [
-        "406 matches across 29 rounds. Enter participant names and record results. Each participant plays 28 matches; each round has 1 resting participant(s). At an illustrative 15 minutes per match on one court, allow 6090 minutes before breaks. Parallel courts can shorten the schedule.",
-        "29라운드, 총 406경기입니다. 참가자 이름을 넣고 결과를 기록하세요. 1인당 28경기이며 매 라운드 휴식 인원은 1명입니다. 예시로 한 코트에서 경기당 15분을 잡으면 휴식 제외 6090분이 필요합니다. 여러 코트로 나누어 운영하세요.",
-        "29ラウンド、合計406試合。参加者名を入力して結果を記録できます。 1人28試合、各ラウンドの休みは1人です。1面で1試合15分と仮定すると休憩を除いて6090分。複数のコートに分けて運営できます。",
-        "406 partidos en 29 rondas. Introduce nombres y registra resultados. Cada participante juega 28 partidos; descansan 1 por ronda. Con 15 minutos por partido en una pista, son 6090 minutos sin pausas. Varias pistas reducen el tiempo."
+        "406 matches across 29 rounds. Enter participant names and record results. Each participant plays 28 matches; each round has 1 resting participant(s). That is too many matches for one day: run one round per weekly session (29 weeks), or split each round across parallel courts or tables.",
+        "29라운드, 총 406경기입니다. 참가자 이름을 넣고 결과를 기록하세요. 1인당 28경기이며 매 라운드 휴식 인원은 1명입니다. 하루에 끝낼 경기 수가 아니므로 라운드당 주 1회씩 29주 리그로 운영하거나, 여러 코트·탁구대에 나누어 진행하세요.",
+        "29ラウンド、合計406試合。参加者名を入力して結果を記録できます。 1人28試合、各ラウンドの休みは1人です。1日で終える試合数ではないため、週1ラウンドで29週間のリーグにするか、複数のコートや台に分けて運営してください。",
+        "406 partidos en 29 rondas. Introduce nombres y registra resultados. Cada participante juega 28 partidos; descansan 1 por ronda. Son demasiados partidos para un día: juega una ronda por semana durante 29 semanas o reparte cada ronda entre varias pistas o mesas."
       ],
       "mode": "league",
       "count": 29
@@ -14278,10 +14278,10 @@ export const expandedPresets = {
         "435 partidos en 29 rondas. Introduce nombres y registra resultados."
       ],
       "guide": [
-        "435 matches across 29 rounds. Enter participant names and record results. Each participant plays 29 matches; each round has 0 resting participant(s). At an illustrative 15 minutes per match on one court, allow 6525 minutes before breaks. Parallel courts can shorten the schedule.",
-        "29라운드, 총 435경기입니다. 참가자 이름을 넣고 결과를 기록하세요. 1인당 29경기이며 매 라운드 휴식 인원은 0명입니다. 예시로 한 코트에서 경기당 15분을 잡으면 휴식 제외 6525분이 필요합니다. 여러 코트로 나누어 운영하세요.",
-        "29ラウンド、合計435試合。参加者名を入力して結果を記録できます。 1人29試合、各ラウンドの休みは0人です。1面で1試合15分と仮定すると休憩を除いて6525分。複数のコートに分けて運営できます。",
-        "435 partidos en 29 rondas. Introduce nombres y registra resultados. Cada participante juega 29 partidos; descansan 0 por ronda. Con 15 minutos por partido en una pista, son 6525 minutos sin pausas. Varias pistas reducen el tiempo."
+        "435 matches across 29 rounds. Enter participant names and record results. Each participant plays 29 matches; each round has 0 resting participant(s). That is too many matches for one day: run one round per weekly session (29 weeks), or split each round across parallel courts or tables.",
+        "29라운드, 총 435경기입니다. 참가자 이름을 넣고 결과를 기록하세요. 1인당 29경기이며 매 라운드 휴식 인원은 0명입니다. 하루에 끝낼 경기 수가 아니므로 라운드당 주 1회씩 29주 리그로 운영하거나, 여러 코트·탁구대에 나누어 진행하세요.",
+        "29ラウンド、合計435試合。参加者名を入力して結果を記録できます。 1人29試合、各ラウンドの休みは0人です。1日で終える試合数ではないため、週1ラウンドで29週間のリーグにするか、複数のコートや台に分けて運営してください。",
+        "435 partidos en 29 rondas. Introduce nombres y registra resultados. Cada participante juega 29 partidos; descansan 0 por ronda. Son demasiados partidos para un día: juega una ronda por semana durante 29 semanas o reparte cada ronda entre varias pistas o mesas."
       ],
       "mode": "league",
       "count": 30
@@ -14301,10 +14301,10 @@ export const expandedPresets = {
         "465 partidos en 31 rondas. Introduce nombres y registra resultados."
       ],
       "guide": [
-        "465 matches across 31 rounds. Enter participant names and record results. Each participant plays 30 matches; each round has 1 resting participant(s). At an illustrative 15 minutes per match on one court, allow 6975 minutes before breaks. Parallel courts can shorten the schedule.",
-        "31라운드, 총 465경기입니다. 참가자 이름을 넣고 결과를 기록하세요. 1인당 30경기이며 매 라운드 휴식 인원은 1명입니다. 예시로 한 코트에서 경기당 15분을 잡으면 휴식 제외 6975분이 필요합니다. 여러 코트로 나누어 운영하세요.",
-        "31ラウンド、合計465試合。参加者名を入力して結果を記録できます。 1人30試合、各ラウンドの休みは1人です。1面で1試合15分と仮定すると休憩を除いて6975分。複数のコートに分けて運営できます。",
-        "465 partidos en 31 rondas. Introduce nombres y registra resultados. Cada participante juega 30 partidos; descansan 1 por ronda. Con 15 minutos por partido en una pista, son 6975 minutos sin pausas. Varias pistas reducen el tiempo."
+        "465 matches across 31 rounds. Enter participant names and record results. Each participant plays 30 matches; each round has 1 resting participant(s). That is too many matches for one day: run one round per weekly session (31 weeks), or split each round across parallel courts or tables.",
+        "31라운드, 총 465경기입니다. 참가자 이름을 넣고 결과를 기록하세요. 1인당 30경기이며 매 라운드 휴식 인원은 1명입니다. 하루에 끝낼 경기 수가 아니므로 라운드당 주 1회씩 31주 리그로 운영하거나, 여러 코트·탁구대에 나누어 진행하세요.",
+        "31ラウンド、合計465試合。参加者名を入力して結果を記録できます。 1人30試合、各ラウンドの休みは1人です。1日で終える試合数ではないため、週1ラウンドで31週間のリーグにするか、複数のコートや台に分けて運営してください。",
+        "465 partidos en 31 rondas. Introduce nombres y registra resultados. Cada participante juega 30 partidos; descansan 1 por ronda. Son demasiados partidos para un día: juega una ronda por semana durante 31 semanas o reparte cada ronda entre varias pistas o mesas."
       ],
       "mode": "league",
       "count": 31
@@ -14324,10 +14324,10 @@ export const expandedPresets = {
         "496 partidos en 31 rondas. Introduce nombres y registra resultados."
       ],
       "guide": [
-        "496 matches across 31 rounds. Enter participant names and record results. Each participant plays 31 matches; each round has 0 resting participant(s). At an illustrative 15 minutes per match on one court, allow 7440 minutes before breaks. Parallel courts can shorten the schedule.",
-        "31라운드, 총 496경기입니다. 참가자 이름을 넣고 결과를 기록하세요. 1인당 31경기이며 매 라운드 휴식 인원은 0명입니다. 예시로 한 코트에서 경기당 15분을 잡으면 휴식 제외 7440분이 필요합니다. 여러 코트로 나누어 운영하세요.",
-        "31ラウンド、合計496試合。参加者名を入力して結果を記録できます。 1人31試合、各ラウンドの休みは0人です。1面で1試合15分と仮定すると休憩を除いて7440分。複数のコートに分けて運営できます。",
-        "496 partidos en 31 rondas. Introduce nombres y registra resultados. Cada participante juega 31 partidos; descansan 0 por ronda. Con 15 minutos por partido en una pista, son 7440 minutos sin pausas. Varias pistas reducen el tiempo."
+        "496 matches across 31 rounds. Enter participant names and record results. Each participant plays 31 matches; each round has 0 resting participant(s). That is too many matches for one day: run one round per weekly session (31 weeks), or split each round across parallel courts or tables.",
+        "31라운드, 총 496경기입니다. 참가자 이름을 넣고 결과를 기록하세요. 1인당 31경기이며 매 라운드 휴식 인원은 0명입니다. 하루에 끝낼 경기 수가 아니므로 라운드당 주 1회씩 31주 리그로 운영하거나, 여러 코트·탁구대에 나누어 진행하세요.",
+        "31ラウンド、合計496試合。参加者名を入力して結果を記録できます。 1人31試合、各ラウンドの休みは0人です。1日で終える試合数ではないため、週1ラウンドで31週間のリーグにするか、複数のコートや台に分けて運営してください。",
+        "496 partidos en 31 rondas. Introduce nombres y registra resultados. Cada participante juega 31 partidos; descansan 0 por ronda. Son demasiados partidos para un día: juega una ronda por semana durante 31 semanas o reparte cada ronda entre varias pistas o mesas."
       ],
       "mode": "league",
       "count": 32
@@ -14347,10 +14347,10 @@ export const expandedPresets = {
         "528 partidos en 33 rondas. Introduce nombres y registra resultados."
       ],
       "guide": [
-        "528 matches across 33 rounds. Enter participant names and record results. Each participant plays 32 matches; each round has 1 resting participant(s). At an illustrative 15 minutes per match on one court, allow 7920 minutes before breaks. Parallel courts can shorten the schedule.",
-        "33라운드, 총 528경기입니다. 참가자 이름을 넣고 결과를 기록하세요. 1인당 32경기이며 매 라운드 휴식 인원은 1명입니다. 예시로 한 코트에서 경기당 15분을 잡으면 휴식 제외 7920분이 필요합니다. 여러 코트로 나누어 운영하세요.",
-        "33ラウンド、合計528試合。参加者名を入力して結果を記録できます。 1人32試合、各ラウンドの休みは1人です。1面で1試合15分と仮定すると休憩を除いて7920分。複数のコートに分けて運営できます。",
-        "528 partidos en 33 rondas. Introduce nombres y registra resultados. Cada participante juega 32 partidos; descansan 1 por ronda. Con 15 minutos por partido en una pista, son 7920 minutos sin pausas. Varias pistas reducen el tiempo."
+        "528 matches across 33 rounds. Enter participant names and record results. Each participant plays 32 matches; each round has 1 resting participant(s). That is too many matches for one day: run one round per weekly session (33 weeks), or split each round across parallel courts or tables.",
+        "33라운드, 총 528경기입니다. 참가자 이름을 넣고 결과를 기록하세요. 1인당 32경기이며 매 라운드 휴식 인원은 1명입니다. 하루에 끝낼 경기 수가 아니므로 라운드당 주 1회씩 33주 리그로 운영하거나, 여러 코트·탁구대에 나누어 진행하세요.",
+        "33ラウンド、合計528試合。参加者名を入力して結果を記録できます。 1人32試合、各ラウンドの休みは1人です。1日で終える試合数ではないため、週1ラウンドで33週間のリーグにするか、複数のコートや台に分けて運営してください。",
+        "528 partidos en 33 rondas. Introduce nombres y registra resultados. Cada participante juega 32 partidos; descansan 1 por ronda. Son demasiados partidos para un día: juega una ronda por semana durante 33 semanas o reparte cada ronda entre varias pistas o mesas."
       ],
       "mode": "league",
       "count": 33
@@ -14370,10 +14370,10 @@ export const expandedPresets = {
         "561 partidos en 33 rondas. Introduce nombres y registra resultados."
       ],
       "guide": [
-        "561 matches across 33 rounds. Enter participant names and record results. Each participant plays 33 matches; each round has 0 resting participant(s). At an illustrative 15 minutes per match on one court, allow 8415 minutes before breaks. Parallel courts can shorten the schedule.",
-        "33라운드, 총 561경기입니다. 참가자 이름을 넣고 결과를 기록하세요. 1인당 33경기이며 매 라운드 휴식 인원은 0명입니다. 예시로 한 코트에서 경기당 15분을 잡으면 휴식 제외 8415분이 필요합니다. 여러 코트로 나누어 운영하세요.",
-        "33ラウンド、合計561試合。参加者名を入力して結果を記録できます。 1人33試合、各ラウンドの休みは0人です。1面で1試合15分と仮定すると休憩を除いて8415分。複数のコートに分けて運営できます。",
-        "561 partidos en 33 rondas. Introduce nombres y registra resultados. Cada participante juega 33 partidos; descansan 0 por ronda. Con 15 minutos por partido en una pista, son 8415 minutos sin pausas. Varias pistas reducen el tiempo."
+        "561 matches across 33 rounds. Enter participant names and record results. Each participant plays 33 matches; each round has 0 resting participant(s). That is too many matches for one day: run one round per weekly session (33 weeks), or split each round across parallel courts or tables.",
+        "33라운드, 총 561경기입니다. 참가자 이름을 넣고 결과를 기록하세요. 1인당 33경기이며 매 라운드 휴식 인원은 0명입니다. 하루에 끝낼 경기 수가 아니므로 라운드당 주 1회씩 33주 리그로 운영하거나, 여러 코트·탁구대에 나누어 진행하세요.",
+        "33ラウンド、合計561試合。参加者名を入力して結果を記録できます。 1人33試合、各ラウンドの休みは0人です。1日で終える試合数ではないため、週1ラウンドで33週間のリーグにするか、複数のコートや台に分けて運営してください。",
+        "561 partidos en 33 rondas. Introduce nombres y registra resultados. Cada participante juega 33 partidos; descansan 0 por ronda. Son demasiados partidos para un día: juega una ronda por semana durante 33 semanas o reparte cada ronda entre varias pistas o mesas."
       ],
       "mode": "league",
       "count": 34
@@ -14393,10 +14393,10 @@ export const expandedPresets = {
         "595 partidos en 35 rondas. Introduce nombres y registra resultados."
       ],
       "guide": [
-        "595 matches across 35 rounds. Enter participant names and record results. Each participant plays 34 matches; each round has 1 resting participant(s). At an illustrative 15 minutes per match on one court, allow 8925 minutes before breaks. Parallel courts can shorten the schedule.",
-        "35라운드, 총 595경기입니다. 참가자 이름을 넣고 결과를 기록하세요. 1인당 34경기이며 매 라운드 휴식 인원은 1명입니다. 예시로 한 코트에서 경기당 15분을 잡으면 휴식 제외 8925분이 필요합니다. 여러 코트로 나누어 운영하세요.",
-        "35ラウンド、合計595試合。参加者名を入力して結果を記録できます。 1人34試合、各ラウンドの休みは1人です。1面で1試合15分と仮定すると休憩を除いて8925分。複数のコートに分けて運営できます。",
-        "595 partidos en 35 rondas. Introduce nombres y registra resultados. Cada participante juega 34 partidos; descansan 1 por ronda. Con 15 minutos por partido en una pista, son 8925 minutos sin pausas. Varias pistas reducen el tiempo."
+        "595 matches across 35 rounds. Enter participant names and record results. Each participant plays 34 matches; each round has 1 resting participant(s). That is too many matches for one day: run one round per weekly session (35 weeks), or split each round across parallel courts or tables.",
+        "35라운드, 총 595경기입니다. 참가자 이름을 넣고 결과를 기록하세요. 1인당 34경기이며 매 라운드 휴식 인원은 1명입니다. 하루에 끝낼 경기 수가 아니므로 라운드당 주 1회씩 35주 리그로 운영하거나, 여러 코트·탁구대에 나누어 진행하세요.",
+        "35ラウンド、合計595試合。参加者名を入力して結果を記録できます。 1人34試合、各ラウンドの休みは1人です。1日で終える試合数ではないため、週1ラウンドで35週間のリーグにするか、複数のコートや台に分けて運営してください。",
+        "595 partidos en 35 rondas. Introduce nombres y registra resultados. Cada participante juega 34 partidos; descansan 1 por ronda. Son demasiados partidos para un día: juega una ronda por semana durante 35 semanas o reparte cada ronda entre varias pistas o mesas."
       ],
       "mode": "league",
       "count": 35
@@ -14405,3 +14405,133 @@ export const expandedPresets = {
 };
 
 expandedPresets.bracket.push(...activityExpansion);
+
+// Club presets added after the 300-activity expansion: the 32-entry
+// knockout and 16-entry round robin sizes table tennis and badminton
+// clubs asked for. Seeding follows entry order, so listing players from
+// the strongest division (부수) down spreads the top seeds; handicaps
+// are agreed at the table and recorded as games won, because the data
+// model has no per-player handicap field.
+const clubPresets = [
+  {
+    "slug": "table-tennis-club-32-knockout",
+    "title": [
+      "Table tennis club · 32 knockout",
+      "탁구 동호회 · 32명 토너먼트",
+      "卓球クラブ · 32名勝ち抜き戦",
+      "Club de tenis de mesa · 32 eliminación"
+    ],
+    "desc": [
+      "31 matches in 5 rounds. Example: 4 playing areas, 12-minute matches, 128 minutes including round breaks.",
+      "5라운드 총 31경기. 탁구대 4대에서 경기당 12분, 라운드 휴식 포함 128분 운영 예시입니다.",
+      "5ラウンドで31試合。会場4面、1試合12分、休憩込み128分の計画例。",
+      "31 partidos en 5 rondas. Ejemplo: 4 zonas, partidos de 12 minutos y 128 minutos con pausas."
+    ],
+    "guide": [
+      "31 matches in 5 rounds. Example: 4 playing areas, 12-minute matches, 128 minutes including round breaks. Enter players from the strongest division down: entry order is the seed order, so top seeds are spread across the draw. If your club uses handicaps by division, agree the points before each match and record games won as the score. Number the tables and ask the winner to report the result before leaving. The plan assumes each round finishes before the next begins, with five-minute round breaks. Actual durations vary.",
+      "5라운드 총 31경기. 탁구대 4대에서 경기당 12분, 라운드 휴식 포함 128분 운영 예시입니다. 부수가 높은 선수부터 입력하세요. 입력 순서가 시드 순서라 상위 시드가 대진표에 골고루 나뉩니다. 부수별 핸디캡을 쓴다면 경기 전에 점수를 합의하고 이긴 게임 수를 점수로 기록하세요. 탁구대에 번호를 붙이고 승자가 자리를 떠나기 전에 결과를 알리게 하세요. 앞 라운드가 모두 끝난 뒤 다음 라운드를 시작하고 라운드 사이 5분을 쉽니다. 실제 소요 시간은 달라집니다.",
+      "5ラウンドで31試合。会場4面、1試合12分、休憩込み128分の計画例。強い選手から順に入力してください。入力順がシード順になるため、上位シードが表に分散します。級別のハンディキャップを使う場合は試合前に点数を合意し、勝ったゲーム数をスコアに記録します。台に番号を付け、勝者は離れる前に結果を報告します。前のラウンド終了後に次へ進み、間に5分休憩します。実際の時間は変わります。",
+      "31 partidos en 5 rondas. Ejemplo: 4 zonas, partidos de 12 minutos y 128 minutos con pausas. Introduce a los jugadores de la división más fuerte a la más débil: el orden de entrada es el orden de cabezas de serie. Si tu club usa hándicaps por división, acuerda los puntos antes de cada partido y registra los juegos ganados. Numera las mesas y pide al ganador que comunique el resultado. Cada ronda termina antes de iniciar la siguiente, con cinco minutos de pausa. La duración real varía."
+    ],
+    "mode": "knockout",
+    "count": 32,
+    "plan": {
+      "courts": 4,
+      "matchMinutes": 12,
+      "breakMinutes": 5,
+      "totalMinutes": 128,
+      "roundMatches": [16, 8, 4, 2, 1]
+    }
+  },
+  {
+    "slug": "badminton-club-32-knockout",
+    "title": [
+      "Badminton club · 32 knockout",
+      "배드민턴 동호회 · 32명 토너먼트",
+      "バドミントンクラブ · 32名勝ち抜き戦",
+      "Club de bádminton · 32 eliminación"
+    ],
+    "desc": [
+      "31 matches in 5 rounds. Example: 4 playing areas, 15-minute matches, 155 minutes including round breaks.",
+      "5라운드 총 31경기. 코트 4면에서 경기당 15분, 라운드 휴식 포함 155분 운영 예시입니다.",
+      "5ラウンドで31試合。会場4面、1試合15分、休憩込み155分の計画例。",
+      "31 partidos en 5 rondas. Ejemplo: 4 zonas, partidos de 15 minutos y 155 minutos con pausas."
+    ],
+    "guide": [
+      "31 matches in 5 rounds. Example: 4 playing areas, 15-minute matches, 155 minutes including round breaks. Enter players or doubles pairs from the strongest division down: entry order is the seed order, so top seeds are spread across the draw. If your club uses handicaps by division, agree the points before each match and record games won as the score. Keep shuttles ready at each court so changeovers fit within the slot. The plan assumes each round finishes before the next begins, with five-minute round breaks. Actual durations vary.",
+      "5라운드 총 31경기. 코트 4면에서 경기당 15분, 라운드 휴식 포함 155분 운영 예시입니다. 급수가 높은 선수나 복식 조부터 입력하세요. 입력 순서가 시드 순서라 상위 시드가 대진표에 골고루 나뉩니다. 급수별 핸디캡을 쓴다면 경기 전에 점수를 합의하고 이긴 게임 수를 점수로 기록하세요. 코트마다 셔틀콕을 준비해 교대 시간이 슬롯 안에 들어가게 하세요. 앞 라운드가 모두 끝난 뒤 다음 라운드를 시작하고 라운드 사이 5분을 쉽니다. 실제 소요 시간은 달라집니다.",
+      "5ラウンドで31試合。会場4面、1試合15分、休憩込み155分の計画例。強い選手やペアから順に入力してください。入力順がシード順になるため、上位シードが表に分散します。級別のハンディキャップを使う場合は試合前に点数を合意し、勝ったゲーム数をスコアに記録します。各コートにシャトルを用意し、交代が枠内に収まるようにします。前のラウンド終了後に次へ進み、間に5分休憩します。実際の時間は変わります。",
+      "31 partidos en 5 rondas. Ejemplo: 4 zonas, partidos de 15 minutos y 155 minutos con pausas. Introduce a los jugadores o parejas de la división más fuerte a la más débil: el orden de entrada es el orden de cabezas de serie. Si tu club usa hándicaps por división, acuerda los puntos antes de cada partido y registra los juegos ganados. Ten volantes listos en cada pista para que el cambio quepa en el turno. Cada ronda termina antes de iniciar la siguiente, con cinco minutos de pausa. La duración real varía."
+    ],
+    "mode": "knockout",
+    "count": 32,
+    "plan": {
+      "courts": 4,
+      "matchMinutes": 15,
+      "breakMinutes": 5,
+      "totalMinutes": 155,
+      "roundMatches": [16, 8, 4, 2, 1]
+    }
+  },
+  {
+    "slug": "table-tennis-club-16-league",
+    "title": [
+      "Table tennis club · 16 round robin",
+      "탁구 동호회 · 16명 풀리그",
+      "卓球クラブ · 16名総当たり",
+      "Club de tenis de mesa · 16 todos contra todos"
+    ],
+    "desc": [
+      "120 matches in 15 rounds. Example: 4 playing areas, 12-minute matches, 430 minutes including round breaks.",
+      "15라운드 총 120경기. 탁구대 4대에서 경기당 12분, 라운드 휴식 포함 430분 운영 예시입니다.",
+      "15ラウンドで120試合。会場4面、1試合12分、休憩込み430分の計画例。",
+      "120 partidos en 15 rondas. Ejemplo: 4 zonas, partidos de 12 minutos y 430 minutos con pausas."
+    ],
+    "guide": [
+      "120 matches in 15 rounds. Example: 4 playing areas, 12-minute matches, 430 minutes including round breaks. Everyone plays everyone once, so seed order does not matter; add the division next to each name if your club tracks it. If your club uses handicaps by division, agree the points before each match and record games won as the score. Split the rounds across two club nights if 430 minutes is too long for one session. League scoring is the tool's simple 3/1/0 system, not sport-specific official rules.",
+      "15라운드 총 120경기. 탁구대 4대에서 경기당 12분, 라운드 휴식 포함 430분 운영 예시입니다. 전원이 서로 한 번씩 경기하므로 시드 순서는 중요하지 않습니다. 부수를 관리한다면 이름 옆에 함께 적어 두세요. 부수별 핸디캡을 쓴다면 경기 전에 점수를 합의하고 이긴 게임 수를 점수로 기록하세요. 430분이 길다면 라운드를 두 번의 모임으로 나누세요. 리그는 도구의 단순 3/1/0 승점이며 종목별 공식 규정이 아닙니다.",
+      "15ラウンドで120試合。会場4面、1試合12分、休憩込み430分の計画例。全員が1回ずつ対戦するためシード順は関係ありません。級を管理する場合は名前の横に書いてください。級別のハンディキャップを使う場合は試合前に点数を合意し、勝ったゲーム数をスコアに記録します。430分が長い場合は2回の集まりに分けてください。リーグの勝点は簡易的な3/1/0で、競技別の公式規則ではありません。",
+      "120 partidos en 15 rondas. Ejemplo: 4 zonas, partidos de 12 minutos y 430 minutos con pausas. Todos juegan contra todos una vez, así que el orden de cabezas de serie no importa; añade la división junto a cada nombre si tu club la registra. Si tu club usa hándicaps por división, acuerda los puntos antes de cada partido y registra los juegos ganados. Reparte las rondas en dos sesiones si 430 minutos es demasiado. La liga usa el sistema simple 3/1/0 de la herramienta, no reglas oficiales del deporte."
+    ],
+    "mode": "league",
+    "count": 16,
+    "plan": {
+      "courts": 4,
+      "matchMinutes": 12,
+      "breakMinutes": 5,
+      "totalMinutes": 430,
+      "roundMatches": [8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8]
+    }
+  },
+  {
+    "slug": "badminton-club-16-league",
+    "title": [
+      "Badminton club · 16 round robin",
+      "배드민턴 동호회 · 16명 풀리그",
+      "バドミントンクラブ · 16名総当たり",
+      "Club de bádminton · 16 todos contra todos"
+    ],
+    "desc": [
+      "120 matches in 15 rounds. Example: 4 playing areas, 12-minute matches, 430 minutes including round breaks.",
+      "15라운드 총 120경기. 코트 4면에서 경기당 12분, 라운드 휴식 포함 430분 운영 예시입니다.",
+      "15ラウンドで120試合。会場4面、1試合12分、休憩込み430分の計画例。",
+      "120 partidos en 15 rondas. Ejemplo: 4 zonas, partidos de 12 minutos y 430 minutos con pausas."
+    ],
+    "guide": [
+      "120 matches in 15 rounds. Example: 4 playing areas, 12-minute matches, 430 minutes including round breaks. The 12-minute slot assumes a shortened format agreed in advance. Everyone plays everyone once, so seed order does not matter; add the division next to each name or pair if your club tracks it. If your club uses handicaps by division, agree the points before each match and record games won as the score. Split the rounds across two club nights if 430 minutes is too long for one session. League scoring is the tool's simple 3/1/0 system, not sport-specific official rules.",
+      "15라운드 총 120경기. 코트 4면에서 경기당 12분, 라운드 휴식 포함 430분 운영 예시입니다. 12분 슬롯은 미리 합의한 단축 경기 방식을 전제로 합니다. 전원이 서로 한 번씩 경기하므로 시드 순서는 중요하지 않습니다. 급수를 관리한다면 이름이나 조 이름 옆에 함께 적어 두세요. 급수별 핸디캡을 쓴다면 경기 전에 점수를 합의하고 이긴 게임 수를 점수로 기록하세요. 430분이 길다면 라운드를 두 번의 모임으로 나누세요. 리그는 도구의 단순 3/1/0 승점이며 종목별 공식 규정이 아닙니다.",
+      "15ラウンドで120試合。会場4面、1試合12分、休憩込み430分の計画例。12分の枠は事前に合意した短縮形式を前提とします。全員が1回ずつ対戦するためシード順は関係ありません。級を管理する場合は名前やペア名の横に書いてください。級別のハンディキャップを使う場合は試合前に点数を合意し、勝ったゲーム数をスコアに記録します。430分が長い場合は2回の集まりに分けてください。リーグの勝点は簡易的な3/1/0で、競技別の公式規則ではありません。",
+      "120 partidos en 15 rondas. Ejemplo: 4 zonas, partidos de 12 minutos y 430 minutos con pausas. El turno de 12 minutos supone un formato acortado acordado de antemano. Todos juegan contra todos una vez, así que el orden de cabezas de serie no importa; añade la división junto a cada nombre o pareja si tu club la registra. Si tu club usa hándicaps por división, acuerda los puntos antes de cada partido y registra los juegos ganados. Reparte las rondas en dos sesiones si 430 minutos es demasiado. La liga usa el sistema simple 3/1/0 de la herramienta, no reglas oficiales del deporte."
+    ],
+    "mode": "league",
+    "count": 16,
+    "plan": {
+      "courts": 4,
+      "matchMinutes": 12,
+      "breakMinutes": 5,
+      "totalMinutes": 430,
+      "roundMatches": [8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8]
+    }
+  }
+];
+expandedPresets.bracket.push(...clubPresets);

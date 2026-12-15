@@ -275,3 +275,26 @@ export function cardLines({ names, mode, rounds, labels }) {
     lines.push(`🏆 ${labels.champion}: ${names[last[0].winner]}`);
   return lines;
 }
+
+// Fresh copy of a tournament for the next meeting: same format, every
+// result cleared. keepNames=false replaces the roster with numbered
+// placeholders of the same size so a new group can type over them.
+export function duplicateTournament(names, mode, { keepNames = true, placeholder = "Player" } = {}) {
+  if (!["knockout", "league"].includes(mode)) throw Error("mode");
+  const nextNames = keepNames
+    ? [...names]
+    : names.map((_, i) => `${placeholder} ${i + 1}`);
+  return {
+    names: nextNames,
+    rounds: mode === "league" ? roundRobin(nextNames) : elimination(nextNames),
+  };
+}
+
+// First round that still has an unfinished playable match; used to open
+// large leagues on the round being played instead of round 1.
+export function firstIncompleteRound(rounds) {
+  const index = rounds.findIndex((round) =>
+    round.some((m) => m.a !== null && m.b !== null && (m.sa === null || m.sb === null)),
+  );
+  return index < 0 ? Math.max(0, rounds.length - 1) : index;
+}

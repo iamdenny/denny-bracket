@@ -172,3 +172,23 @@ test("result card lines cover league standings and knockout champion", async () 
   const koLines = cardLines({ names: ["가", "나"], mode: "knockout", rounds: ko, labels });
   assert.deepEqual(koLines, ["라운드 1", "  가 vs 나  2 : 0", "🏆 우승: 가"]);
 });
+
+test("duplicate tournament clears results and optionally resets the roster", async () => {
+  const { duplicateTournament, firstIncompleteRound } = await import("../src/core.js");
+  const names = ["가", "나", "다", "라"];
+  const league = duplicateTournament(names, "league");
+  assert.deepEqual(league.names, names);
+  assert.notEqual(league.names, names);
+  assert.equal(league.rounds.flat().length, 6);
+  assert.ok(league.rounds.flat().every((m) => m.sa === null && m.sb === null));
+  const reset = duplicateTournament(names, "knockout", { keepNames: false, placeholder: "참가자" });
+  assert.deepEqual(reset.names, ["참가자 1", "참가자 2", "참가자 3", "참가자 4"]);
+  assert.equal(reset.rounds[0].length, 2);
+  assert.throws(() => duplicateTournament(names, "groups"));
+  const rounds = duplicateTournament(names, "league").rounds;
+  assert.equal(firstIncompleteRound(rounds), 0);
+  for (const m of rounds[0]) { m.sa = 1; m.sb = 0; }
+  assert.equal(firstIncompleteRound(rounds), 1);
+  for (const round of rounds) for (const m of round) { m.sa = 1; m.sb = 0; }
+  assert.equal(firstIncompleteRound(rounds), rounds.length - 1);
+});

@@ -60,6 +60,7 @@ const events = new Set([
   "select_discovery",
   "shared_link_open",
   "download_card",
+  "duplicate_tournament",
 ]);
 window.dennyTrack = (event, extra = {}) => {
   if (!(valid && loaded && choice === "granted" && events.has(event))) return;
@@ -69,7 +70,7 @@ window.dennyTrack = (event, extra = {}) => {
     page_location: location.origin + location.pathname,
   };
   // Only aggregate values leave the browser: format and participant count.
-  if (event === "create_tournament") {
+  if (event === "create_tournament" || event === "duplicate_tournament") {
     if (["tournament", "league"].includes(extra.mode)) params.mode = extra.mode;
     if (Number.isInteger(extra.participants_count) &&
         extra.participants_count >= 2 && extra.participants_count <= 64)

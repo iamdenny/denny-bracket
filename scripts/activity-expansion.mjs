@@ -403,24 +403,24 @@ export const activityExpansion = [
       "Encuentro de pickleball · 10 equipos, todos contra todos"
     ],
     "desc": [
-      "45 matches in 9 rounds. Example plan: 2 playing areas, 18-minute slots, about 526 minutes including round breaks.",
-      "9라운드 총 45경기. 경기장 2곳, 경기당 18분, 라운드 휴식 포함 약 526분의 운영 예시입니다.",
-      "9ラウンドで45試合。会場2面、1試合18分、ラウンド間休憩込み約526分の計画例です。",
-      "45 partidos en 9 rondas. Ejemplo: 2 zonas, turnos de 18 minutos y unos 526 minutos con pausas."
+      "45 matches in 9 rounds. Example plan: 3 playing areas, 18-minute slots, about 364 minutes including round breaks.",
+      "9라운드 총 45경기. 경기장 3곳, 경기당 18분, 라운드 휴식 포함 약 364분의 운영 예시입니다.",
+      "9ラウンドで45試合。会場3面、1試合18分、ラウンド間休憩込み約364分の計画例です。",
+      "45 partidos en 9 rondas. Ejemplo: 3 zonas, turnos de 18 minutos y unos 364 minutos con pausas."
     ],
     "guide": [
-      "45 matches in 9 rounds. Example plan: 2 playing areas, 18-minute slots, about 526 minutes including round breaks. Enter fixed pairs if playing doubles. Confirm who provides balls and how courts will be shared before starting. The plan assumes each round finishes before the next begins, with five-minute round breaks. Changeovers must fit within the slot. Actual durations vary. League scoring is the tool’s simple 3/1/0 system, not sport-specific official rules.",
-      "9라운드 총 45경기. 경기장 2곳, 경기당 18분, 라운드 휴식 포함 약 526분의 운영 예시입니다. 복식이면 고정된 조를 입력하세요. 시작 전에 공 준비와 코트 공유 방법을 정하세요. 앞 라운드가 모두 끝난 뒤 다음 라운드를 시작하고 라운드 사이 5분을 쉽니다. 교대 시간은 경기 슬롯에 포함해야 하며 실제 소요 시간은 달라집니다. 리그는 도구의 단순 3/1/0 승점이며 종목별 공식 규정이 아닙니다.",
-      "9ラウンドで45試合。会場2面、1試合18分、ラウンド間休憩込み約526分の計画例です。 ダブルスなら固定ペアを入力します。ボールの準備とコートの分け方を開始前に確認します。 前のラウンド終了後に次へ進み、間に5分休憩します。交代時間も枠内に含めます。実際の時間は変わります。リーグの勝点は簡易的な3/1/0で、競技別の公式規則ではありません。",
-      "45 partidos en 9 rondas. Ejemplo: 2 zonas, turnos de 18 minutos y unos 526 minutos con pausas. Introduce parejas fijas para dobles. Acordad quién trae pelotas y cómo compartir las pistas. Cada ronda termina antes de iniciar la siguiente, con cinco minutos de pausa. El cambio debe caber en el turno; la duración real varía. La liga usa el sistema simple 3/1/0 de la herramienta, no reglas oficiales del deporte."
+      "45 matches in 9 rounds. Example plan: 3 playing areas, 18-minute slots, about 364 minutes including round breaks. Enter fixed pairs if playing doubles. Confirm who provides balls and how courts will be shared before starting. The plan assumes each round finishes before the next begins, with five-minute round breaks. Changeovers must fit within the slot. Actual durations vary. League scoring is the tool’s simple 3/1/0 system, not sport-specific official rules.",
+      "9라운드 총 45경기. 경기장 3곳, 경기당 18분, 라운드 휴식 포함 약 364분의 운영 예시입니다. 복식이면 고정된 조를 입력하세요. 시작 전에 공 준비와 코트 공유 방법을 정하세요. 앞 라운드가 모두 끝난 뒤 다음 라운드를 시작하고 라운드 사이 5분을 쉽니다. 교대 시간은 경기 슬롯에 포함해야 하며 실제 소요 시간은 달라집니다. 리그는 도구의 단순 3/1/0 승점이며 종목별 공식 규정이 아닙니다.",
+      "9ラウンドで45試合。会場3面、1試合18分、ラウンド間休憩込み約364分の計画例です。 ダブルスなら固定ペアを入力します。ボールの準備とコートの分け方を開始前に確認します。 前のラウンド終了後に次へ進み、間に5分休憩します。交代時間も枠内に含めます。実際の時間は変わります。リーグの勝点は簡易的な3/1/0で、競技別の公式規則ではありません。",
+      "45 partidos en 9 rondas. Ejemplo: 3 zonas, turnos de 18 minutos y unos 364 minutos con pausas. Introduce parejas fijas para dobles. Acordad quién trae pelotas y cómo compartir las pistas. Cada ronda termina antes de iniciar la siguiente, con cinco minutos de pausa. El cambio debe caber en el turno; la duración real varía. La liga usa el sistema simple 3/1/0 de la herramienta, no reglas oficiales del deporte."
     ],
     "mode": "league",
     "count": 10,
     "plan": {
-      "courts": 2,
+      "courts": 3,
       "matchMinutes": 18,
       "breakMinutes": 5,
-      "totalMinutes": 526,
+      "totalMinutes": 364,
       "roundMatches": [
         5,
         5,
@@ -548,24 +548,24 @@ export const activityExpansion = [
       "Sesión corta de tenis · 10 equipos, todos contra todos"
     ],
     "desc": [
-      "45 matches in 9 rounds. Example plan: 2 playing areas, 25-minute slots, about 715 minutes including round breaks.",
-      "9라운드 총 45경기. 경기장 2곳, 경기당 25분, 라운드 휴식 포함 약 715분의 운영 예시입니다.",
-      "9ラウンドで45試合。会場2面、1試合25分、ラウンド間休憩込み約715分の計画例です。",
-      "45 partidos en 9 rondas. Ejemplo: 2 zonas, turnos de 25 minutos y unos 715 minutos con pausas."
+      "45 matches in 9 rounds. Example plan: 5 playing areas, 25-minute slots, about 265 minutes including round breaks.",
+      "9라운드 총 45경기. 경기장 5곳, 경기당 25분, 라운드 휴식 포함 약 265분의 운영 예시입니다.",
+      "9ラウンドで45試合。会場5面、1試合25分、ラウンド間休憩込み約265分の計画例です。",
+      "45 partidos en 9 rondas. Ejemplo: 5 zonas, turnos de 25 minutos y unos 265 minutos con pausas."
     ],
     "guide": [
-      "45 matches in 9 rounds. Example plan: 2 playing areas, 25-minute slots, about 715 minutes including round breaks. Agree on a short match format before play. These planning slots are examples and do not guarantee that a tennis match ends on time. The plan assumes each round finishes before the next begins, with five-minute round breaks. Changeovers must fit within the slot. Actual durations vary. League scoring is the tool’s simple 3/1/0 system, not sport-specific official rules.",
-      "9라운드 총 45경기. 경기장 2곳, 경기당 25분, 라운드 휴식 포함 약 715분의 운영 예시입니다. 시작 전에 단축 경기 방식을 합의하세요. 시간 칸은 계획 예시이며 테니스 경기 종료 시간을 보장하지 않습니다. 앞 라운드가 모두 끝난 뒤 다음 라운드를 시작하고 라운드 사이 5분을 쉽니다. 교대 시간은 경기 슬롯에 포함해야 하며 실제 소요 시간은 달라집니다. 리그는 도구의 단순 3/1/0 승점이며 종목별 공식 규정이 아닙니다.",
-      "9ラウンドで45試合。会場2面、1試合25分、ラウンド間休憩込み約715分の計画例です。 短縮形式を事前に決めます。時間枠は計画例であり、試合が時間内に終わる保証ではありません。 前のラウンド終了後に次へ進み、間に5分休憩します。交代時間も枠内に含めます。実際の時間は変わります。リーグの勝点は簡易的な3/1/0で、競技別の公式規則ではありません。",
-      "45 partidos en 9 rondas. Ejemplo: 2 zonas, turnos de 25 minutos y unos 715 minutos con pausas. Acordad un formato corto. Los intervalos son ejemplos y no garantizan la duración del partido. Cada ronda termina antes de iniciar la siguiente, con cinco minutos de pausa. El cambio debe caber en el turno; la duración real varía. La liga usa el sistema simple 3/1/0 de la herramienta, no reglas oficiales del deporte."
+      "45 matches in 9 rounds. Example plan: 5 playing areas, 25-minute slots, about 265 minutes including round breaks. Agree on a short match format before play. These planning slots are examples and do not guarantee that a tennis match ends on time. The plan assumes each round finishes before the next begins, with five-minute round breaks. Changeovers must fit within the slot. Actual durations vary. League scoring is the tool’s simple 3/1/0 system, not sport-specific official rules.",
+      "9라운드 총 45경기. 경기장 5곳, 경기당 25분, 라운드 휴식 포함 약 265분의 운영 예시입니다. 시작 전에 단축 경기 방식을 합의하세요. 시간 칸은 계획 예시이며 테니스 경기 종료 시간을 보장하지 않습니다. 앞 라운드가 모두 끝난 뒤 다음 라운드를 시작하고 라운드 사이 5분을 쉽니다. 교대 시간은 경기 슬롯에 포함해야 하며 실제 소요 시간은 달라집니다. 리그는 도구의 단순 3/1/0 승점이며 종목별 공식 규정이 아닙니다.",
+      "9ラウンドで45試合。会場5面、1試合25分、ラウンド間休憩込み約265分の計画例です。 短縮形式を事前に決めます。時間枠は計画例であり、試合が時間内に終わる保証ではありません。 前のラウンド終了後に次へ進み、間に5分休憩します。交代時間も枠内に含めます。実際の時間は変わります。リーグの勝点は簡易的な3/1/0で、競技別の公式規則ではありません。",
+      "45 partidos en 9 rondas. Ejemplo: 5 zonas, turnos de 25 minutos y unos 265 minutos con pausas. Acordad un formato corto. Los intervalos son ejemplos y no garantizan la duración del partido. Cada ronda termina antes de iniciar la siguiente, con cinco minutos de pausa. El cambio debe caber en el turno; la duración real varía. La liga usa el sistema simple 3/1/0 de la herramienta, no reglas oficiales del deporte."
     ],
     "mode": "league",
     "count": 10,
     "plan": {
-      "courts": 2,
+      "courts": 5,
       "matchMinutes": 25,
       "breakMinutes": 5,
-      "totalMinutes": 715,
+      "totalMinutes": 265,
       "roundMatches": [
         5,
         5,
@@ -693,24 +693,24 @@ export const activityExpansion = [
       "Encuentro de squash · 10 equipos, todos contra todos"
     ],
     "desc": [
-      "45 matches in 9 rounds. Example plan: 2 playing areas, 20-minute slots, about 580 minutes including round breaks.",
-      "9라운드 총 45경기. 경기장 2곳, 경기당 20분, 라운드 휴식 포함 약 580분의 운영 예시입니다.",
-      "9ラウンドで45試合。会場2面、1試合20分、ラウンド間休憩込み約580分の計画例です。",
-      "45 partidos en 9 rondas. Ejemplo: 2 zonas, turnos de 20 minutos y unos 580 minutos con pausas."
+      "45 matches in 9 rounds. Example plan: 3 playing areas, 20-minute slots, about 400 minutes including round breaks.",
+      "9라운드 총 45경기. 경기장 3곳, 경기당 20분, 라운드 휴식 포함 약 400분의 운영 예시입니다.",
+      "9ラウンドで45試合。会場3面、1試合20分、ラウンド間休憩込み約400分の計画例です。",
+      "45 partidos en 9 rondas. Ejemplo: 3 zonas, turnos de 20 minutos y unos 400 minutos con pausas."
     ],
     "guide": [
-      "45 matches in 9 rounds. Example plan: 2 playing areas, 20-minute slots, about 580 minutes including round breaks. Confirm court bookings and allow players to prepare before their court becomes available. Keep a separate list for equipment loans. The plan assumes each round finishes before the next begins, with five-minute round breaks. Changeovers must fit within the slot. Actual durations vary. League scoring is the tool’s simple 3/1/0 system, not sport-specific official rules.",
-      "9라운드 총 45경기. 경기장 2곳, 경기당 20분, 라운드 휴식 포함 약 580분의 운영 예시입니다. 코트 예약을 확인하고 사용할 차례 전에 준비하도록 안내하세요. 장비 대여는 별도 목록으로 관리하세요. 앞 라운드가 모두 끝난 뒤 다음 라운드를 시작하고 라운드 사이 5분을 쉽니다. 교대 시간은 경기 슬롯에 포함해야 하며 실제 소요 시간은 달라집니다. 리그는 도구의 단순 3/1/0 승점이며 종목별 공식 규정이 아닙니다.",
-      "9ラウンドで45試合。会場2面、1試合20分、ラウンド間休憩込み約580分の計画例です。 コート予約を確認し、空く前に準備してもらいます。貸出道具は別の一覧で管理しましょう。 前のラウンド終了後に次へ進み、間に5分休憩します。交代時間も枠内に含めます。実際の時間は変わります。リーグの勝点は簡易的な3/1/0で、競技別の公式規則ではありません。",
-      "45 partidos en 9 rondas. Ejemplo: 2 zonas, turnos de 20 minutos y unos 580 minutos con pausas. Comprueba las reservas y prepara a los jugadores antes de liberar la pista. Lleva una lista aparte del material prestado. Cada ronda termina antes de iniciar la siguiente, con cinco minutos de pausa. El cambio debe caber en el turno; la duración real varía. La liga usa el sistema simple 3/1/0 de la herramienta, no reglas oficiales del deporte."
+      "45 matches in 9 rounds. Example plan: 3 playing areas, 20-minute slots, about 400 minutes including round breaks. Confirm court bookings and allow players to prepare before their court becomes available. Keep a separate list for equipment loans. The plan assumes each round finishes before the next begins, with five-minute round breaks. Changeovers must fit within the slot. Actual durations vary. League scoring is the tool’s simple 3/1/0 system, not sport-specific official rules.",
+      "9라운드 총 45경기. 경기장 3곳, 경기당 20분, 라운드 휴식 포함 약 400분의 운영 예시입니다. 코트 예약을 확인하고 사용할 차례 전에 준비하도록 안내하세요. 장비 대여는 별도 목록으로 관리하세요. 앞 라운드가 모두 끝난 뒤 다음 라운드를 시작하고 라운드 사이 5분을 쉽니다. 교대 시간은 경기 슬롯에 포함해야 하며 실제 소요 시간은 달라집니다. 리그는 도구의 단순 3/1/0 승점이며 종목별 공식 규정이 아닙니다.",
+      "9ラウンドで45試合。会場3面、1試合20分、ラウンド間休憩込み約400分の計画例です。 コート予約を確認し、空く前に準備してもらいます。貸出道具は別の一覧で管理しましょう。 前のラウンド終了後に次へ進み、間に5分休憩します。交代時間も枠内に含めます。実際の時間は変わります。リーグの勝点は簡易的な3/1/0で、競技別の公式規則ではありません。",
+      "45 partidos en 9 rondas. Ejemplo: 3 zonas, turnos de 20 minutos y unos 400 minutos con pausas. Comprueba las reservas y prepara a los jugadores antes de liberar la pista. Lleva una lista aparte del material prestado. Cada ronda termina antes de iniciar la siguiente, con cinco minutos de pausa. El cambio debe caber en el turno; la duración real varía. La liga usa el sistema simple 3/1/0 de la herramienta, no reglas oficiales del deporte."
     ],
     "mode": "league",
     "count": 10,
     "plan": {
-      "courts": 2,
+      "courts": 3,
       "matchMinutes": 20,
       "breakMinutes": 5,
-      "totalMinutes": 580,
+      "totalMinutes": 400,
       "roundMatches": [
         5,
         5,
@@ -838,16 +838,16 @@ export const activityExpansion = [
       "Amistoso de fútbol sala · 10 equipos, todos contra todos"
     ],
     "desc": [
-      "45 matches in 9 rounds. Example plan: 1 playing areas, 20-minute slots, about 940 minutes including round breaks.",
-      "9라운드 총 45경기. 경기장 1곳, 경기당 20분, 라운드 휴식 포함 약 940분의 운영 예시입니다.",
-      "9ラウンドで45試合。会場1面、1試合20分、ラウンド間休憩込み約940分の計画例です。",
-      "45 partidos en 9 rondas. Ejemplo: 1 zonas, turnos de 20 minutos y unos 940 minutos con pausas."
+      "45 matches in 9 rounds. Example: one round per weekly session on 1 playing area, about 105 minutes per round including a break — a 9-week league, not a single day.",
+      "9라운드 총 45경기. 경기장 1곳에서 라운드당 휴식 포함 약 105분씩, 주 1라운드 9주 리그 운영 예시입니다. 하루 일정으로 몰아서 하지 마세요.",
+      "9ラウンドで45試合。会場1面で1ラウンド休憩込み約105分、週1ラウンドの9週間リーグとしての計画例です。1日で終える日程ではありません。",
+      "45 partidos en 9 rondas. Ejemplo: una ronda por semana en 1 zona, unos 105 minutos por ronda con pausa: una liga de 9 semanas, no un solo día."
     ],
     "guide": [
-      "45 matches in 9 rounds. Example plan: 1 playing areas, 20-minute slots, about 940 minutes including round breaks. Use team names and publish the local time limit. Record team scores; agree beforehand how a tied knockout match will be resolved. The plan assumes each round finishes before the next begins, with five-minute round breaks. Changeovers must fit within the slot. Actual durations vary. League scoring is the tool’s simple 3/1/0 system, not sport-specific official rules.",
-      "9라운드 총 45경기. 경기장 1곳, 경기당 20분, 라운드 휴식 포함 약 940분의 운영 예시입니다. 팀 이름과 자체 경기 시간을 공지하세요. 팀 점수를 기록하고 토너먼트 무승부 처리 방식을 미리 정하세요. 앞 라운드가 모두 끝난 뒤 다음 라운드를 시작하고 라운드 사이 5분을 쉽니다. 교대 시간은 경기 슬롯에 포함해야 하며 실제 소요 시간은 달라집니다. 리그는 도구의 단순 3/1/0 승점이며 종목별 공식 규정이 아닙니다.",
-      "9ラウンドで45試合。会場1面、1試合20分、ラウンド間休憩込み約940分の計画例です。 チーム名と独自の制限時間を案内します。得点を記録し、トーナメントの同点処理は事前に決めます。 前のラウンド終了後に次へ進み、間に5分休憩します。交代時間も枠内に含めます。実際の時間は変わります。リーグの勝点は簡易的な3/1/0で、競技別の公式規則ではありません。",
-      "45 partidos en 9 rondas. Ejemplo: 1 zonas, turnos de 20 minutos y unos 940 minutos con pausas. Usa nombres de equipos y publica el límite local. Acordad cómo resolver un empate en eliminatorias. Cada ronda termina antes de iniciar la siguiente, con cinco minutos de pausa. El cambio debe caber en el turno; la duración real varía. La liga usa el sistema simple 3/1/0 de la herramienta, no reglas oficiales del deporte."
+      "45 matches in 9 rounds. Example: one round per weekly session on 1 playing area, about 105 minutes per round including a break — a 9-week league, not a single day. Use team names and publish the local time limit. Record team scores; agree beforehand how a tied knockout match will be resolved. The plan assumes each round finishes before the next begins, with five-minute round breaks. Changeovers must fit within the slot. Actual durations vary. League scoring is the tool’s simple 3/1/0 system, not sport-specific official rules.",
+      "9라운드 총 45경기. 경기장 1곳에서 라운드당 휴식 포함 약 105분씩, 주 1라운드 9주 리그 운영 예시입니다. 하루 일정으로 몰아서 하지 마세요. 팀 이름과 자체 경기 시간을 공지하세요. 팀 점수를 기록하고 토너먼트 무승부 처리 방식을 미리 정하세요. 앞 라운드가 모두 끝난 뒤 다음 라운드를 시작하고 라운드 사이 5분을 쉽니다. 교대 시간은 경기 슬롯에 포함해야 하며 실제 소요 시간은 달라집니다. 리그는 도구의 단순 3/1/0 승점이며 종목별 공식 규정이 아닙니다.",
+      "9ラウンドで45試合。会場1面で1ラウンド休憩込み約105分、週1ラウンドの9週間リーグとしての計画例です。1日で終える日程ではありません。 チーム名と独自の制限時間を案内します。得点を記録し、トーナメントの同点処理は事前に決めます。 前のラウンド終了後に次へ進み、間に5分休憩します。交代時間も枠内に含めます。実際の時間は変わります。リーグの勝点は簡易的な3/1/0で、競技別の公式規則ではありません。",
+      "45 partidos en 9 rondas. Ejemplo: una ronda por semana en 1 zona, unos 105 minutos por ronda con pausa: una liga de 9 semanas, no un solo día. Usa nombres de equipos y publica el límite local. Acordad cómo resolver un empate en eliminatorias. Cada ronda termina antes de iniciar la siguiente, con cinco minutos de pausa. El cambio debe caber en el turno; la duración real varía. La liga usa el sistema simple 3/1/0 de la herramienta, no reglas oficiales del deporte."
     ],
     "mode": "league",
     "count": 10,
@@ -983,16 +983,16 @@ export const activityExpansion = [
       "Baloncesto de media pista · 10 equipos, todos contra todos"
     ],
     "desc": [
-      "45 matches in 9 rounds. Example plan: 1 playing areas, 15-minute slots, about 715 minutes including round breaks.",
-      "9라운드 총 45경기. 경기장 1곳, 경기당 15분, 라운드 휴식 포함 약 715분의 운영 예시입니다.",
-      "9ラウンドで45試合。会場1面、1試合15分、ラウンド間休憩込み約715分の計画例です。",
-      "45 partidos en 9 rondas. Ejemplo: 1 zonas, turnos de 15 minutos y unos 715 minutos con pausas."
+      "45 matches in 9 rounds. Example: one round per weekly session on 1 playing area, about 80 minutes per round including a break — a 9-week league, not a single day.",
+      "9라운드 총 45경기. 경기장 1곳에서 라운드당 휴식 포함 약 80분씩, 주 1라운드 9주 리그 운영 예시입니다. 하루 일정으로 몰아서 하지 마세요.",
+      "9ラウンドで45試合。会場1面で1ラウンド休憩込み約80分、週1ラウンドの9週間リーグとしての計画例です。1日で終える日程ではありません。",
+      "45 partidos en 9 rondas. Ejemplo: una ronda por semana en 1 zona, unos 80 minutos por ronda con pausa: una liga de 9 semanas, no un solo día."
     ],
     "guide": [
-      "45 matches in 9 rounds. Example plan: 1 playing areas, 15-minute slots, about 715 minutes including round breaks. Enter teams rather than individual players. Set a local scoring target and explain possession changes before the first match. The plan assumes each round finishes before the next begins, with five-minute round breaks. Changeovers must fit within the slot. Actual durations vary. League scoring is the tool’s simple 3/1/0 system, not sport-specific official rules.",
-      "9라운드 총 45경기. 경기장 1곳, 경기당 15분, 라운드 휴식 포함 약 715분의 운영 예시입니다. 개인 대신 팀을 입력하세요. 자체 목표 점수와 공격권 전환 방식을 첫 경기 전에 설명하세요. 앞 라운드가 모두 끝난 뒤 다음 라운드를 시작하고 라운드 사이 5분을 쉽니다. 교대 시간은 경기 슬롯에 포함해야 하며 실제 소요 시간은 달라집니다. 리그는 도구의 단순 3/1/0 승점이며 종목별 공식 규정이 아닙니다.",
-      "9ラウンドで45試合。会場1面、1試合15分、ラウンド間休憩込み約715分の計画例です。 個人でなくチームを入力します。目標得点と攻撃権の交代方法を最初に説明しましょう。 前のラウンド終了後に次へ進み、間に5分休憩します。交代時間も枠内に含めます。実際の時間は変わります。リーグの勝点は簡易的な3/1/0で、競技別の公式規則ではありません。",
-      "45 partidos en 9 rondas. Ejemplo: 1 zonas, turnos de 15 minutos y unos 715 minutos con pausas. Introduce equipos. Fija el objetivo de puntos local y explica los cambios de posesión antes del primer partido. Cada ronda termina antes de iniciar la siguiente, con cinco minutos de pausa. El cambio debe caber en el turno; la duración real varía. La liga usa el sistema simple 3/1/0 de la herramienta, no reglas oficiales del deporte."
+      "45 matches in 9 rounds. Example: one round per weekly session on 1 playing area, about 80 minutes per round including a break — a 9-week league, not a single day. Enter teams rather than individual players. Set a local scoring target and explain possession changes before the first match. The plan assumes each round finishes before the next begins, with five-minute round breaks. Changeovers must fit within the slot. Actual durations vary. League scoring is the tool’s simple 3/1/0 system, not sport-specific official rules.",
+      "9라운드 총 45경기. 경기장 1곳에서 라운드당 휴식 포함 약 80분씩, 주 1라운드 9주 리그 운영 예시입니다. 하루 일정으로 몰아서 하지 마세요. 개인 대신 팀을 입력하세요. 자체 목표 점수와 공격권 전환 방식을 첫 경기 전에 설명하세요. 앞 라운드가 모두 끝난 뒤 다음 라운드를 시작하고 라운드 사이 5분을 쉽니다. 교대 시간은 경기 슬롯에 포함해야 하며 실제 소요 시간은 달라집니다. 리그는 도구의 단순 3/1/0 승점이며 종목별 공식 규정이 아닙니다.",
+      "9ラウンドで45試合。会場1面で1ラウンド休憩込み約80分、週1ラウンドの9週間リーグとしての計画例です。1日で終える日程ではありません。 個人でなくチームを入力します。目標得点と攻撃権の交代方法を最初に説明しましょう。 前のラウンド終了後に次へ進み、間に5分休憩します。交代時間も枠内に含めます。実際の時間は変わります。リーグの勝点は簡易的な3/1/0で、競技別の公式規則ではありません。",
+      "45 partidos en 9 rondas. Ejemplo: una ronda por semana en 1 zona, unos 80 minutos por ronda con pausa: una liga de 9 semanas, no un solo día. Introduce equipos. Fija el objetivo de puntos local y explica los cambios de posesión antes del primer partido. Cada ronda termina antes de iniciar la siguiente, con cinco minutos de pausa. El cambio debe caber en el turno; la duración real varía. La liga usa el sistema simple 3/1/0 de la herramienta, no reglas oficiales del deporte."
     ],
     "mode": "league",
     "count": 10,
@@ -1128,16 +1128,16 @@ export const activityExpansion = [
       "Amistoso de voleibol · 10 equipos, todos contra todos"
     ],
     "desc": [
-      "45 matches in 9 rounds. Example plan: 1 playing areas, 25-minute slots, about 1165 minutes including round breaks.",
-      "9라운드 총 45경기. 경기장 1곳, 경기당 25분, 라운드 휴식 포함 약 1165분의 운영 예시입니다.",
-      "9ラウンドで45試合。会場1面、1試合25分、ラウンド間休憩込み約1165分の計画例です。",
-      "45 partidos en 9 rondas. Ejemplo: 1 zonas, turnos de 25 minutos y unos 1165 minutos con pausas."
+      "45 matches in 9 rounds. Example: one round per weekly session on 1 playing area, about 130 minutes per round including a break — a 9-week league, not a single day.",
+      "9라운드 총 45경기. 경기장 1곳에서 라운드당 휴식 포함 약 130분씩, 주 1라운드 9주 리그 운영 예시입니다. 하루 일정으로 몰아서 하지 마세요.",
+      "9ラウンドで45試合。会場1面で1ラウンド休憩込み約130分、週1ラウンドの9週間リーグとしての計画例です。1日で終える日程ではありません。",
+      "45 partidos en 9 rondas. Ejemplo: una ronda por semana en 1 zona, unos 130 minutos por ronda con pausa: una liga de 9 semanas, no un solo día."
     ],
     "guide": [
-      "45 matches in 9 rounds. Example plan: 1 playing areas, 25-minute slots, about 1165 minutes including round breaks. Use fixed team rosters and arrange an available scorekeeper. The time estimate is for planning, not an official set duration. The plan assumes each round finishes before the next begins, with five-minute round breaks. Changeovers must fit within the slot. Actual durations vary. League scoring is the tool’s simple 3/1/0 system, not sport-specific official rules.",
-      "9라운드 총 45경기. 경기장 1곳, 경기당 25분, 라운드 휴식 포함 약 1165분의 운영 예시입니다. 팀 명단을 고정하고 기록원을 정하세요. 시간 추정은 계획용이며 공식 세트 시간이 아닙니다. 앞 라운드가 모두 끝난 뒤 다음 라운드를 시작하고 라운드 사이 5분을 쉽니다. 교대 시간은 경기 슬롯에 포함해야 하며 실제 소요 시간은 달라집니다. 리그는 도구의 단순 3/1/0 승점이며 종목별 공식 규정이 아닙니다.",
-      "9ラウンドで45試合。会場1面、1試合25分、ラウンド間休憩込み約1165分の計画例です。 チームを固定し、得点係を用意します。時間は計画用で、公式なセット時間ではありません。 前のラウンド終了後に次へ進み、間に5分休憩します。交代時間も枠内に含めます。実際の時間は変わります。リーグの勝点は簡易的な3/1/0で、競技別の公式規則ではありません。",
-      "45 partidos en 9 rondas. Ejemplo: 1 zonas, turnos de 25 minutos y unos 1165 minutos con pausas. Fija las plantillas y asigna una persona al marcador. El tiempo es orientativo, no una duración oficial de set. Cada ronda termina antes de iniciar la siguiente, con cinco minutos de pausa. El cambio debe caber en el turno; la duración real varía. La liga usa el sistema simple 3/1/0 de la herramienta, no reglas oficiales del deporte."
+      "45 matches in 9 rounds. Example: one round per weekly session on 1 playing area, about 130 minutes per round including a break — a 9-week league, not a single day. Use fixed team rosters and arrange an available scorekeeper. The time estimate is for planning, not an official set duration. The plan assumes each round finishes before the next begins, with five-minute round breaks. Changeovers must fit within the slot. Actual durations vary. League scoring is the tool’s simple 3/1/0 system, not sport-specific official rules.",
+      "9라운드 총 45경기. 경기장 1곳에서 라운드당 휴식 포함 약 130분씩, 주 1라운드 9주 리그 운영 예시입니다. 하루 일정으로 몰아서 하지 마세요. 팀 명단을 고정하고 기록원을 정하세요. 시간 추정은 계획용이며 공식 세트 시간이 아닙니다. 앞 라운드가 모두 끝난 뒤 다음 라운드를 시작하고 라운드 사이 5분을 쉽니다. 교대 시간은 경기 슬롯에 포함해야 하며 실제 소요 시간은 달라집니다. 리그는 도구의 단순 3/1/0 승점이며 종목별 공식 규정이 아닙니다.",
+      "9ラウンドで45試合。会場1面で1ラウンド休憩込み約130分、週1ラウンドの9週間リーグとしての計画例です。1日で終える日程ではありません。 チームを固定し、得点係を用意します。時間は計画用で、公式なセット時間ではありません。 前のラウンド終了後に次へ進み、間に5分休憩します。交代時間も枠内に含めます。実際の時間は変わります。リーグの勝点は簡易的な3/1/0で、競技別の公式規則ではありません。",
+      "45 partidos en 9 rondas. Ejemplo: una ronda por semana en 1 zona, unos 130 minutos por ronda con pausa: una liga de 9 semanas, no un solo día. Fija las plantillas y asigna una persona al marcador. El tiempo es orientativo, no una duración oficial de set. Cada ronda termina antes de iniciar la siguiente, con cinco minutos de pausa. El cambio debe caber en el turno; la duración real varía. La liga usa el sistema simple 3/1/0 de la herramienta, no reglas oficiales del deporte."
     ],
     "mode": "league",
     "count": 10,
@@ -1273,16 +1273,16 @@ export const activityExpansion = [
       "Mini balonmano · 10 equipos, todos contra todos"
     ],
     "desc": [
-      "45 matches in 9 rounds. Example plan: 1 playing areas, 18-minute slots, about 850 minutes including round breaks.",
-      "9라운드 총 45경기. 경기장 1곳, 경기당 18분, 라운드 휴식 포함 약 850분의 운영 예시입니다.",
-      "9ラウンドで45試合。会場1面、1試合18分、ラウンド間休憩込み約850分の計画例です。",
-      "45 partidos en 9 rondas. Ejemplo: 1 zonas, turnos de 18 minutos y unos 850 minutos con pausas."
+      "45 matches in 9 rounds. Example: one round per weekly session on 1 playing area, about 95 minutes per round including a break — a 9-week league, not a single day.",
+      "9라운드 총 45경기. 경기장 1곳에서 라운드당 휴식 포함 약 95분씩, 주 1라운드 9주 리그 운영 예시입니다. 하루 일정으로 몰아서 하지 마세요.",
+      "9ラウンドで45試合。会場1面で1ラウンド休憩込み約95分、週1ラウンドの9週間リーグとしての計画例です。1日で終える日程ではありません。",
+      "45 partidos en 9 rondas. Ejemplo: una ronda por semana en 1 zona, unos 95 minutos por ronda con pausa: una liga de 9 semanas, no un solo día."
     ],
     "guide": [
-      "45 matches in 9 rounds. Example plan: 1 playing areas, 18-minute slots, about 850 minutes including round breaks. Check the playing area and team readiness before each round. Publish rest breaks separately from the match clock. The plan assumes each round finishes before the next begins, with five-minute round breaks. Changeovers must fit within the slot. Actual durations vary. League scoring is the tool’s simple 3/1/0 system, not sport-specific official rules.",
-      "9라운드 총 45경기. 경기장 1곳, 경기당 18분, 라운드 휴식 포함 약 850분의 운영 예시입니다. 라운드마다 경기 구역과 팀 준비 상태를 확인하세요. 경기 시간과 휴식 시간을 구분해 공지하세요. 앞 라운드가 모두 끝난 뒤 다음 라운드를 시작하고 라운드 사이 5분을 쉽니다. 교대 시간은 경기 슬롯에 포함해야 하며 실제 소요 시간은 달라집니다. 리그는 도구의 단순 3/1/0 승점이며 종목별 공식 규정이 아닙니다.",
-      "9ラウンドで45試合。会場1面、1試合18分、ラウンド間休憩込み約850分の計画例です。 毎ラウンド、会場とチームの準備を確認します。休憩と試合時間は分けて案内しましょう。 前のラウンド終了後に次へ進み、間に5分休憩します。交代時間も枠内に含めます。実際の時間は変わります。リーグの勝点は簡易的な3/1/0で、競技別の公式規則ではありません。",
-      "45 partidos en 9 rondas. Ejemplo: 1 zonas, turnos de 18 minutos y unos 850 minutos con pausas. Comprueba el espacio y los equipos en cada ronda. Publica los descansos por separado del tiempo de juego. Cada ronda termina antes de iniciar la siguiente, con cinco minutos de pausa. El cambio debe caber en el turno; la duración real varía. La liga usa el sistema simple 3/1/0 de la herramienta, no reglas oficiales del deporte."
+      "45 matches in 9 rounds. Example: one round per weekly session on 1 playing area, about 95 minutes per round including a break — a 9-week league, not a single day. Check the playing area and team readiness before each round. Publish rest breaks separately from the match clock. The plan assumes each round finishes before the next begins, with five-minute round breaks. Changeovers must fit within the slot. Actual durations vary. League scoring is the tool’s simple 3/1/0 system, not sport-specific official rules.",
+      "9라운드 총 45경기. 경기장 1곳에서 라운드당 휴식 포함 약 95분씩, 주 1라운드 9주 리그 운영 예시입니다. 하루 일정으로 몰아서 하지 마세요. 라운드마다 경기 구역과 팀 준비 상태를 확인하세요. 경기 시간과 휴식 시간을 구분해 공지하세요. 앞 라운드가 모두 끝난 뒤 다음 라운드를 시작하고 라운드 사이 5분을 쉽니다. 교대 시간은 경기 슬롯에 포함해야 하며 실제 소요 시간은 달라집니다. 리그는 도구의 단순 3/1/0 승점이며 종목별 공식 규정이 아닙니다.",
+      "9ラウンドで45試合。会場1面で1ラウンド休憩込み約95分、週1ラウンドの9週間リーグとしての計画例です。1日で終える日程ではありません。 毎ラウンド、会場とチームの準備を確認します。休憩と試合時間は分けて案内しましょう。 前のラウンド終了後に次へ進み、間に5分休憩します。交代時間も枠内に含めます。実際の時間は変わります。リーグの勝点は簡易的な3/1/0で、競技別の公式規則ではありません。",
+      "45 partidos en 9 rondas. Ejemplo: una ronda por semana en 1 zona, unos 95 minutos por ronda con pausa: una liga de 9 semanas, no un solo día. Comprueba el espacio y los equipos en cada ronda. Publica los descansos por separado del tiempo de juego. Cada ronda termina antes de iniciar la siguiente, con cinco minutos de pausa. El cambio debe caber en el turno; la duración real varía. La liga usa el sistema simple 3/1/0 de la herramienta, no reglas oficiales del deporte."
     ],
     "mode": "league",
     "count": 10,
@@ -1418,16 +1418,16 @@ export const activityExpansion = [
       "Club de floorball · 10 equipos, todos contra todos"
     ],
     "desc": [
-      "45 matches in 9 rounds. Example plan: 1 playing areas, 20-minute slots, about 940 minutes including round breaks.",
-      "9라운드 총 45경기. 경기장 1곳, 경기당 20분, 라운드 휴식 포함 약 940분의 운영 예시입니다.",
-      "9ラウンドで45試合。会場1面、1試合20分、ラウンド間休憩込み約940分の計画例です。",
-      "45 partidos en 9 rondas. Ejemplo: 1 zonas, turnos de 20 minutos y unos 940 minutos con pausas."
+      "45 matches in 9 rounds. Example: one round per weekly session on 1 playing area, about 105 minutes per round including a break — a 9-week league, not a single day.",
+      "9라운드 총 45경기. 경기장 1곳에서 라운드당 휴식 포함 약 105분씩, 주 1라운드 9주 리그 운영 예시입니다. 하루 일정으로 몰아서 하지 마세요.",
+      "9ラウンドで45試合。会場1面で1ラウンド休憩込み約105分、週1ラウンドの9週間リーグとしての計画例です。1日で終える日程ではありません。",
+      "45 partidos en 9 rondas. Ejemplo: una ronda por semana en 1 zona, unos 105 minutos por ronda con pausa: una liga de 9 semanas, no un solo día."
     ],
     "guide": [
-      "45 matches in 9 rounds. Example plan: 1 playing areas, 20-minute slots, about 940 minutes including round breaks. Choose a score reporter for each team and confirm local equipment rules. Keep the entrance to the playing area clear. The plan assumes each round finishes before the next begins, with five-minute round breaks. Changeovers must fit within the slot. Actual durations vary. League scoring is the tool’s simple 3/1/0 system, not sport-specific official rules.",
-      "9라운드 총 45경기. 경기장 1곳, 경기당 20분, 라운드 휴식 포함 약 940분의 운영 예시입니다. 팀마다 결과 담당자를 정하고 자체 장비 규칙을 확인하세요. 경기장 입구를 비워 두세요. 앞 라운드가 모두 끝난 뒤 다음 라운드를 시작하고 라운드 사이 5분을 쉽니다. 교대 시간은 경기 슬롯에 포함해야 하며 실제 소요 시간은 달라집니다. 리그는 도구의 단순 3/1/0 승점이며 종목별 공식 규정이 아닙니다.",
-      "9ラウンドで45試合。会場1面、1試合20分、ラウンド間休憩込み約940分の計画例です。 各チームに報告係を決め、用具の規則を確認します。競技エリアの入口を空けておきましょう。 前のラウンド終了後に次へ進み、間に5分休憩します。交代時間も枠内に含めます。実際の時間は変わります。リーグの勝点は簡易的な3/1/0で、競技別の公式規則ではありません。",
-      "45 partidos en 9 rondas. Ejemplo: 1 zonas, turnos de 20 minutos y unos 940 minutos con pausas. Asigna un responsable del resultado por equipo y confirma las reglas de material. Mantén libre el acceso. Cada ronda termina antes de iniciar la siguiente, con cinco minutos de pausa. El cambio debe caber en el turno; la duración real varía. La liga usa el sistema simple 3/1/0 de la herramienta, no reglas oficiales del deporte."
+      "45 matches in 9 rounds. Example: one round per weekly session on 1 playing area, about 105 minutes per round including a break — a 9-week league, not a single day. Choose a score reporter for each team and confirm local equipment rules. Keep the entrance to the playing area clear. The plan assumes each round finishes before the next begins, with five-minute round breaks. Changeovers must fit within the slot. Actual durations vary. League scoring is the tool’s simple 3/1/0 system, not sport-specific official rules.",
+      "9라운드 총 45경기. 경기장 1곳에서 라운드당 휴식 포함 약 105분씩, 주 1라운드 9주 리그 운영 예시입니다. 하루 일정으로 몰아서 하지 마세요. 팀마다 결과 담당자를 정하고 자체 장비 규칙을 확인하세요. 경기장 입구를 비워 두세요. 앞 라운드가 모두 끝난 뒤 다음 라운드를 시작하고 라운드 사이 5분을 쉽니다. 교대 시간은 경기 슬롯에 포함해야 하며 실제 소요 시간은 달라집니다. 리그는 도구의 단순 3/1/0 승점이며 종목별 공식 규정이 아닙니다.",
+      "9ラウンドで45試合。会場1面で1ラウンド休憩込み約105分、週1ラウンドの9週間リーグとしての計画例です。1日で終える日程ではありません。 各チームに報告係を決め、用具の規則を確認します。競技エリアの入口を空けておきましょう。 前のラウンド終了後に次へ進み、間に5分休憩します。交代時間も枠内に含めます。実際の時間は変わります。リーグの勝点は簡易的な3/1/0で、競技別の公式規則ではありません。",
+      "45 partidos en 9 rondas. Ejemplo: una ronda por semana en 1 zona, unos 105 minutos por ronda con pausa: una liga de 9 semanas, no un solo día. Asigna un responsable del resultado por equipo y confirma las reglas de material. Mantén libre el acceso. Cada ronda termina antes de iniciar la siguiente, con cinco minutos de pausa. El cambio debe caber en el turno; la duración real varía. La liga usa el sistema simple 3/1/0 de la herramienta, no reglas oficiales del deporte."
     ],
     "mode": "league",
     "count": 10,
@@ -1563,16 +1563,16 @@ export const activityExpansion = [
       "Amistoso de ultimate · 10 equipos, todos contra todos"
     ],
     "desc": [
-      "45 matches in 9 rounds. Example plan: 1 playing areas, 25-minute slots, about 1165 minutes including round breaks.",
-      "9라운드 총 45경기. 경기장 1곳, 경기당 25분, 라운드 휴식 포함 약 1165분의 운영 예시입니다.",
-      "9ラウンドで45試合。会場1面、1試合25分、ラウンド間休憩込み約1165分の計画例です。",
-      "45 partidos en 9 rondas. Ejemplo: 1 zonas, turnos de 25 minutos y unos 1165 minutos con pausas."
+      "45 matches in 9 rounds. Example: one round per weekly session on 1 playing area, about 130 minutes per round including a break — a 9-week league, not a single day.",
+      "9라운드 총 45경기. 경기장 1곳에서 라운드당 휴식 포함 약 130분씩, 주 1라운드 9주 리그 운영 예시입니다. 하루 일정으로 몰아서 하지 마세요.",
+      "9ラウンドで45試合。会場1面で1ラウンド休憩込み約130分、週1ラウンドの9週間リーグとしての計画例です。1日で終える日程ではありません。",
+      "45 partidos en 9 rondas. Ejemplo: una ronda por semana en 1 zona, unos 130 minutos por ronda con pausa: una liga de 9 semanas, no un solo día."
     ],
     "guide": [
-      "45 matches in 9 rounds. Example plan: 1 playing areas, 25-minute slots, about 1165 minutes including round breaks. Agree on a local points or time cap. Ask both teams to confirm the final score before advancing the bracket. The plan assumes each round finishes before the next begins, with five-minute round breaks. Changeovers must fit within the slot. Actual durations vary. League scoring is the tool’s simple 3/1/0 system, not sport-specific official rules.",
-      "9라운드 총 45경기. 경기장 1곳, 경기당 25분, 라운드 휴식 포함 약 1165분의 운영 예시입니다. 자체 점수 또는 시간 제한을 합의하세요. 대진을 진행하기 전에 두 팀이 최종 점수를 확인하게 하세요. 앞 라운드가 모두 끝난 뒤 다음 라운드를 시작하고 라운드 사이 5분을 쉽니다. 교대 시간은 경기 슬롯에 포함해야 하며 실제 소요 시간은 달라집니다. 리그는 도구의 단순 3/1/0 승점이며 종목별 공식 규정이 아닙니다.",
-      "9ラウンドで45試合。会場1面、1試合25分、ラウンド間休憩込み約1165分の計画例です。 独自の得点上限か時間制限を決めます。次へ進む前に両チームで最終得点を確認しましょう。 前のラウンド終了後に次へ進み、間に5分休憩します。交代時間も枠内に含めます。実際の時間は変わります。リーグの勝点は簡易的な3/1/0で、競技別の公式規則ではありません。",
-      "45 partidos en 9 rondas. Ejemplo: 1 zonas, turnos de 25 minutos y unos 1165 minutos con pausas. Acordad un límite local de puntos o tiempo. Ambos equipos deben confirmar el resultado antes de avanzar. Cada ronda termina antes de iniciar la siguiente, con cinco minutos de pausa. El cambio debe caber en el turno; la duración real varía. La liga usa el sistema simple 3/1/0 de la herramienta, no reglas oficiales del deporte."
+      "45 matches in 9 rounds. Example: one round per weekly session on 1 playing area, about 130 minutes per round including a break — a 9-week league, not a single day. Agree on a local points or time cap. Ask both teams to confirm the final score before advancing the bracket. The plan assumes each round finishes before the next begins, with five-minute round breaks. Changeovers must fit within the slot. Actual durations vary. League scoring is the tool’s simple 3/1/0 system, not sport-specific official rules.",
+      "9라운드 총 45경기. 경기장 1곳에서 라운드당 휴식 포함 약 130분씩, 주 1라운드 9주 리그 운영 예시입니다. 하루 일정으로 몰아서 하지 마세요. 자체 점수 또는 시간 제한을 합의하세요. 대진을 진행하기 전에 두 팀이 최종 점수를 확인하게 하세요. 앞 라운드가 모두 끝난 뒤 다음 라운드를 시작하고 라운드 사이 5분을 쉽니다. 교대 시간은 경기 슬롯에 포함해야 하며 실제 소요 시간은 달라집니다. 리그는 도구의 단순 3/1/0 승점이며 종목별 공식 규정이 아닙니다.",
+      "9ラウンドで45試合。会場1面で1ラウンド休憩込み約130分、週1ラウンドの9週間リーグとしての計画例です。1日で終える日程ではありません。 独自の得点上限か時間制限を決めます。次へ進む前に両チームで最終得点を確認しましょう。 前のラウンド終了後に次へ進み、間に5分休憩します。交代時間も枠内に含めます。実際の時間は変わります。リーグの勝点は簡易的な3/1/0で、競技別の公式規則ではありません。",
+      "45 partidos en 9 rondas. Ejemplo: una ronda por semana en 1 zona, unos 130 minutos por ronda con pausa: una liga de 9 semanas, no un solo día. Acordad un límite local de puntos o tiempo. Ambos equipos deben confirmar el resultado antes de avanzar. Cada ronda termina antes de iniciar la siguiente, con cinco minutos de pausa. El cambio debe caber en el turno; la duración real varía. La liga usa el sistema simple 3/1/0 de la herramienta, no reglas oficiales del deporte."
     ],
     "mode": "league",
     "count": 10,
@@ -1708,16 +1708,16 @@ export const activityExpansion = [
       "Encuentro de balón prisionero · 10 equipos, todos contra todos"
     ],
     "desc": [
-      "45 matches in 9 rounds. Example plan: 1 playing areas, 12-minute slots, about 580 minutes including round breaks.",
-      "9라운드 총 45경기. 경기장 1곳, 경기당 12분, 라운드 휴식 포함 약 580분의 운영 예시입니다.",
-      "9ラウンドで45試合。会場1面、1試合12分、ラウンド間休憩込み約580分の計画例です。",
-      "45 partidos en 9 rondas. Ejemplo: 1 zonas, turnos de 12 minutos y unos 580 minutos con pausas."
+      "45 matches in 9 rounds. Example: one round per weekly session on 1 playing area, about 65 minutes per round including a break — a 9-week league, not a single day.",
+      "9라운드 총 45경기. 경기장 1곳에서 라운드당 휴식 포함 약 65분씩, 주 1라운드 9주 리그 운영 예시입니다. 하루 일정으로 몰아서 하지 마세요.",
+      "9ラウンドで45試合。会場1面で1ラウンド休憩込み約65分、週1ラウンドの9週間リーグとしての計画例です。1日で終える日程ではありません。",
+      "45 partidos en 9 rondas. Ejemplo: una ronda por semana en 1 zona, unos 65 minutos por ronda con pausa: una liga de 9 semanas, no un solo día."
     ],
     "guide": [
-      "45 matches in 9 rounds. Example plan: 1 playing areas, 12-minute slots, about 580 minutes including round breaks. Publish the local rules and give every team the same explanation. Build in a pause to reset the court between rounds. The plan assumes each round finishes before the next begins, with five-minute round breaks. Changeovers must fit within the slot. Actual durations vary. League scoring is the tool’s simple 3/1/0 system, not sport-specific official rules.",
-      "9라운드 총 45경기. 경기장 1곳, 경기당 12분, 라운드 휴식 포함 약 580분의 운영 예시입니다. 자체 규칙을 공지하고 모든 팀에 같은 설명을 제공하세요. 라운드 사이 코트 정리 시간을 두세요. 앞 라운드가 모두 끝난 뒤 다음 라운드를 시작하고 라운드 사이 5분을 쉽니다. 교대 시간은 경기 슬롯에 포함해야 하며 실제 소요 시간은 달라집니다. 리그는 도구의 단순 3/1/0 승점이며 종목별 공식 규정이 아닙니다.",
-      "9ラウンドで45試合。会場1面、1試合12分、ラウンド間休憩込み約580分の計画例です。 独自のルールを全チームへ同じように説明します。ラウンド間にコートを整える時間を設けます。 前のラウンド終了後に次へ進み、間に5分休憩します。交代時間も枠内に含めます。実際の時間は変わります。リーグの勝点は簡易的な3/1/0で、競技別の公式規則ではありません。",
-      "45 partidos en 9 rondas. Ejemplo: 1 zonas, turnos de 12 minutos y unos 580 minutos con pausas. Publica las reglas locales para todos por igual. Deja una pausa para preparar la pista entre rondas. Cada ronda termina antes de iniciar la siguiente, con cinco minutos de pausa. El cambio debe caber en el turno; la duración real varía. La liga usa el sistema simple 3/1/0 de la herramienta, no reglas oficiales del deporte."
+      "45 matches in 9 rounds. Example: one round per weekly session on 1 playing area, about 65 minutes per round including a break — a 9-week league, not a single day. Publish the local rules and give every team the same explanation. Build in a pause to reset the court between rounds. The plan assumes each round finishes before the next begins, with five-minute round breaks. Changeovers must fit within the slot. Actual durations vary. League scoring is the tool’s simple 3/1/0 system, not sport-specific official rules.",
+      "9라운드 총 45경기. 경기장 1곳에서 라운드당 휴식 포함 약 65분씩, 주 1라운드 9주 리그 운영 예시입니다. 하루 일정으로 몰아서 하지 마세요. 자체 규칙을 공지하고 모든 팀에 같은 설명을 제공하세요. 라운드 사이 코트 정리 시간을 두세요. 앞 라운드가 모두 끝난 뒤 다음 라운드를 시작하고 라운드 사이 5분을 쉽니다. 교대 시간은 경기 슬롯에 포함해야 하며 실제 소요 시간은 달라집니다. 리그는 도구의 단순 3/1/0 승점이며 종목별 공식 규정이 아닙니다.",
+      "9ラウンドで45試合。会場1面で1ラウンド休憩込み約65分、週1ラウンドの9週間リーグとしての計画例です。1日で終える日程ではありません。 独自のルールを全チームへ同じように説明します。ラウンド間にコートを整える時間を設けます。 前のラウンド終了後に次へ進み、間に5分休憩します。交代時間も枠内に含めます。実際の時間は変わります。リーグの勝点は簡易的な3/1/0で、競技別の公式規則ではありません。",
+      "45 partidos en 9 rondas. Ejemplo: una ronda por semana en 1 zona, unos 65 minutos por ronda con pausa: una liga de 9 semanas, no un solo día. Publica las reglas locales para todos por igual. Deja una pausa para preparar la pista entre rondas. Cada ronda termina antes de iniciar la siguiente, con cinco minutos de pausa. El cambio debe caber en el turno; la duración real varía. La liga usa el sistema simple 3/1/0 de la herramienta, no reglas oficiales del deporte."
     ],
     "mode": "league",
     "count": 10,
@@ -2143,24 +2143,24 @@ export const activityExpansion = [
       "Club de go inicial · 10 equipos, todos contra todos"
     ],
     "desc": [
-      "45 matches in 9 rounds. Example plan: 4 playing areas, 25-minute slots, about 490 minutes including round breaks.",
-      "9라운드 총 45경기. 경기장 4곳, 경기당 25분, 라운드 휴식 포함 약 490분의 운영 예시입니다.",
-      "9ラウンドで45試合。会場4面、1試合25分、ラウンド間休憩込み約490分の計画例です。",
-      "45 partidos en 9 rondas. Ejemplo: 4 zonas, turnos de 25 minutos y unos 490 minutos con pausas."
+      "45 matches in 9 rounds. Example plan: 5 playing areas, 25-minute slots, about 265 minutes including round breaks.",
+      "9라운드 총 45경기. 경기장 5곳, 경기당 25분, 라운드 휴식 포함 약 265분의 운영 예시입니다.",
+      "9ラウンドで45試合。会場5面、1試合25分、ラウンド間休憩込み約265分の計画例です。",
+      "45 partidos en 9 rondas. Ejemplo: 5 zonas, turnos de 25 minutos y unos 265 minutos con pausas."
     ],
     "guide": [
-      "45 matches in 9 rounds. Example plan: 4 playing areas, 25-minute slots, about 490 minutes including round breaks. Agree on board size and scoring method before play. This tool does not calculate territory, handicap stones or tie-break systems. The plan assumes each round finishes before the next begins, with five-minute round breaks. Changeovers must fit within the slot. Actual durations vary. League scoring is the tool’s simple 3/1/0 system, not sport-specific official rules.",
-      "9라운드 총 45경기. 경기장 4곳, 경기당 25분, 라운드 휴식 포함 약 490분의 운영 예시입니다. 시작 전에 바둑판 크기와 계가 방식을 합의하세요. 집 계산, 접바둑 돌, 동률 규정은 이 도구가 계산하지 않습니다. 앞 라운드가 모두 끝난 뒤 다음 라운드를 시작하고 라운드 사이 5분을 쉽니다. 교대 시간은 경기 슬롯에 포함해야 하며 실제 소요 시간은 달라집니다. 리그는 도구의 단순 3/1/0 승점이며 종목별 공식 규정이 아닙니다.",
-      "9ラウンドで45試合。会場4面、1試合25分、ラウンド間休憩込み約490分の計画例です。 盤の大きさと得点方法を事前に決めます。地や置き石、同点順位の計算はこのツールでは行いません。 前のラウンド終了後に次へ進み、間に5分休憩します。交代時間も枠内に含めます。実際の時間は変わります。リーグの勝点は簡易的な3/1/0で、競技別の公式規則ではありません。",
-      "45 partidos en 9 rondas. Ejemplo: 4 zonas, turnos de 25 minutos y unos 490 minutos con pausas. Acordad tamaño del tablero y puntuación. La herramienta no calcula territorio, hándicap ni desempates especiales. Cada ronda termina antes de iniciar la siguiente, con cinco minutos de pausa. El cambio debe caber en el turno; la duración real varía. La liga usa el sistema simple 3/1/0 de la herramienta, no reglas oficiales del deporte."
+      "45 matches in 9 rounds. Example plan: 5 playing areas, 25-minute slots, about 265 minutes including round breaks. Agree on board size and scoring method before play. This tool does not calculate territory, handicap stones or tie-break systems. The plan assumes each round finishes before the next begins, with five-minute round breaks. Changeovers must fit within the slot. Actual durations vary. League scoring is the tool’s simple 3/1/0 system, not sport-specific official rules.",
+      "9라운드 총 45경기. 경기장 5곳, 경기당 25분, 라운드 휴식 포함 약 265분의 운영 예시입니다. 시작 전에 바둑판 크기와 계가 방식을 합의하세요. 집 계산, 접바둑 돌, 동률 규정은 이 도구가 계산하지 않습니다. 앞 라운드가 모두 끝난 뒤 다음 라운드를 시작하고 라운드 사이 5분을 쉽니다. 교대 시간은 경기 슬롯에 포함해야 하며 실제 소요 시간은 달라집니다. 리그는 도구의 단순 3/1/0 승점이며 종목별 공식 규정이 아닙니다.",
+      "9ラウンドで45試合。会場5面、1試合25分、ラウンド間休憩込み約265分の計画例です。 盤の大きさと得点方法を事前に決めます。地や置き石、同点順位の計算はこのツールでは行いません。 前のラウンド終了後に次へ進み、間に5分休憩します。交代時間も枠内に含めます。実際の時間は変わります。リーグの勝点は簡易的な3/1/0で、競技別の公式規則ではありません。",
+      "45 partidos en 9 rondas. Ejemplo: 5 zonas, turnos de 25 minutos y unos 265 minutos con pausas. Acordad tamaño del tablero y puntuación. La herramienta no calcula territorio, hándicap ni desempates especiales. Cada ronda termina antes de iniciar la siguiente, con cinco minutos de pausa. El cambio debe caber en el turno; la duración real varía. La liga usa el sistema simple 3/1/0 de la herramienta, no reglas oficiales del deporte."
     ],
     "mode": "league",
     "count": 10,
     "plan": {
-      "courts": 4,
+      "courts": 5,
       "matchMinutes": 25,
       "breakMinutes": 5,
-      "totalMinutes": 490,
+      "totalMinutes": 265,
       "roundMatches": [
         5,
         5,
@@ -3013,24 +3013,24 @@ export const activityExpansion = [
       "Parejas de petanca · 10 equipos, todos contra todos"
     ],
     "desc": [
-      "45 matches in 9 rounds. Example plan: 2 playing areas, 30-minute slots, about 850 minutes including round breaks.",
-      "9라운드 총 45경기. 경기장 2곳, 경기당 30분, 라운드 휴식 포함 약 850분의 운영 예시입니다.",
-      "9ラウンドで45試合。会場2面、1試合30分、ラウンド間休憩込み約850分の計画例です。",
-      "45 partidos en 9 rondas. Ejemplo: 2 zonas, turnos de 30 minutos y unos 850 minutos con pausas."
+      "45 matches in 9 rounds. Example plan: 5 playing areas, 30-minute slots, about 310 minutes including round breaks.",
+      "9라운드 총 45경기. 경기장 5곳, 경기당 30분, 라운드 휴식 포함 약 310분의 운영 예시입니다.",
+      "9ラウンドで45試合。会場5面、1試合30分、ラウンド間休憩込み約310分の計画例です。",
+      "45 partidos en 9 rondas. Ejemplo: 5 zonas, turnos de 30 minutos y unos 310 minutos con pausas."
     ],
     "guide": [
-      "45 matches in 9 rounds. Example plan: 2 playing areas, 30-minute slots, about 850 minutes including round breaks. Use one entry for each pair and label the playing lanes. Allow time to collect equipment before the next round. The plan assumes each round finishes before the next begins, with five-minute round breaks. Changeovers must fit within the slot. Actual durations vary. League scoring is the tool’s simple 3/1/0 system, not sport-specific official rules.",
-      "9라운드 총 45경기. 경기장 2곳, 경기당 30분, 라운드 휴식 포함 약 850분의 운영 예시입니다. 조마다 한 항목을 사용하고 경기 구역을 표시하세요. 다음 라운드 전에 장비를 모을 시간을 두세요. 앞 라운드가 모두 끝난 뒤 다음 라운드를 시작하고 라운드 사이 5분을 쉽니다. 교대 시간은 경기 슬롯에 포함해야 하며 실제 소요 시간은 달라집니다. 리그는 도구의 단순 3/1/0 승점이며 종목별 공식 규정이 아닙니다.",
-      "9ラウンドで45試合。会場2面、1試合30分、ラウンド間休憩込み約850分の計画例です。 ペアごとに1項目を使い、レーンを表示します。次のラウンド前に道具を集める時間を取りましょう。 前のラウンド終了後に次へ進み、間に5分休憩します。交代時間も枠内に含めます。実際の時間は変わります。リーグの勝点は簡易的な3/1/0で、競技別の公式規則ではありません。",
-      "45 partidos en 9 rondas. Ejemplo: 2 zonas, turnos de 30 minutos y unos 850 minutos con pausas. Introduce una entrada por pareja y señala las pistas. Deja tiempo para recoger material entre rondas. Cada ronda termina antes de iniciar la siguiente, con cinco minutos de pausa. El cambio debe caber en el turno; la duración real varía. La liga usa el sistema simple 3/1/0 de la herramienta, no reglas oficiales del deporte."
+      "45 matches in 9 rounds. Example plan: 5 playing areas, 30-minute slots, about 310 minutes including round breaks. Use one entry for each pair and label the playing lanes. Allow time to collect equipment before the next round. The plan assumes each round finishes before the next begins, with five-minute round breaks. Changeovers must fit within the slot. Actual durations vary. League scoring is the tool’s simple 3/1/0 system, not sport-specific official rules.",
+      "9라운드 총 45경기. 경기장 5곳, 경기당 30분, 라운드 휴식 포함 약 310분의 운영 예시입니다. 조마다 한 항목을 사용하고 경기 구역을 표시하세요. 다음 라운드 전에 장비를 모을 시간을 두세요. 앞 라운드가 모두 끝난 뒤 다음 라운드를 시작하고 라운드 사이 5분을 쉽니다. 교대 시간은 경기 슬롯에 포함해야 하며 실제 소요 시간은 달라집니다. 리그는 도구의 단순 3/1/0 승점이며 종목별 공식 규정이 아닙니다.",
+      "9ラウンドで45試合。会場5面、1試合30分、ラウンド間休憩込み約310分の計画例です。 ペアごとに1項目を使い、レーンを表示します。次のラウンド前に道具を集める時間を取りましょう。 前のラウンド終了後に次へ進み、間に5分休憩します。交代時間も枠内に含めます。実際の時間は変わります。リーグの勝点は簡易的な3/1/0で、競技別の公式規則ではありません。",
+      "45 partidos en 9 rondas. Ejemplo: 5 zonas, turnos de 30 minutos y unos 310 minutos con pausas. Introduce una entrada por pareja y señala las pistas. Deja tiempo para recoger material entre rondas. Cada ronda termina antes de iniciar la siguiente, con cinco minutos de pausa. El cambio debe caber en el turno; la duración real varía. La liga usa el sistema simple 3/1/0 de la herramienta, no reglas oficiales del deporte."
     ],
     "mode": "league",
     "count": 10,
     "plan": {
-      "courts": 2,
+      "courts": 5,
       "matchMinutes": 30,
       "breakMinutes": 5,
-      "totalMinutes": 850,
+      "totalMinutes": 310,
       "roundMatches": [
         5,
         5,
@@ -3158,24 +3158,24 @@ export const activityExpansion = [
       "Encuentro de bochas · 10 equipos, todos contra todos"
     ],
     "desc": [
-      "45 matches in 9 rounds. Example plan: 2 playing areas, 25-minute slots, about 715 minutes including round breaks.",
-      "9라운드 총 45경기. 경기장 2곳, 경기당 25분, 라운드 휴식 포함 약 715분의 운영 예시입니다.",
-      "9ラウンドで45試合。会場2面、1試合25分、ラウンド間休憩込み約715分の計画例です。",
-      "45 partidos en 9 rondas. Ejemplo: 2 zonas, turnos de 25 minutos y unos 715 minutos con pausas."
+      "45 matches in 9 rounds. Example plan: 5 playing areas, 25-minute slots, about 265 minutes including round breaks.",
+      "9라운드 총 45경기. 경기장 5곳, 경기당 25분, 라운드 휴식 포함 약 265분의 운영 예시입니다.",
+      "9ラウンドで45試合。会場5面、1試合25分、ラウンド間休憩込み約265分の計画例です。",
+      "45 partidos en 9 rondas. Ejemplo: 5 zonas, turnos de 25 minutos y unos 265 minutos con pausas."
     ],
     "guide": [
-      "45 matches in 9 rounds. Example plan: 2 playing areas, 25-minute slots, about 715 minutes including round breaks. Agree on the local game format and measurement procedure. Record confirmed scores only after both sides agree. The plan assumes each round finishes before the next begins, with five-minute round breaks. Changeovers must fit within the slot. Actual durations vary. League scoring is the tool’s simple 3/1/0 system, not sport-specific official rules.",
-      "9라운드 총 45경기. 경기장 2곳, 경기당 25분, 라운드 휴식 포함 약 715분의 운영 예시입니다. 자체 경기 방식과 거리 측정 절차를 합의하세요. 양쪽이 동의한 점수만 기록하세요. 앞 라운드가 모두 끝난 뒤 다음 라운드를 시작하고 라운드 사이 5분을 쉽니다. 교대 시간은 경기 슬롯에 포함해야 하며 실제 소요 시간은 달라집니다. 리그는 도구의 단순 3/1/0 승점이며 종목별 공식 규정이 아닙니다.",
-      "9ラウンドで45試合。会場2面、1試合25分、ラウンド間休憩込み約715分の計画例です。 独自の形式と測定手順を決めます。双方が同意した得点だけを入力します。 前のラウンド終了後に次へ進み、間に5分休憩します。交代時間も枠内に含めます。実際の時間は変わります。リーグの勝点は簡易的な3/1/0で、競技別の公式規則ではありません。",
-      "45 partidos en 9 rondas. Ejemplo: 2 zonas, turnos de 25 minutos y unos 715 minutos con pausas. Acordad el formato y cómo medir. Registra los puntos después de la confirmación de ambas partes. Cada ronda termina antes de iniciar la siguiente, con cinco minutos de pausa. El cambio debe caber en el turno; la duración real varía. La liga usa el sistema simple 3/1/0 de la herramienta, no reglas oficiales del deporte."
+      "45 matches in 9 rounds. Example plan: 5 playing areas, 25-minute slots, about 265 minutes including round breaks. Agree on the local game format and measurement procedure. Record confirmed scores only after both sides agree. The plan assumes each round finishes before the next begins, with five-minute round breaks. Changeovers must fit within the slot. Actual durations vary. League scoring is the tool’s simple 3/1/0 system, not sport-specific official rules.",
+      "9라운드 총 45경기. 경기장 5곳, 경기당 25분, 라운드 휴식 포함 약 265분의 운영 예시입니다. 자체 경기 방식과 거리 측정 절차를 합의하세요. 양쪽이 동의한 점수만 기록하세요. 앞 라운드가 모두 끝난 뒤 다음 라운드를 시작하고 라운드 사이 5분을 쉽니다. 교대 시간은 경기 슬롯에 포함해야 하며 실제 소요 시간은 달라집니다. 리그는 도구의 단순 3/1/0 승점이며 종목별 공식 규정이 아닙니다.",
+      "9ラウンドで45試合。会場5面、1試合25分、ラウンド間休憩込み約265分の計画例です。 独自の形式と測定手順を決めます。双方が同意した得点だけを入力します。 前のラウンド終了後に次へ進み、間に5分休憩します。交代時間も枠内に含めます。実際の時間は変わります。リーグの勝点は簡易的な3/1/0で、競技別の公式規則ではありません。",
+      "45 partidos en 9 rondas. Ejemplo: 5 zonas, turnos de 25 minutos y unos 265 minutos con pausas. Acordad el formato y cómo medir. Registra los puntos después de la confirmación de ambas partes. Cada ronda termina antes de iniciar la siguiente, con cinco minutos de pausa. El cambio debe caber en el turno; la duración real varía. La liga usa el sistema simple 3/1/0 de la herramienta, no reglas oficiales del deporte."
     ],
     "mode": "league",
     "count": 10,
     "plan": {
-      "courts": 2,
+      "courts": 5,
       "matchMinutes": 25,
       "breakMinutes": 5,
-      "totalMinutes": 715,
+      "totalMinutes": 265,
       "roundMatches": [
         5,
         5,
@@ -3593,24 +3593,24 @@ export const activityExpansion = [
       "Duelo de equipos de puzles · 10 equipos, todos contra todos"
     ],
     "desc": [
-      "45 matches in 9 rounds. Example plan: 2 playing areas, 20-minute slots, about 580 minutes including round breaks.",
-      "9라운드 총 45경기. 경기장 2곳, 경기당 20분, 라운드 휴식 포함 약 580분의 운영 예시입니다.",
-      "9ラウンドで45試合。会場2面、1試合20分、ラウンド間休憩込み約580分の計画例です。",
-      "45 partidos en 9 rondas. Ejemplo: 2 zonas, turnos de 20 minutos y unos 580 minutos con pausas."
+      "45 matches in 9 rounds. Example plan: 3 playing areas, 20-minute slots, about 400 minutes including round breaks.",
+      "9라운드 총 45경기. 경기장 3곳, 경기당 20분, 라운드 휴식 포함 약 400분의 운영 예시입니다.",
+      "9ラウンドで45試合。会場3面、1試合20分、ラウンド間休憩込み約400分の計画例です。",
+      "45 partidos en 9 rondas. Ejemplo: 3 zonas, turnos de 20 minutos y unos 400 minutos con pausas."
     ],
     "guide": [
-      "45 matches in 9 rounds. Example plan: 2 playing areas, 20-minute slots, about 580 minutes including round breaks. Give teams equivalent puzzle sets and the same time limit. Record an agreed numeric result rather than private answer sheets. The plan assumes each round finishes before the next begins, with five-minute round breaks. Changeovers must fit within the slot. Actual durations vary. League scoring is the tool’s simple 3/1/0 system, not sport-specific official rules.",
-      "9라운드 총 45경기. 경기장 2곳, 경기당 20분, 라운드 휴식 포함 약 580분의 운영 예시입니다. 같은 난도의 퍼즐과 같은 제한 시간을 제공하세요. 개인 답안지 대신 합의한 숫자 결과를 기록하세요. 앞 라운드가 모두 끝난 뒤 다음 라운드를 시작하고 라운드 사이 5분을 쉽니다. 교대 시간은 경기 슬롯에 포함해야 하며 실제 소요 시간은 달라집니다. 리그는 도구의 단순 3/1/0 승점이며 종목별 공식 규정이 아닙니다.",
-      "9ラウンドで45試合。会場2面、1試合20分、ラウンド間休憩込み約580分の計画例です。 同程度のパズルと同じ制限時間を用意します。個人の解答用紙ではなく、合意した数値結果を記録します。 前のラウンド終了後に次へ進み、間に5分休憩します。交代時間も枠内に含めます。実際の時間は変わります。リーグの勝点は簡易的な3/1/0で、競技別の公式規則ではありません。",
-      "45 partidos en 9 rondas. Ejemplo: 2 zonas, turnos de 20 minutos y unos 580 minutos con pausas. Ofrece puzles equivalentes y el mismo tiempo. Registra un resultado numérico acordado, no hojas privadas. Cada ronda termina antes de iniciar la siguiente, con cinco minutos de pausa. El cambio debe caber en el turno; la duración real varía. La liga usa el sistema simple 3/1/0 de la herramienta, no reglas oficiales del deporte."
+      "45 matches in 9 rounds. Example plan: 3 playing areas, 20-minute slots, about 400 minutes including round breaks. Give teams equivalent puzzle sets and the same time limit. Record an agreed numeric result rather than private answer sheets. The plan assumes each round finishes before the next begins, with five-minute round breaks. Changeovers must fit within the slot. Actual durations vary. League scoring is the tool’s simple 3/1/0 system, not sport-specific official rules.",
+      "9라운드 총 45경기. 경기장 3곳, 경기당 20분, 라운드 휴식 포함 약 400분의 운영 예시입니다. 같은 난도의 퍼즐과 같은 제한 시간을 제공하세요. 개인 답안지 대신 합의한 숫자 결과를 기록하세요. 앞 라운드가 모두 끝난 뒤 다음 라운드를 시작하고 라운드 사이 5분을 쉽니다. 교대 시간은 경기 슬롯에 포함해야 하며 실제 소요 시간은 달라집니다. 리그는 도구의 단순 3/1/0 승점이며 종목별 공식 규정이 아닙니다.",
+      "9ラウンドで45試合。会場3面、1試合20分、ラウンド間休憩込み約400分の計画例です。 同程度のパズルと同じ制限時間を用意します。個人の解答用紙ではなく、合意した数値結果を記録します。 前のラウンド終了後に次へ進み、間に5分休憩します。交代時間も枠内に含めます。実際の時間は変わります。リーグの勝点は簡易的な3/1/0で、競技別の公式規則ではありません。",
+      "45 partidos en 9 rondas. Ejemplo: 3 zonas, turnos de 20 minutos y unos 400 minutos con pausas. Ofrece puzles equivalentes y el mismo tiempo. Registra un resultado numérico acordado, no hojas privadas. Cada ronda termina antes de iniciar la siguiente, con cinco minutos de pausa. El cambio debe caber en el turno; la duración real varía. La liga usa el sistema simple 3/1/0 de la herramienta, no reglas oficiales del deporte."
     ],
     "mode": "league",
     "count": 10,
     "plan": {
-      "courts": 2,
+      "courts": 3,
       "matchMinutes": 20,
       "breakMinutes": 5,
-      "totalMinutes": 580,
+      "totalMinutes": 400,
       "roundMatches": [
         5,
         5,
@@ -3742,24 +3742,24 @@ export const activityExpansion = [
       "Club de bádminton · 12 todos contra todos"
     ],
     "desc": [
-      "66 matches in 11 rounds. Example: 2 playing areas, 15-minute matches, 545 minutes including round breaks.",
-      "11라운드 총 66경기. 경기장 2곳, 경기당 15분, 라운드 휴식 포함 545분 운영 예시입니다.",
-      "11ラウンドで66試合。会場2面、1試合15分、休憩込み545分の計画例。",
-      "66 partidos en 11 rondas. Ejemplo: 2 zonas, partidos de 15 minutos y 545 minutos con pausas."
+      "66 matches in 11 rounds. Example: 3 playing areas, 15-minute matches, 380 minutes including round breaks.",
+      "11라운드 총 66경기. 경기장 3곳, 경기당 15분, 라운드 휴식 포함 380분 운영 예시입니다.",
+      "11ラウンドで66試合。会場3面、1試合15分、休憩込み380分の計画例。",
+      "66 partidos en 11 rondas. Ejemplo: 3 zonas, partidos de 15 minutos y 380 minutos con pausas."
     ],
     "guide": [
-      "66 matches in 11 rounds. Example: 2 playing areas, 15-minute matches, 545 minutes including round breaks. Use one entry per singles player or doubles pair. Leave a short warm-up before calling the next match. The plan assumes each round finishes before the next begins, with five-minute round breaks. Changeovers must fit within the slot. Actual durations vary. League scoring is the tool’s simple 3/1/0 system, not sport-specific official rules.",
-      "11라운드 총 66경기. 경기장 2곳, 경기당 15분, 라운드 휴식 포함 545분 운영 예시입니다. 단식 선수 또는 복식 조마다 한 항목을 사용하세요. 다음 경기를 부르기 전에 준비 시간을 두세요. 앞 라운드가 모두 끝난 뒤 다음 라운드를 시작하고 라운드 사이 5분을 쉽니다. 교대 시간은 경기 슬롯에 포함해야 하며 실제 소요 시간은 달라집니다. 리그는 도구의 단순 3/1/0 승점이며 종목별 공식 규정이 아닙니다.",
-      "11ラウンドで66試合。会場2面、1試合15分、休憩込み545分の計画例。 シングルス選手またはダブルスペアを1項目にします。次の試合前に準備時間を取りましょう。 前のラウンド終了後に次へ進み、間に5分休憩します。交代時間も枠内に含めます。実際の時間は変わります。リーグの勝点は簡易的な3/1/0で、競技別の公式規則ではありません。",
-      "66 partidos en 11 rondas. Ejemplo: 2 zonas, partidos de 15 minutos y 545 minutos con pausas. Usa una entrada por jugador o pareja. Deja un breve calentamiento antes del siguiente partido. Cada ronda termina antes de iniciar la siguiente, con cinco minutos de pausa. El cambio debe caber en el turno; la duración real varía. La liga usa el sistema simple 3/1/0 de la herramienta, no reglas oficiales del deporte."
+      "66 matches in 11 rounds. Example: 3 playing areas, 15-minute matches, 380 minutes including round breaks. Use one entry per singles player or doubles pair. Leave a short warm-up before calling the next match. The plan assumes each round finishes before the next begins, with five-minute round breaks. Changeovers must fit within the slot. Actual durations vary. League scoring is the tool’s simple 3/1/0 system, not sport-specific official rules.",
+      "11라운드 총 66경기. 경기장 3곳, 경기당 15분, 라운드 휴식 포함 380분 운영 예시입니다. 단식 선수 또는 복식 조마다 한 항목을 사용하세요. 다음 경기를 부르기 전에 준비 시간을 두세요. 앞 라운드가 모두 끝난 뒤 다음 라운드를 시작하고 라운드 사이 5분을 쉽니다. 교대 시간은 경기 슬롯에 포함해야 하며 실제 소요 시간은 달라집니다. 리그는 도구의 단순 3/1/0 승점이며 종목별 공식 규정이 아닙니다.",
+      "11ラウンドで66試合。会場3面、1試合15分、休憩込み380分の計画例。 シングルス選手またはダブルスペアを1項目にします。次の試合前に準備時間を取りましょう。 前のラウンド終了後に次へ進み、間に5分休憩します。交代時間も枠内に含めます。実際の時間は変わります。リーグの勝点は簡易的な3/1/0で、競技別の公式規則ではありません。",
+      "66 partidos en 11 rondas. Ejemplo: 3 zonas, partidos de 15 minutos y 380 minutos con pausas. Usa una entrada por jugador o pareja. Deja un breve calentamiento antes del siguiente partido. Cada ronda termina antes de iniciar la siguiente, con cinco minutos de pausa. El cambio debe caber en el turno; la duración real varía. La liga usa el sistema simple 3/1/0 de la herramienta, no reglas oficiales del deporte."
     ],
     "mode": "league",
     "count": 12,
     "plan": {
-      "courts": 2,
+      "courts": 3,
       "matchMinutes": 15,
       "breakMinutes": 5,
-      "totalMinutes": 545,
+      "totalMinutes": 380,
       "roundMatches": [
         6,
         6,
@@ -4044,24 +4044,24 @@ export const activityExpansion = [
       "Encuentro de pickleball · 12 todos contra todos"
     ],
     "desc": [
-      "66 matches in 11 rounds. Example: 2 playing areas, 18-minute matches, 644 minutes including round breaks.",
-      "11라운드 총 66경기. 경기장 2곳, 경기당 18분, 라운드 휴식 포함 644분 운영 예시입니다.",
-      "11ラウンドで66試合。会場2面、1試合18分、休憩込み644分の計画例。",
-      "66 partidos en 11 rondas. Ejemplo: 2 zonas, partidos de 18 minutos y 644 minutos con pausas."
+      "66 matches in 11 rounds. Example: 3 playing areas, 18-minute matches, 446 minutes including round breaks.",
+      "11라운드 총 66경기. 경기장 3곳, 경기당 18분, 라운드 휴식 포함 446분 운영 예시입니다.",
+      "11ラウンドで66試合。会場3面、1試合18分、休憩込み446分の計画例。",
+      "66 partidos en 11 rondas. Ejemplo: 3 zonas, partidos de 18 minutos y 446 minutos con pausas."
     ],
     "guide": [
-      "66 matches in 11 rounds. Example: 2 playing areas, 18-minute matches, 644 minutes including round breaks. Enter fixed pairs if playing doubles. Confirm who provides balls and how courts will be shared before starting. The plan assumes each round finishes before the next begins, with five-minute round breaks. Changeovers must fit within the slot. Actual durations vary. League scoring is the tool’s simple 3/1/0 system, not sport-specific official rules.",
-      "11라운드 총 66경기. 경기장 2곳, 경기당 18분, 라운드 휴식 포함 644분 운영 예시입니다. 복식이면 고정된 조를 입력하세요. 시작 전에 공 준비와 코트 공유 방법을 정하세요. 앞 라운드가 모두 끝난 뒤 다음 라운드를 시작하고 라운드 사이 5분을 쉽니다. 교대 시간은 경기 슬롯에 포함해야 하며 실제 소요 시간은 달라집니다. 리그는 도구의 단순 3/1/0 승점이며 종목별 공식 규정이 아닙니다.",
-      "11ラウンドで66試合。会場2面、1試合18分、休憩込み644分の計画例。 ダブルスなら固定ペアを入力します。ボールの準備とコートの分け方を開始前に確認します。 前のラウンド終了後に次へ進み、間に5分休憩します。交代時間も枠内に含めます。実際の時間は変わります。リーグの勝点は簡易的な3/1/0で、競技別の公式規則ではありません。",
-      "66 partidos en 11 rondas. Ejemplo: 2 zonas, partidos de 18 minutos y 644 minutos con pausas. Introduce parejas fijas para dobles. Acordad quién trae pelotas y cómo compartir las pistas. Cada ronda termina antes de iniciar la siguiente, con cinco minutos de pausa. El cambio debe caber en el turno; la duración real varía. La liga usa el sistema simple 3/1/0 de la herramienta, no reglas oficiales del deporte."
+      "66 matches in 11 rounds. Example: 3 playing areas, 18-minute matches, 446 minutes including round breaks. Enter fixed pairs if playing doubles. Confirm who provides balls and how courts will be shared before starting. The plan assumes each round finishes before the next begins, with five-minute round breaks. Changeovers must fit within the slot. Actual durations vary. League scoring is the tool’s simple 3/1/0 system, not sport-specific official rules.",
+      "11라운드 총 66경기. 경기장 3곳, 경기당 18분, 라운드 휴식 포함 446분 운영 예시입니다. 복식이면 고정된 조를 입력하세요. 시작 전에 공 준비와 코트 공유 방법을 정하세요. 앞 라운드가 모두 끝난 뒤 다음 라운드를 시작하고 라운드 사이 5분을 쉽니다. 교대 시간은 경기 슬롯에 포함해야 하며 실제 소요 시간은 달라집니다. 리그는 도구의 단순 3/1/0 승점이며 종목별 공식 규정이 아닙니다.",
+      "11ラウンドで66試合。会場3面、1試合18分、休憩込み446分の計画例。 ダブルスなら固定ペアを入力します。ボールの準備とコートの分け方を開始前に確認します。 前のラウンド終了後に次へ進み、間に5分休憩します。交代時間も枠内に含めます。実際の時間は変わります。リーグの勝点は簡易的な3/1/0で、競技別の公式規則ではありません。",
+      "66 partidos en 11 rondas. Ejemplo: 3 zonas, partidos de 18 minutos y 446 minutos con pausas. Introduce parejas fijas para dobles. Acordad quién trae pelotas y cómo compartir las pistas. Cada ronda termina antes de iniciar la siguiente, con cinco minutos de pausa. El cambio debe caber en el turno; la duración real varía. La liga usa el sistema simple 3/1/0 de la herramienta, no reglas oficiales del deporte."
     ],
     "mode": "league",
     "count": 12,
     "plan": {
-      "courts": 2,
+      "courts": 3,
       "matchMinutes": 18,
       "breakMinutes": 5,
-      "totalMinutes": 644,
+      "totalMinutes": 446,
       "roundMatches": [
         6,
         6,
@@ -4195,24 +4195,24 @@ export const activityExpansion = [
       "Sesión corta de tenis · 12 todos contra todos"
     ],
     "desc": [
-      "66 matches in 11 rounds. Example: 2 playing areas, 25-minute matches, 875 minutes including round breaks.",
-      "11라운드 총 66경기. 경기장 2곳, 경기당 25분, 라운드 휴식 포함 875분 운영 예시입니다.",
-      "11ラウンドで66試合。会場2面、1試合25分、休憩込み875分の計画例。",
-      "66 partidos en 11 rondas. Ejemplo: 2 zonas, partidos de 25 minutos y 875 minutos con pausas."
+      "66 matches in 11 rounds. Example: 6 playing areas, 25-minute matches, 325 minutes including round breaks.",
+      "11라운드 총 66경기. 경기장 6곳, 경기당 25분, 라운드 휴식 포함 325분 운영 예시입니다.",
+      "11ラウンドで66試合。会場6面、1試合25分、休憩込み325分の計画例。",
+      "66 partidos en 11 rondas. Ejemplo: 6 zonas, partidos de 25 minutos y 325 minutos con pausas."
     ],
     "guide": [
-      "66 matches in 11 rounds. Example: 2 playing areas, 25-minute matches, 875 minutes including round breaks. Agree on a short match format before play. These planning slots are examples and do not guarantee that a tennis match ends on time. The plan assumes each round finishes before the next begins, with five-minute round breaks. Changeovers must fit within the slot. Actual durations vary. League scoring is the tool’s simple 3/1/0 system, not sport-specific official rules.",
-      "11라운드 총 66경기. 경기장 2곳, 경기당 25분, 라운드 휴식 포함 875분 운영 예시입니다. 시작 전에 단축 경기 방식을 합의하세요. 시간 칸은 계획 예시이며 테니스 경기 종료 시간을 보장하지 않습니다. 앞 라운드가 모두 끝난 뒤 다음 라운드를 시작하고 라운드 사이 5분을 쉽니다. 교대 시간은 경기 슬롯에 포함해야 하며 실제 소요 시간은 달라집니다. 리그는 도구의 단순 3/1/0 승점이며 종목별 공식 규정이 아닙니다.",
-      "11ラウンドで66試合。会場2面、1試合25分、休憩込み875分の計画例。 短縮形式を事前に決めます。時間枠は計画例であり、試合が時間内に終わる保証ではありません。 前のラウンド終了後に次へ進み、間に5分休憩します。交代時間も枠内に含めます。実際の時間は変わります。リーグの勝点は簡易的な3/1/0で、競技別の公式規則ではありません。",
-      "66 partidos en 11 rondas. Ejemplo: 2 zonas, partidos de 25 minutos y 875 minutos con pausas. Acordad un formato corto. Los intervalos son ejemplos y no garantizan la duración del partido. Cada ronda termina antes de iniciar la siguiente, con cinco minutos de pausa. El cambio debe caber en el turno; la duración real varía. La liga usa el sistema simple 3/1/0 de la herramienta, no reglas oficiales del deporte."
+      "66 matches in 11 rounds. Example: 6 playing areas, 25-minute matches, 325 minutes including round breaks. Agree on a short match format before play. These planning slots are examples and do not guarantee that a tennis match ends on time. The plan assumes each round finishes before the next begins, with five-minute round breaks. Changeovers must fit within the slot. Actual durations vary. League scoring is the tool’s simple 3/1/0 system, not sport-specific official rules.",
+      "11라운드 총 66경기. 경기장 6곳, 경기당 25분, 라운드 휴식 포함 325분 운영 예시입니다. 시작 전에 단축 경기 방식을 합의하세요. 시간 칸은 계획 예시이며 테니스 경기 종료 시간을 보장하지 않습니다. 앞 라운드가 모두 끝난 뒤 다음 라운드를 시작하고 라운드 사이 5분을 쉽니다. 교대 시간은 경기 슬롯에 포함해야 하며 실제 소요 시간은 달라집니다. 리그는 도구의 단순 3/1/0 승점이며 종목별 공식 규정이 아닙니다.",
+      "11ラウンドで66試合。会場6面、1試合25分、休憩込み325分の計画例。 短縮形式を事前に決めます。時間枠は計画例であり、試合が時間内に終わる保証ではありません。 前のラウンド終了後に次へ進み、間に5分休憩します。交代時間も枠内に含めます。実際の時間は変わります。リーグの勝点は簡易的な3/1/0で、競技別の公式規則ではありません。",
+      "66 partidos en 11 rondas. Ejemplo: 6 zonas, partidos de 25 minutos y 325 minutos con pausas. Acordad un formato corto. Los intervalos son ejemplos y no garantizan la duración del partido. Cada ronda termina antes de iniciar la siguiente, con cinco minutos de pausa. El cambio debe caber en el turno; la duración real varía. La liga usa el sistema simple 3/1/0 de la herramienta, no reglas oficiales del deporte."
     ],
     "mode": "league",
     "count": 12,
     "plan": {
-      "courts": 2,
+      "courts": 6,
       "matchMinutes": 25,
       "breakMinutes": 5,
-      "totalMinutes": 875,
+      "totalMinutes": 325,
       "roundMatches": [
         6,
         6,
@@ -4346,24 +4346,24 @@ export const activityExpansion = [
       "Encuentro de squash · 12 todos contra todos"
     ],
     "desc": [
-      "66 matches in 11 rounds. Example: 2 playing areas, 20-minute matches, 710 minutes including round breaks.",
-      "11라운드 총 66경기. 경기장 2곳, 경기당 20분, 라운드 휴식 포함 710분 운영 예시입니다.",
-      "11ラウンドで66試合。会場2面、1試合20分、休憩込み710分の計画例。",
-      "66 partidos en 11 rondas. Ejemplo: 2 zonas, partidos de 20 minutos y 710 minutos con pausas."
+      "66 matches in 11 rounds. Example: 6 playing areas, 20-minute matches, 270 minutes including round breaks.",
+      "11라운드 총 66경기. 경기장 6곳, 경기당 20분, 라운드 휴식 포함 270분 운영 예시입니다.",
+      "11ラウンドで66試合。会場6面、1試合20分、休憩込み270分の計画例。",
+      "66 partidos en 11 rondas. Ejemplo: 6 zonas, partidos de 20 minutos y 270 minutos con pausas."
     ],
     "guide": [
-      "66 matches in 11 rounds. Example: 2 playing areas, 20-minute matches, 710 minutes including round breaks. Confirm court bookings and allow players to prepare before their court becomes available. Keep a separate list for equipment loans. The plan assumes each round finishes before the next begins, with five-minute round breaks. Changeovers must fit within the slot. Actual durations vary. League scoring is the tool’s simple 3/1/0 system, not sport-specific official rules.",
-      "11라운드 총 66경기. 경기장 2곳, 경기당 20분, 라운드 휴식 포함 710분 운영 예시입니다. 코트 예약을 확인하고 사용할 차례 전에 준비하도록 안내하세요. 장비 대여는 별도 목록으로 관리하세요. 앞 라운드가 모두 끝난 뒤 다음 라운드를 시작하고 라운드 사이 5분을 쉽니다. 교대 시간은 경기 슬롯에 포함해야 하며 실제 소요 시간은 달라집니다. 리그는 도구의 단순 3/1/0 승점이며 종목별 공식 규정이 아닙니다.",
-      "11ラウンドで66試合。会場2面、1試合20分、休憩込み710分の計画例。 コート予約を確認し、空く前に準備してもらいます。貸出道具は別の一覧で管理しましょう。 前のラウンド終了後に次へ進み、間に5分休憩します。交代時間も枠内に含めます。実際の時間は変わります。リーグの勝点は簡易的な3/1/0で、競技別の公式規則ではありません。",
-      "66 partidos en 11 rondas. Ejemplo: 2 zonas, partidos de 20 minutos y 710 minutos con pausas. Comprueba las reservas y prepara a los jugadores antes de liberar la pista. Lleva una lista aparte del material prestado. Cada ronda termina antes de iniciar la siguiente, con cinco minutos de pausa. El cambio debe caber en el turno; la duración real varía. La liga usa el sistema simple 3/1/0 de la herramienta, no reglas oficiales del deporte."
+      "66 matches in 11 rounds. Example: 6 playing areas, 20-minute matches, 270 minutes including round breaks. Confirm court bookings and allow players to prepare before their court becomes available. Keep a separate list for equipment loans. The plan assumes each round finishes before the next begins, with five-minute round breaks. Changeovers must fit within the slot. Actual durations vary. League scoring is the tool’s simple 3/1/0 system, not sport-specific official rules.",
+      "11라운드 총 66경기. 경기장 6곳, 경기당 20분, 라운드 휴식 포함 270분 운영 예시입니다. 코트 예약을 확인하고 사용할 차례 전에 준비하도록 안내하세요. 장비 대여는 별도 목록으로 관리하세요. 앞 라운드가 모두 끝난 뒤 다음 라운드를 시작하고 라운드 사이 5분을 쉽니다. 교대 시간은 경기 슬롯에 포함해야 하며 실제 소요 시간은 달라집니다. 리그는 도구의 단순 3/1/0 승점이며 종목별 공식 규정이 아닙니다.",
+      "11ラウンドで66試合。会場6面、1試合20分、休憩込み270分の計画例。 コート予約を確認し、空く前に準備してもらいます。貸出道具は別の一覧で管理しましょう。 前のラウンド終了後に次へ進み、間に5分休憩します。交代時間も枠内に含めます。実際の時間は変わります。リーグの勝点は簡易的な3/1/0で、競技別の公式規則ではありません。",
+      "66 partidos en 11 rondas. Ejemplo: 6 zonas, partidos de 20 minutos y 270 minutos con pausas. Comprueba las reservas y prepara a los jugadores antes de liberar la pista. Lleva una lista aparte del material prestado. Cada ronda termina antes de iniciar la siguiente, con cinco minutos de pausa. El cambio debe caber en el turno; la duración real varía. La liga usa el sistema simple 3/1/0 de la herramienta, no reglas oficiales del deporte."
     ],
     "mode": "league",
     "count": 12,
     "plan": {
-      "courts": 2,
+      "courts": 6,
       "matchMinutes": 20,
       "breakMinutes": 5,
-      "totalMinutes": 710,
+      "totalMinutes": 270,
       "roundMatches": [
         6,
         6,
@@ -4459,16 +4459,16 @@ export const activityExpansion = [
       "Amistoso de fútbol sala · 8 todos contra todos"
     ],
     "desc": [
-      "28 matches in 7 rounds. Example: 1 playing areas, 20-minute matches, 590 minutes including round breaks.",
-      "7라운드 총 28경기. 경기장 1곳, 경기당 20분, 라운드 휴식 포함 590분 운영 예시입니다.",
-      "7ラウンドで28試合。会場1面、1試合20分、休憩込み590分の計画例。",
-      "28 partidos en 7 rondas. Ejemplo: 1 zonas, partidos de 20 minutos y 590 minutos con pausas."
+      "28 matches in 7 rounds. Example: one round per weekly session on 1 playing area, about 85 minutes per round including a break — a 7-week league, not a single day.",
+      "7라운드 총 28경기. 경기장 1곳에서 라운드당 휴식 포함 약 85분씩, 주 1라운드 7주 리그 운영 예시입니다. 하루 일정으로 몰아서 하지 마세요.",
+      "7ラウンドで28試合。会場1面で1ラウンド休憩込み約85分、週1ラウンドの7週間リーグとしての計画例です。1日で終える日程ではありません。",
+      "28 partidos en 7 rondas. Ejemplo: una ronda por semana en 1 zona, unos 85 minutos por ronda con pausa: una liga de 7 semanas, no un solo día."
     ],
     "guide": [
-      "28 matches in 7 rounds. Example: 1 playing areas, 20-minute matches, 590 minutes including round breaks. Use team names and publish the local time limit. Record team scores; agree beforehand how a tied knockout match will be resolved. The plan assumes each round finishes before the next begins, with five-minute round breaks. Changeovers must fit within the slot. Actual durations vary. League scoring is the tool’s simple 3/1/0 system, not sport-specific official rules.",
-      "7라운드 총 28경기. 경기장 1곳, 경기당 20분, 라운드 휴식 포함 590분 운영 예시입니다. 팀 이름과 자체 경기 시간을 공지하세요. 팀 점수를 기록하고 토너먼트 무승부 처리 방식을 미리 정하세요. 앞 라운드가 모두 끝난 뒤 다음 라운드를 시작하고 라운드 사이 5분을 쉽니다. 교대 시간은 경기 슬롯에 포함해야 하며 실제 소요 시간은 달라집니다. 리그는 도구의 단순 3/1/0 승점이며 종목별 공식 규정이 아닙니다.",
-      "7ラウンドで28試合。会場1面、1試合20分、休憩込み590分の計画例。 チーム名と独自の制限時間を案内します。得点を記録し、トーナメントの同点処理は事前に決めます。 前のラウンド終了後に次へ進み、間に5分休憩します。交代時間も枠内に含めます。実際の時間は変わります。リーグの勝点は簡易的な3/1/0で、競技別の公式規則ではありません。",
-      "28 partidos en 7 rondas. Ejemplo: 1 zonas, partidos de 20 minutos y 590 minutos con pausas. Usa nombres de equipos y publica el límite local. Acordad cómo resolver un empate en eliminatorias. Cada ronda termina antes de iniciar la siguiente, con cinco minutos de pausa. El cambio debe caber en el turno; la duración real varía. La liga usa el sistema simple 3/1/0 de la herramienta, no reglas oficiales del deporte."
+      "28 matches in 7 rounds. Example: one round per weekly session on 1 playing area, about 85 minutes per round including a break — a 7-week league, not a single day. Use team names and publish the local time limit. Record team scores; agree beforehand how a tied knockout match will be resolved. The plan assumes each round finishes before the next begins, with five-minute round breaks. Changeovers must fit within the slot. Actual durations vary. League scoring is the tool’s simple 3/1/0 system, not sport-specific official rules.",
+      "7라운드 총 28경기. 경기장 1곳에서 라운드당 휴식 포함 약 85분씩, 주 1라운드 7주 리그 운영 예시입니다. 하루 일정으로 몰아서 하지 마세요. 팀 이름과 자체 경기 시간을 공지하세요. 팀 점수를 기록하고 토너먼트 무승부 처리 방식을 미리 정하세요. 앞 라운드가 모두 끝난 뒤 다음 라운드를 시작하고 라운드 사이 5분을 쉽니다. 교대 시간은 경기 슬롯에 포함해야 하며 실제 소요 시간은 달라집니다. 리그는 도구의 단순 3/1/0 승점이며 종목별 공식 규정이 아닙니다.",
+      "7ラウンドで28試合。会場1面で1ラウンド休憩込み約85分、週1ラウンドの7週間リーグとしての計画例です。1日で終える日程ではありません。 チーム名と独自の制限時間を案内します。得点を記録し、トーナメントの同点処理は事前に決めます。 前のラウンド終了後に次へ進み、間に5分休憩します。交代時間も枠内に含めます。実際の時間は変わります。リーグの勝点は簡易的な3/1/0で、競技別の公式規則ではありません。",
+      "28 partidos en 7 rondas. Ejemplo: una ronda por semana en 1 zona, unos 85 minutos por ronda con pausa: una liga de 7 semanas, no un solo día. Usa nombres de equipos y publica el límite local. Acordad cómo resolver un empate en eliminatorias. Cada ronda termina antes de iniciar la siguiente, con cinco minutos de pausa. El cambio debe caber en el turno; la duración real varía. La liga usa el sistema simple 3/1/0 de la herramienta, no reglas oficiales del deporte."
     ],
     "mode": "league",
     "count": 8,
@@ -4497,16 +4497,16 @@ export const activityExpansion = [
       "Amistoso de fútbol sala · 12 todos contra todos"
     ],
     "desc": [
-      "66 matches in 11 rounds. Example: 1 playing areas, 20-minute matches, 1370 minutes including round breaks.",
-      "11라운드 총 66경기. 경기장 1곳, 경기당 20분, 라운드 휴식 포함 1370분 운영 예시입니다.",
-      "11ラウンドで66試合。会場1面、1試合20分、休憩込み1370分の計画例。",
-      "66 partidos en 11 rondas. Ejemplo: 1 zonas, partidos de 20 minutos y 1370 minutos con pausas."
+      "66 matches in 11 rounds. Example: one round per weekly session on 1 playing area, about 125 minutes per round including a break — an 11-week league, not a single day.",
+      "11라운드 총 66경기. 경기장 1곳에서 라운드당 휴식 포함 약 125분씩, 주 1라운드 11주 리그 운영 예시입니다. 하루 일정으로 몰아서 하지 마세요.",
+      "11ラウンドで66試合。会場1面で1ラウンド休憩込み約125分、週1ラウンドの11週間リーグとしての計画例です。1日で終える日程ではありません。",
+      "66 partidos en 11 rondas. Ejemplo: una ronda por semana en 1 zona, unos 125 minutos por ronda con pausa: una liga de 11 semanas, no un solo día."
     ],
     "guide": [
-      "66 matches in 11 rounds. Example: 1 playing areas, 20-minute matches, 1370 minutes including round breaks. Use team names and publish the local time limit. Record team scores; agree beforehand how a tied knockout match will be resolved. The plan assumes each round finishes before the next begins, with five-minute round breaks. Changeovers must fit within the slot. Actual durations vary. League scoring is the tool’s simple 3/1/0 system, not sport-specific official rules.",
-      "11라운드 총 66경기. 경기장 1곳, 경기당 20분, 라운드 휴식 포함 1370분 운영 예시입니다. 팀 이름과 자체 경기 시간을 공지하세요. 팀 점수를 기록하고 토너먼트 무승부 처리 방식을 미리 정하세요. 앞 라운드가 모두 끝난 뒤 다음 라운드를 시작하고 라운드 사이 5분을 쉽니다. 교대 시간은 경기 슬롯에 포함해야 하며 실제 소요 시간은 달라집니다. 리그는 도구의 단순 3/1/0 승점이며 종목별 공식 규정이 아닙니다.",
-      "11ラウンドで66試合。会場1面、1試合20分、休憩込み1370分の計画例。 チーム名と独自の制限時間を案内します。得点を記録し、トーナメントの同点処理は事前に決めます。 前のラウンド終了後に次へ進み、間に5分休憩します。交代時間も枠内に含めます。実際の時間は変わります。リーグの勝点は簡易的な3/1/0で、競技別の公式規則ではありません。",
-      "66 partidos en 11 rondas. Ejemplo: 1 zonas, partidos de 20 minutos y 1370 minutos con pausas. Usa nombres de equipos y publica el límite local. Acordad cómo resolver un empate en eliminatorias. Cada ronda termina antes de iniciar la siguiente, con cinco minutos de pausa. El cambio debe caber en el turno; la duración real varía. La liga usa el sistema simple 3/1/0 de la herramienta, no reglas oficiales del deporte."
+      "66 matches in 11 rounds. Example: one round per weekly session on 1 playing area, about 125 minutes per round including a break — an 11-week league, not a single day. Use team names and publish the local time limit. Record team scores; agree beforehand how a tied knockout match will be resolved. The plan assumes each round finishes before the next begins, with five-minute round breaks. Changeovers must fit within the slot. Actual durations vary. League scoring is the tool’s simple 3/1/0 system, not sport-specific official rules.",
+      "11라운드 총 66경기. 경기장 1곳에서 라운드당 휴식 포함 약 125분씩, 주 1라운드 11주 리그 운영 예시입니다. 하루 일정으로 몰아서 하지 마세요. 팀 이름과 자체 경기 시간을 공지하세요. 팀 점수를 기록하고 토너먼트 무승부 처리 방식을 미리 정하세요. 앞 라운드가 모두 끝난 뒤 다음 라운드를 시작하고 라운드 사이 5분을 쉽니다. 교대 시간은 경기 슬롯에 포함해야 하며 실제 소요 시간은 달라집니다. 리그는 도구의 단순 3/1/0 승점이며 종목별 공식 규정이 아닙니다.",
+      "11ラウンドで66試合。会場1面で1ラウンド休憩込み約125分、週1ラウンドの11週間リーグとしての計画例です。1日で終える日程ではありません。 チーム名と独自の制限時間を案内します。得点を記録し、トーナメントの同点処理は事前に決めます。 前のラウンド終了後に次へ進み、間に5分休憩します。交代時間も枠内に含めます。実際の時間は変わります。リーグの勝点は簡易的な3/1/0で、競技別の公式規則ではありません。",
+      "66 partidos en 11 rondas. Ejemplo: una ronda por semana en 1 zona, unos 125 minutos por ronda con pausa: una liga de 11 semanas, no un solo día. Usa nombres de equipos y publica el límite local. Acordad cómo resolver un empate en eliminatorias. Cada ronda termina antes de iniciar la siguiente, con cinco minutos de pausa. El cambio debe caber en el turno; la duración real varía. La liga usa el sistema simple 3/1/0 de la herramienta, no reglas oficiales del deporte."
     ],
     "mode": "league",
     "count": 12,
@@ -4648,16 +4648,16 @@ export const activityExpansion = [
       "Baloncesto de media pista · 12 todos contra todos"
     ],
     "desc": [
-      "66 matches in 11 rounds. Example: 1 playing areas, 15-minute matches, 1040 minutes including round breaks.",
-      "11라운드 총 66경기. 경기장 1곳, 경기당 15분, 라운드 휴식 포함 1040분 운영 예시입니다.",
-      "11ラウンドで66試合。会場1面、1試合15分、休憩込み1040分の計画例。",
-      "66 partidos en 11 rondas. Ejemplo: 1 zonas, partidos de 15 minutos y 1040 minutos con pausas."
+      "66 matches in 11 rounds. Example: one round per weekly session on 1 playing area, about 95 minutes per round including a break — an 11-week league, not a single day.",
+      "11라운드 총 66경기. 경기장 1곳에서 라운드당 휴식 포함 약 95분씩, 주 1라운드 11주 리그 운영 예시입니다. 하루 일정으로 몰아서 하지 마세요.",
+      "11ラウンドで66試合。会場1面で1ラウンド休憩込み約95分、週1ラウンドの11週間リーグとしての計画例です。1日で終える日程ではありません。",
+      "66 partidos en 11 rondas. Ejemplo: una ronda por semana en 1 zona, unos 95 minutos por ronda con pausa: una liga de 11 semanas, no un solo día."
     ],
     "guide": [
-      "66 matches in 11 rounds. Example: 1 playing areas, 15-minute matches, 1040 minutes including round breaks. Enter teams rather than individual players. Set a local scoring target and explain possession changes before the first match. The plan assumes each round finishes before the next begins, with five-minute round breaks. Changeovers must fit within the slot. Actual durations vary. League scoring is the tool’s simple 3/1/0 system, not sport-specific official rules.",
-      "11라운드 총 66경기. 경기장 1곳, 경기당 15분, 라운드 휴식 포함 1040분 운영 예시입니다. 개인 대신 팀을 입력하세요. 자체 목표 점수와 공격권 전환 방식을 첫 경기 전에 설명하세요. 앞 라운드가 모두 끝난 뒤 다음 라운드를 시작하고 라운드 사이 5분을 쉽니다. 교대 시간은 경기 슬롯에 포함해야 하며 실제 소요 시간은 달라집니다. 리그는 도구의 단순 3/1/0 승점이며 종목별 공식 규정이 아닙니다.",
-      "11ラウンドで66試合。会場1面、1試合15分、休憩込み1040分の計画例。 個人でなくチームを入力します。目標得点と攻撃権の交代方法を最初に説明しましょう。 前のラウンド終了後に次へ進み、間に5分休憩します。交代時間も枠内に含めます。実際の時間は変わります。リーグの勝点は簡易的な3/1/0で、競技別の公式規則ではありません。",
-      "66 partidos en 11 rondas. Ejemplo: 1 zonas, partidos de 15 minutos y 1040 minutos con pausas. Introduce equipos. Fija el objetivo de puntos local y explica los cambios de posesión antes del primer partido. Cada ronda termina antes de iniciar la siguiente, con cinco minutos de pausa. El cambio debe caber en el turno; la duración real varía. La liga usa el sistema simple 3/1/0 de la herramienta, no reglas oficiales del deporte."
+      "66 matches in 11 rounds. Example: one round per weekly session on 1 playing area, about 95 minutes per round including a break — an 11-week league, not a single day. Enter teams rather than individual players. Set a local scoring target and explain possession changes before the first match. The plan assumes each round finishes before the next begins, with five-minute round breaks. Changeovers must fit within the slot. Actual durations vary. League scoring is the tool’s simple 3/1/0 system, not sport-specific official rules.",
+      "11라운드 총 66경기. 경기장 1곳에서 라운드당 휴식 포함 약 95분씩, 주 1라운드 11주 리그 운영 예시입니다. 하루 일정으로 몰아서 하지 마세요. 개인 대신 팀을 입력하세요. 자체 목표 점수와 공격권 전환 방식을 첫 경기 전에 설명하세요. 앞 라운드가 모두 끝난 뒤 다음 라운드를 시작하고 라운드 사이 5분을 쉽니다. 교대 시간은 경기 슬롯에 포함해야 하며 실제 소요 시간은 달라집니다. 리그는 도구의 단순 3/1/0 승점이며 종목별 공식 규정이 아닙니다.",
+      "11ラウンドで66試合。会場1面で1ラウンド休憩込み約95分、週1ラウンドの11週間リーグとしての計画例です。1日で終える日程ではありません。 個人でなくチームを入力します。目標得点と攻撃権の交代方法を最初に説明しましょう。 前のラウンド終了後に次へ進み、間に5分休憩します。交代時間も枠内に含めます。実際の時間は変わります。リーグの勝点は簡易的な3/1/0で、競技別の公式規則ではありません。",
+      "66 partidos en 11 rondas. Ejemplo: una ronda por semana en 1 zona, unos 95 minutos por ronda con pausa: una liga de 11 semanas, no un solo día. Introduce equipos. Fija el objetivo de puntos local y explica los cambios de posesión antes del primer partido. Cada ronda termina antes de iniciar la siguiente, con cinco minutos de pausa. El cambio debe caber en el turno; la duración real varía. La liga usa el sistema simple 3/1/0 de la herramienta, no reglas oficiales del deporte."
     ],
     "mode": "league",
     "count": 12,
@@ -4725,24 +4725,24 @@ export const activityExpansion = [
       "Amistoso de voleibol · 24 eliminación"
     ],
     "desc": [
-      "23 matches in 5 rounds. Example: 1 playing areas, 25-minute matches, 595 minutes including round breaks.",
-      "5라운드 총 23경기. 경기장 1곳, 경기당 25분, 라운드 휴식 포함 595분 운영 예시입니다.",
-      "5ラウンドで23試合。会場1面、1試合25分、休憩込み595分の計画例。",
-      "23 partidos en 5 rondas. Ejemplo: 1 zonas, partidos de 25 minutos y 595 minutos con pausas."
+      "23 matches in 5 rounds. Example: 2 playing areas, 25-minute matches, 320 minutes including round breaks.",
+      "5라운드 총 23경기. 경기장 2곳, 경기당 25분, 라운드 휴식 포함 320분 운영 예시입니다.",
+      "5ラウンドで23試合。会場2面、1試合25分、休憩込み320分の計画例。",
+      "23 partidos en 5 rondas. Ejemplo: 2 zonas, partidos de 25 minutos y 320 minutos con pausas."
     ],
     "guide": [
-      "23 matches in 5 rounds. Example: 1 playing areas, 25-minute matches, 595 minutes including round breaks. Use fixed team rosters and arrange an available scorekeeper. The time estimate is for planning, not an official set duration. The plan assumes each round finishes before the next begins, with five-minute round breaks. Changeovers must fit within the slot. Actual durations vary. League scoring is the tool’s simple 3/1/0 system, not sport-specific official rules.",
-      "5라운드 총 23경기. 경기장 1곳, 경기당 25분, 라운드 휴식 포함 595분 운영 예시입니다. 팀 명단을 고정하고 기록원을 정하세요. 시간 추정은 계획용이며 공식 세트 시간이 아닙니다. 앞 라운드가 모두 끝난 뒤 다음 라운드를 시작하고 라운드 사이 5분을 쉽니다. 교대 시간은 경기 슬롯에 포함해야 하며 실제 소요 시간은 달라집니다. 리그는 도구의 단순 3/1/0 승점이며 종목별 공식 규정이 아닙니다.",
-      "5ラウンドで23試合。会場1面、1試合25分、休憩込み595分の計画例。 チームを固定し、得点係を用意します。時間は計画用で、公式なセット時間ではありません。 前のラウンド終了後に次へ進み、間に5分休憩します。交代時間も枠内に含めます。実際の時間は変わります。リーグの勝点は簡易的な3/1/0で、競技別の公式規則ではありません。",
-      "23 partidos en 5 rondas. Ejemplo: 1 zonas, partidos de 25 minutos y 595 minutos con pausas. Fija las plantillas y asigna una persona al marcador. El tiempo es orientativo, no una duración oficial de set. Cada ronda termina antes de iniciar la siguiente, con cinco minutos de pausa. El cambio debe caber en el turno; la duración real varía. La liga usa el sistema simple 3/1/0 de la herramienta, no reglas oficiales del deporte."
+      "23 matches in 5 rounds. Example: 2 playing areas, 25-minute matches, 320 minutes including round breaks. Use fixed team rosters and arrange an available scorekeeper. The time estimate is for planning, not an official set duration. The plan assumes each round finishes before the next begins, with five-minute round breaks. Changeovers must fit within the slot. Actual durations vary. League scoring is the tool’s simple 3/1/0 system, not sport-specific official rules.",
+      "5라운드 총 23경기. 경기장 2곳, 경기당 25분, 라운드 휴식 포함 320분 운영 예시입니다. 팀 명단을 고정하고 기록원을 정하세요. 시간 추정은 계획용이며 공식 세트 시간이 아닙니다. 앞 라운드가 모두 끝난 뒤 다음 라운드를 시작하고 라운드 사이 5분을 쉽니다. 교대 시간은 경기 슬롯에 포함해야 하며 실제 소요 시간은 달라집니다. 리그는 도구의 단순 3/1/0 승점이며 종목별 공식 규정이 아닙니다.",
+      "5ラウンドで23試合。会場2面、1試合25分、休憩込み320分の計画例。 チームを固定し、得点係を用意します。時間は計画用で、公式なセット時間ではありません。 前のラウンド終了後に次へ進み、間に5分休憩します。交代時間も枠内に含めます。実際の時間は変わります。リーグの勝点は簡易的な3/1/0で、競技別の公式規則ではありません。",
+      "23 partidos en 5 rondas. Ejemplo: 2 zonas, partidos de 25 minutos y 320 minutos con pausas. Fija las plantillas y asigna una persona al marcador. El tiempo es orientativo, no una duración oficial de set. Cada ronda termina antes de iniciar la siguiente, con cinco minutos de pausa. El cambio debe caber en el turno; la duración real varía. La liga usa el sistema simple 3/1/0 de la herramienta, no reglas oficiales del deporte."
     ],
     "mode": "knockout",
     "count": 24,
     "plan": {
-      "courts": 1,
+      "courts": 2,
       "matchMinutes": 25,
       "breakMinutes": 5,
-      "totalMinutes": 595,
+      "totalMinutes": 320,
       "roundMatches": [
         8,
         8,
@@ -4761,16 +4761,16 @@ export const activityExpansion = [
       "Amistoso de voleibol · 8 todos contra todos"
     ],
     "desc": [
-      "28 matches in 7 rounds. Example: 1 playing areas, 25-minute matches, 730 minutes including round breaks.",
-      "7라운드 총 28경기. 경기장 1곳, 경기당 25분, 라운드 휴식 포함 730분 운영 예시입니다.",
-      "7ラウンドで28試合。会場1面、1試合25分、休憩込み730分の計画例。",
-      "28 partidos en 7 rondas. Ejemplo: 1 zonas, partidos de 25 minutos y 730 minutos con pausas."
+      "28 matches in 7 rounds. Example: one round per weekly session on 1 playing area, about 105 minutes per round including a break — a 7-week league, not a single day.",
+      "7라운드 총 28경기. 경기장 1곳에서 라운드당 휴식 포함 약 105분씩, 주 1라운드 7주 리그 운영 예시입니다. 하루 일정으로 몰아서 하지 마세요.",
+      "7ラウンドで28試合。会場1面で1ラウンド休憩込み約105分、週1ラウンドの7週間リーグとしての計画例です。1日で終える日程ではありません。",
+      "28 partidos en 7 rondas. Ejemplo: una ronda por semana en 1 zona, unos 105 minutos por ronda con pausa: una liga de 7 semanas, no un solo día."
     ],
     "guide": [
-      "28 matches in 7 rounds. Example: 1 playing areas, 25-minute matches, 730 minutes including round breaks. Use fixed team rosters and arrange an available scorekeeper. The time estimate is for planning, not an official set duration. The plan assumes each round finishes before the next begins, with five-minute round breaks. Changeovers must fit within the slot. Actual durations vary. League scoring is the tool’s simple 3/1/0 system, not sport-specific official rules.",
-      "7라운드 총 28경기. 경기장 1곳, 경기당 25분, 라운드 휴식 포함 730분 운영 예시입니다. 팀 명단을 고정하고 기록원을 정하세요. 시간 추정은 계획용이며 공식 세트 시간이 아닙니다. 앞 라운드가 모두 끝난 뒤 다음 라운드를 시작하고 라운드 사이 5분을 쉽니다. 교대 시간은 경기 슬롯에 포함해야 하며 실제 소요 시간은 달라집니다. 리그는 도구의 단순 3/1/0 승점이며 종목별 공식 규정이 아닙니다.",
-      "7ラウンドで28試合。会場1面、1試合25分、休憩込み730分の計画例。 チームを固定し、得点係を用意します。時間は計画用で、公式なセット時間ではありません。 前のラウンド終了後に次へ進み、間に5分休憩します。交代時間も枠内に含めます。実際の時間は変わります。リーグの勝点は簡易的な3/1/0で、競技別の公式規則ではありません。",
-      "28 partidos en 7 rondas. Ejemplo: 1 zonas, partidos de 25 minutos y 730 minutos con pausas. Fija las plantillas y asigna una persona al marcador. El tiempo es orientativo, no una duración oficial de set. Cada ronda termina antes de iniciar la siguiente, con cinco minutos de pausa. El cambio debe caber en el turno; la duración real varía. La liga usa el sistema simple 3/1/0 de la herramienta, no reglas oficiales del deporte."
+      "28 matches in 7 rounds. Example: one round per weekly session on 1 playing area, about 105 minutes per round including a break — a 7-week league, not a single day. Use fixed team rosters and arrange an available scorekeeper. The time estimate is for planning, not an official set duration. The plan assumes each round finishes before the next begins, with five-minute round breaks. Changeovers must fit within the slot. Actual durations vary. League scoring is the tool’s simple 3/1/0 system, not sport-specific official rules.",
+      "7라운드 총 28경기. 경기장 1곳에서 라운드당 휴식 포함 약 105분씩, 주 1라운드 7주 리그 운영 예시입니다. 하루 일정으로 몰아서 하지 마세요. 팀 명단을 고정하고 기록원을 정하세요. 시간 추정은 계획용이며 공식 세트 시간이 아닙니다. 앞 라운드가 모두 끝난 뒤 다음 라운드를 시작하고 라운드 사이 5분을 쉽니다. 교대 시간은 경기 슬롯에 포함해야 하며 실제 소요 시간은 달라집니다. 리그는 도구의 단순 3/1/0 승점이며 종목별 공식 규정이 아닙니다.",
+      "7ラウンドで28試合。会場1面で1ラウンド休憩込み約105分、週1ラウンドの7週間リーグとしての計画例です。1日で終える日程ではありません。 チームを固定し、得点係を用意します。時間は計画用で、公式なセット時間ではありません。 前のラウンド終了後に次へ進み、間に5分休憩します。交代時間も枠内に含めます。実際の時間は変わります。リーグの勝点は簡易的な3/1/0で、競技別の公式規則ではありません。",
+      "28 partidos en 7 rondas. Ejemplo: una ronda por semana en 1 zona, unos 105 minutos por ronda con pausa: una liga de 7 semanas, no un solo día. Fija las plantillas y asigna una persona al marcador. El tiempo es orientativo, no una duración oficial de set. Cada ronda termina antes de iniciar la siguiente, con cinco minutos de pausa. El cambio debe caber en el turno; la duración real varía. La liga usa el sistema simple 3/1/0 de la herramienta, no reglas oficiales del deporte."
     ],
     "mode": "league",
     "count": 8,
@@ -4799,16 +4799,16 @@ export const activityExpansion = [
       "Amistoso de voleibol · 12 todos contra todos"
     ],
     "desc": [
-      "66 matches in 11 rounds. Example: 1 playing areas, 25-minute matches, 1700 minutes including round breaks.",
-      "11라운드 총 66경기. 경기장 1곳, 경기당 25분, 라운드 휴식 포함 1700분 운영 예시입니다.",
-      "11ラウンドで66試合。会場1面、1試合25分、休憩込み1700分の計画例。",
-      "66 partidos en 11 rondas. Ejemplo: 1 zonas, partidos de 25 minutos y 1700 minutos con pausas."
+      "66 matches in 11 rounds. Example: one round per weekly session on 1 playing area, about 155 minutes per round including a break — an 11-week league, not a single day.",
+      "11라운드 총 66경기. 경기장 1곳에서 라운드당 휴식 포함 약 155분씩, 주 1라운드 11주 리그 운영 예시입니다. 하루 일정으로 몰아서 하지 마세요.",
+      "11ラウンドで66試合。会場1面で1ラウンド休憩込み約155分、週1ラウンドの11週間リーグとしての計画例です。1日で終える日程ではありません。",
+      "66 partidos en 11 rondas. Ejemplo: una ronda por semana en 1 zona, unos 155 minutos por ronda con pausa: una liga de 11 semanas, no un solo día."
     ],
     "guide": [
-      "66 matches in 11 rounds. Example: 1 playing areas, 25-minute matches, 1700 minutes including round breaks. Use fixed team rosters and arrange an available scorekeeper. The time estimate is for planning, not an official set duration. The plan assumes each round finishes before the next begins, with five-minute round breaks. Changeovers must fit within the slot. Actual durations vary. League scoring is the tool’s simple 3/1/0 system, not sport-specific official rules.",
-      "11라운드 총 66경기. 경기장 1곳, 경기당 25분, 라운드 휴식 포함 1700분 운영 예시입니다. 팀 명단을 고정하고 기록원을 정하세요. 시간 추정은 계획용이며 공식 세트 시간이 아닙니다. 앞 라운드가 모두 끝난 뒤 다음 라운드를 시작하고 라운드 사이 5분을 쉽니다. 교대 시간은 경기 슬롯에 포함해야 하며 실제 소요 시간은 달라집니다. 리그는 도구의 단순 3/1/0 승점이며 종목별 공식 규정이 아닙니다.",
-      "11ラウンドで66試合。会場1面、1試合25分、休憩込み1700分の計画例。 チームを固定し、得点係を用意します。時間は計画用で、公式なセット時間ではありません。 前のラウンド終了後に次へ進み、間に5分休憩します。交代時間も枠内に含めます。実際の時間は変わります。リーグの勝点は簡易的な3/1/0で、競技別の公式規則ではありません。",
-      "66 partidos en 11 rondas. Ejemplo: 1 zonas, partidos de 25 minutos y 1700 minutos con pausas. Fija las plantillas y asigna una persona al marcador. El tiempo es orientativo, no una duración oficial de set. Cada ronda termina antes de iniciar la siguiente, con cinco minutos de pausa. El cambio debe caber en el turno; la duración real varía. La liga usa el sistema simple 3/1/0 de la herramienta, no reglas oficiales del deporte."
+      "66 matches in 11 rounds. Example: one round per weekly session on 1 playing area, about 155 minutes per round including a break — an 11-week league, not a single day. Use fixed team rosters and arrange an available scorekeeper. The time estimate is for planning, not an official set duration. The plan assumes each round finishes before the next begins, with five-minute round breaks. Changeovers must fit within the slot. Actual durations vary. League scoring is the tool’s simple 3/1/0 system, not sport-specific official rules.",
+      "11라운드 총 66경기. 경기장 1곳에서 라운드당 휴식 포함 약 155분씩, 주 1라운드 11주 리그 운영 예시입니다. 하루 일정으로 몰아서 하지 마세요. 팀 명단을 고정하고 기록원을 정하세요. 시간 추정은 계획용이며 공식 세트 시간이 아닙니다. 앞 라운드가 모두 끝난 뒤 다음 라운드를 시작하고 라운드 사이 5분을 쉽니다. 교대 시간은 경기 슬롯에 포함해야 하며 실제 소요 시간은 달라집니다. 리그는 도구의 단순 3/1/0 승점이며 종목별 공식 규정이 아닙니다.",
+      "11ラウンドで66試合。会場1面で1ラウンド休憩込み約155分、週1ラウンドの11週間リーグとしての計画例です。1日で終える日程ではありません。 チームを固定し、得点係を用意します。時間は計画用で、公式なセット時間ではありません。 前のラウンド終了後に次へ進み、間に5分休憩します。交代時間も枠内に含めます。実際の時間は変わります。リーグの勝点は簡易的な3/1/0で、競技別の公式規則ではありません。",
+      "66 partidos en 11 rondas. Ejemplo: una ronda por semana en 1 zona, unos 155 minutos por ronda con pausa: una liga de 11 semanas, no un solo día. Fija las plantillas y asigna una persona al marcador. El tiempo es orientativo, no una duración oficial de set. Cada ronda termina antes de iniciar la siguiente, con cinco minutos de pausa. El cambio debe caber en el turno; la duración real varía. La liga usa el sistema simple 3/1/0 de la herramienta, no reglas oficiales del deporte."
     ],
     "mode": "league",
     "count": 12,
@@ -4912,16 +4912,16 @@ export const activityExpansion = [
       "Mini balonmano · 8 todos contra todos"
     ],
     "desc": [
-      "28 matches in 7 rounds. Example: 1 playing areas, 18-minute matches, 534 minutes including round breaks.",
-      "7라운드 총 28경기. 경기장 1곳, 경기당 18분, 라운드 휴식 포함 534분 운영 예시입니다.",
-      "7ラウンドで28試合。会場1面、1試合18分、休憩込み534分の計画例。",
-      "28 partidos en 7 rondas. Ejemplo: 1 zonas, partidos de 18 minutos y 534 minutos con pausas."
+      "28 matches in 7 rounds. Example: one round per weekly session on 1 playing area, about 77 minutes per round including a break — a 7-week league, not a single day.",
+      "7라운드 총 28경기. 경기장 1곳에서 라운드당 휴식 포함 약 77분씩, 주 1라운드 7주 리그 운영 예시입니다. 하루 일정으로 몰아서 하지 마세요.",
+      "7ラウンドで28試合。会場1面で1ラウンド休憩込み約77分、週1ラウンドの7週間リーグとしての計画例です。1日で終える日程ではありません。",
+      "28 partidos en 7 rondas. Ejemplo: una ronda por semana en 1 zona, unos 77 minutos por ronda con pausa: una liga de 7 semanas, no un solo día."
     ],
     "guide": [
-      "28 matches in 7 rounds. Example: 1 playing areas, 18-minute matches, 534 minutes including round breaks. Check the playing area and team readiness before each round. Publish rest breaks separately from the match clock. The plan assumes each round finishes before the next begins, with five-minute round breaks. Changeovers must fit within the slot. Actual durations vary. League scoring is the tool’s simple 3/1/0 system, not sport-specific official rules.",
-      "7라운드 총 28경기. 경기장 1곳, 경기당 18분, 라운드 휴식 포함 534분 운영 예시입니다. 라운드마다 경기 구역과 팀 준비 상태를 확인하세요. 경기 시간과 휴식 시간을 구분해 공지하세요. 앞 라운드가 모두 끝난 뒤 다음 라운드를 시작하고 라운드 사이 5분을 쉽니다. 교대 시간은 경기 슬롯에 포함해야 하며 실제 소요 시간은 달라집니다. 리그는 도구의 단순 3/1/0 승점이며 종목별 공식 규정이 아닙니다.",
-      "7ラウンドで28試合。会場1面、1試合18分、休憩込み534分の計画例。 毎ラウンド、会場とチームの準備を確認します。休憩と試合時間は分けて案内しましょう。 前のラウンド終了後に次へ進み、間に5分休憩します。交代時間も枠内に含めます。実際の時間は変わります。リーグの勝点は簡易的な3/1/0で、競技別の公式規則ではありません。",
-      "28 partidos en 7 rondas. Ejemplo: 1 zonas, partidos de 18 minutos y 534 minutos con pausas. Comprueba el espacio y los equipos en cada ronda. Publica los descansos por separado del tiempo de juego. Cada ronda termina antes de iniciar la siguiente, con cinco minutos de pausa. El cambio debe caber en el turno; la duración real varía. La liga usa el sistema simple 3/1/0 de la herramienta, no reglas oficiales del deporte."
+      "28 matches in 7 rounds. Example: one round per weekly session on 1 playing area, about 77 minutes per round including a break — a 7-week league, not a single day. Check the playing area and team readiness before each round. Publish rest breaks separately from the match clock. The plan assumes each round finishes before the next begins, with five-minute round breaks. Changeovers must fit within the slot. Actual durations vary. League scoring is the tool’s simple 3/1/0 system, not sport-specific official rules.",
+      "7라운드 총 28경기. 경기장 1곳에서 라운드당 휴식 포함 약 77분씩, 주 1라운드 7주 리그 운영 예시입니다. 하루 일정으로 몰아서 하지 마세요. 라운드마다 경기 구역과 팀 준비 상태를 확인하세요. 경기 시간과 휴식 시간을 구분해 공지하세요. 앞 라운드가 모두 끝난 뒤 다음 라운드를 시작하고 라운드 사이 5분을 쉽니다. 교대 시간은 경기 슬롯에 포함해야 하며 실제 소요 시간은 달라집니다. 리그는 도구의 단순 3/1/0 승점이며 종목별 공식 규정이 아닙니다.",
+      "7ラウンドで28試合。会場1面で1ラウンド休憩込み約77分、週1ラウンドの7週間リーグとしての計画例です。1日で終える日程ではありません。 毎ラウンド、会場とチームの準備を確認します。休憩と試合時間は分けて案内しましょう。 前のラウンド終了後に次へ進み、間に5分休憩します。交代時間も枠内に含めます。実際の時間は変わります。リーグの勝点は簡易的な3/1/0で、競技別の公式規則ではありません。",
+      "28 partidos en 7 rondas. Ejemplo: una ronda por semana en 1 zona, unos 77 minutos por ronda con pausa: una liga de 7 semanas, no un solo día. Comprueba el espacio y los equipos en cada ronda. Publica los descansos por separado del tiempo de juego. Cada ronda termina antes de iniciar la siguiente, con cinco minutos de pausa. El cambio debe caber en el turno; la duración real varía. La liga usa el sistema simple 3/1/0 de la herramienta, no reglas oficiales del deporte."
     ],
     "mode": "league",
     "count": 8,
@@ -4950,16 +4950,16 @@ export const activityExpansion = [
       "Mini balonmano · 12 todos contra todos"
     ],
     "desc": [
-      "66 matches in 11 rounds. Example: 1 playing areas, 18-minute matches, 1238 minutes including round breaks.",
-      "11라운드 총 66경기. 경기장 1곳, 경기당 18분, 라운드 휴식 포함 1238분 운영 예시입니다.",
-      "11ラウンドで66試合。会場1面、1試合18分、休憩込み1238分の計画例。",
-      "66 partidos en 11 rondas. Ejemplo: 1 zonas, partidos de 18 minutos y 1238 minutos con pausas."
+      "66 matches in 11 rounds. Example: one round per weekly session on 1 playing area, about 113 minutes per round including a break — an 11-week league, not a single day.",
+      "11라운드 총 66경기. 경기장 1곳에서 라운드당 휴식 포함 약 113분씩, 주 1라운드 11주 리그 운영 예시입니다. 하루 일정으로 몰아서 하지 마세요.",
+      "11ラウンドで66試合。会場1面で1ラウンド休憩込み約113分、週1ラウンドの11週間リーグとしての計画例です。1日で終える日程ではありません。",
+      "66 partidos en 11 rondas. Ejemplo: una ronda por semana en 1 zona, unos 113 minutos por ronda con pausa: una liga de 11 semanas, no un solo día."
     ],
     "guide": [
-      "66 matches in 11 rounds. Example: 1 playing areas, 18-minute matches, 1238 minutes including round breaks. Check the playing area and team readiness before each round. Publish rest breaks separately from the match clock. The plan assumes each round finishes before the next begins, with five-minute round breaks. Changeovers must fit within the slot. Actual durations vary. League scoring is the tool’s simple 3/1/0 system, not sport-specific official rules.",
-      "11라운드 총 66경기. 경기장 1곳, 경기당 18분, 라운드 휴식 포함 1238분 운영 예시입니다. 라운드마다 경기 구역과 팀 준비 상태를 확인하세요. 경기 시간과 휴식 시간을 구분해 공지하세요. 앞 라운드가 모두 끝난 뒤 다음 라운드를 시작하고 라운드 사이 5분을 쉽니다. 교대 시간은 경기 슬롯에 포함해야 하며 실제 소요 시간은 달라집니다. 리그는 도구의 단순 3/1/0 승점이며 종목별 공식 규정이 아닙니다.",
-      "11ラウンドで66試合。会場1面、1試合18分、休憩込み1238分の計画例。 毎ラウンド、会場とチームの準備を確認します。休憩と試合時間は分けて案内しましょう。 前のラウンド終了後に次へ進み、間に5分休憩します。交代時間も枠内に含めます。実際の時間は変わります。リーグの勝点は簡易的な3/1/0で、競技別の公式規則ではありません。",
-      "66 partidos en 11 rondas. Ejemplo: 1 zonas, partidos de 18 minutos y 1238 minutos con pausas. Comprueba el espacio y los equipos en cada ronda. Publica los descansos por separado del tiempo de juego. Cada ronda termina antes de iniciar la siguiente, con cinco minutos de pausa. El cambio debe caber en el turno; la duración real varía. La liga usa el sistema simple 3/1/0 de la herramienta, no reglas oficiales del deporte."
+      "66 matches in 11 rounds. Example: one round per weekly session on 1 playing area, about 113 minutes per round including a break — an 11-week league, not a single day. Check the playing area and team readiness before each round. Publish rest breaks separately from the match clock. The plan assumes each round finishes before the next begins, with five-minute round breaks. Changeovers must fit within the slot. Actual durations vary. League scoring is the tool’s simple 3/1/0 system, not sport-specific official rules.",
+      "11라운드 총 66경기. 경기장 1곳에서 라운드당 휴식 포함 약 113분씩, 주 1라운드 11주 리그 운영 예시입니다. 하루 일정으로 몰아서 하지 마세요. 라운드마다 경기 구역과 팀 준비 상태를 확인하세요. 경기 시간과 휴식 시간을 구분해 공지하세요. 앞 라운드가 모두 끝난 뒤 다음 라운드를 시작하고 라운드 사이 5분을 쉽니다. 교대 시간은 경기 슬롯에 포함해야 하며 실제 소요 시간은 달라집니다. 리그는 도구의 단순 3/1/0 승점이며 종목별 공식 규정이 아닙니다.",
+      "11ラウンドで66試合。会場1面で1ラウンド休憩込み約113分、週1ラウンドの11週間リーグとしての計画例です。1日で終える日程ではありません。 毎ラウンド、会場とチームの準備を確認します。休憩と試合時間は分けて案内しましょう。 前のラウンド終了後に次へ進み、間に5分休憩します。交代時間も枠内に含めます。実際の時間は変わります。リーグの勝点は簡易的な3/1/0で、競技別の公式規則ではありません。",
+      "66 partidos en 11 rondas. Ejemplo: una ronda por semana en 1 zona, unos 113 minutos por ronda con pausa: una liga de 11 semanas, no un solo día. Comprueba el espacio y los equipos en cada ronda. Publica los descansos por separado del tiempo de juego. Cada ronda termina antes de iniciar la siguiente, con cinco minutos de pausa. El cambio debe caber en el turno; la duración real varía. La liga usa el sistema simple 3/1/0 de la herramienta, no reglas oficiales del deporte."
     ],
     "mode": "league",
     "count": 12,
@@ -5063,16 +5063,16 @@ export const activityExpansion = [
       "Club de floorball · 8 todos contra todos"
     ],
     "desc": [
-      "28 matches in 7 rounds. Example: 1 playing areas, 20-minute matches, 590 minutes including round breaks.",
-      "7라운드 총 28경기. 경기장 1곳, 경기당 20분, 라운드 휴식 포함 590분 운영 예시입니다.",
-      "7ラウンドで28試合。会場1面、1試合20分、休憩込み590分の計画例。",
-      "28 partidos en 7 rondas. Ejemplo: 1 zonas, partidos de 20 minutos y 590 minutos con pausas."
+      "28 matches in 7 rounds. Example: one round per weekly session on 1 playing area, about 85 minutes per round including a break — a 7-week league, not a single day.",
+      "7라운드 총 28경기. 경기장 1곳에서 라운드당 휴식 포함 약 85분씩, 주 1라운드 7주 리그 운영 예시입니다. 하루 일정으로 몰아서 하지 마세요.",
+      "7ラウンドで28試合。会場1面で1ラウンド休憩込み約85分、週1ラウンドの7週間リーグとしての計画例です。1日で終える日程ではありません。",
+      "28 partidos en 7 rondas. Ejemplo: una ronda por semana en 1 zona, unos 85 minutos por ronda con pausa: una liga de 7 semanas, no un solo día."
     ],
     "guide": [
-      "28 matches in 7 rounds. Example: 1 playing areas, 20-minute matches, 590 minutes including round breaks. Choose a score reporter for each team and confirm local equipment rules. Keep the entrance to the playing area clear. The plan assumes each round finishes before the next begins, with five-minute round breaks. Changeovers must fit within the slot. Actual durations vary. League scoring is the tool’s simple 3/1/0 system, not sport-specific official rules.",
-      "7라운드 총 28경기. 경기장 1곳, 경기당 20분, 라운드 휴식 포함 590분 운영 예시입니다. 팀마다 결과 담당자를 정하고 자체 장비 규칙을 확인하세요. 경기장 입구를 비워 두세요. 앞 라운드가 모두 끝난 뒤 다음 라운드를 시작하고 라운드 사이 5분을 쉽니다. 교대 시간은 경기 슬롯에 포함해야 하며 실제 소요 시간은 달라집니다. 리그는 도구의 단순 3/1/0 승점이며 종목별 공식 규정이 아닙니다.",
-      "7ラウンドで28試合。会場1面、1試合20分、休憩込み590分の計画例。 各チームに報告係を決め、用具の規則を確認します。競技エリアの入口を空けておきましょう。 前のラウンド終了後に次へ進み、間に5分休憩します。交代時間も枠内に含めます。実際の時間は変わります。リーグの勝点は簡易的な3/1/0で、競技別の公式規則ではありません。",
-      "28 partidos en 7 rondas. Ejemplo: 1 zonas, partidos de 20 minutos y 590 minutos con pausas. Asigna un responsable del resultado por equipo y confirma las reglas de material. Mantén libre el acceso. Cada ronda termina antes de iniciar la siguiente, con cinco minutos de pausa. El cambio debe caber en el turno; la duración real varía. La liga usa el sistema simple 3/1/0 de la herramienta, no reglas oficiales del deporte."
+      "28 matches in 7 rounds. Example: one round per weekly session on 1 playing area, about 85 minutes per round including a break — a 7-week league, not a single day. Choose a score reporter for each team and confirm local equipment rules. Keep the entrance to the playing area clear. The plan assumes each round finishes before the next begins, with five-minute round breaks. Changeovers must fit within the slot. Actual durations vary. League scoring is the tool’s simple 3/1/0 system, not sport-specific official rules.",
+      "7라운드 총 28경기. 경기장 1곳에서 라운드당 휴식 포함 약 85분씩, 주 1라운드 7주 리그 운영 예시입니다. 하루 일정으로 몰아서 하지 마세요. 팀마다 결과 담당자를 정하고 자체 장비 규칙을 확인하세요. 경기장 입구를 비워 두세요. 앞 라운드가 모두 끝난 뒤 다음 라운드를 시작하고 라운드 사이 5분을 쉽니다. 교대 시간은 경기 슬롯에 포함해야 하며 실제 소요 시간은 달라집니다. 리그는 도구의 단순 3/1/0 승점이며 종목별 공식 규정이 아닙니다.",
+      "7ラウンドで28試合。会場1面で1ラウンド休憩込み約85分、週1ラウンドの7週間リーグとしての計画例です。1日で終える日程ではありません。 各チームに報告係を決め、用具の規則を確認します。競技エリアの入口を空けておきましょう。 前のラウンド終了後に次へ進み、間に5分休憩します。交代時間も枠内に含めます。実際の時間は変わります。リーグの勝点は簡易的な3/1/0で、競技別の公式規則ではありません。",
+      "28 partidos en 7 rondas. Ejemplo: una ronda por semana en 1 zona, unos 85 minutos por ronda con pausa: una liga de 7 semanas, no un solo día. Asigna un responsable del resultado por equipo y confirma las reglas de material. Mantén libre el acceso. Cada ronda termina antes de iniciar la siguiente, con cinco minutos de pausa. El cambio debe caber en el turno; la duración real varía. La liga usa el sistema simple 3/1/0 de la herramienta, no reglas oficiales del deporte."
     ],
     "mode": "league",
     "count": 8,
@@ -5101,16 +5101,16 @@ export const activityExpansion = [
       "Club de floorball · 12 todos contra todos"
     ],
     "desc": [
-      "66 matches in 11 rounds. Example: 1 playing areas, 20-minute matches, 1370 minutes including round breaks.",
-      "11라운드 총 66경기. 경기장 1곳, 경기당 20분, 라운드 휴식 포함 1370분 운영 예시입니다.",
-      "11ラウンドで66試合。会場1面、1試合20分、休憩込み1370分の計画例。",
-      "66 partidos en 11 rondas. Ejemplo: 1 zonas, partidos de 20 minutos y 1370 minutos con pausas."
+      "66 matches in 11 rounds. Example: one round per weekly session on 1 playing area, about 125 minutes per round including a break — an 11-week league, not a single day.",
+      "11라운드 총 66경기. 경기장 1곳에서 라운드당 휴식 포함 약 125분씩, 주 1라운드 11주 리그 운영 예시입니다. 하루 일정으로 몰아서 하지 마세요.",
+      "11ラウンドで66試合。会場1面で1ラウンド休憩込み約125分、週1ラウンドの11週間リーグとしての計画例です。1日で終える日程ではありません。",
+      "66 partidos en 11 rondas. Ejemplo: una ronda por semana en 1 zona, unos 125 minutos por ronda con pausa: una liga de 11 semanas, no un solo día."
     ],
     "guide": [
-      "66 matches in 11 rounds. Example: 1 playing areas, 20-minute matches, 1370 minutes including round breaks. Choose a score reporter for each team and confirm local equipment rules. Keep the entrance to the playing area clear. The plan assumes each round finishes before the next begins, with five-minute round breaks. Changeovers must fit within the slot. Actual durations vary. League scoring is the tool’s simple 3/1/0 system, not sport-specific official rules.",
-      "11라운드 총 66경기. 경기장 1곳, 경기당 20분, 라운드 휴식 포함 1370분 운영 예시입니다. 팀마다 결과 담당자를 정하고 자체 장비 규칙을 확인하세요. 경기장 입구를 비워 두세요. 앞 라운드가 모두 끝난 뒤 다음 라운드를 시작하고 라운드 사이 5분을 쉽니다. 교대 시간은 경기 슬롯에 포함해야 하며 실제 소요 시간은 달라집니다. 리그는 도구의 단순 3/1/0 승점이며 종목별 공식 규정이 아닙니다.",
-      "11ラウンドで66試合。会場1面、1試合20分、休憩込み1370分の計画例。 各チームに報告係を決め、用具の規則を確認します。競技エリアの入口を空けておきましょう。 前のラウンド終了後に次へ進み、間に5分休憩します。交代時間も枠内に含めます。実際の時間は変わります。リーグの勝点は簡易的な3/1/0で、競技別の公式規則ではありません。",
-      "66 partidos en 11 rondas. Ejemplo: 1 zonas, partidos de 20 minutos y 1370 minutos con pausas. Asigna un responsable del resultado por equipo y confirma las reglas de material. Mantén libre el acceso. Cada ronda termina antes de iniciar la siguiente, con cinco minutos de pausa. El cambio debe caber en el turno; la duración real varía. La liga usa el sistema simple 3/1/0 de la herramienta, no reglas oficiales del deporte."
+      "66 matches in 11 rounds. Example: one round per weekly session on 1 playing area, about 125 minutes per round including a break — an 11-week league, not a single day. Choose a score reporter for each team and confirm local equipment rules. Keep the entrance to the playing area clear. The plan assumes each round finishes before the next begins, with five-minute round breaks. Changeovers must fit within the slot. Actual durations vary. League scoring is the tool’s simple 3/1/0 system, not sport-specific official rules.",
+      "11라운드 총 66경기. 경기장 1곳에서 라운드당 휴식 포함 약 125분씩, 주 1라운드 11주 리그 운영 예시입니다. 하루 일정으로 몰아서 하지 마세요. 팀마다 결과 담당자를 정하고 자체 장비 규칙을 확인하세요. 경기장 입구를 비워 두세요. 앞 라운드가 모두 끝난 뒤 다음 라운드를 시작하고 라운드 사이 5분을 쉽니다. 교대 시간은 경기 슬롯에 포함해야 하며 실제 소요 시간은 달라집니다. 리그는 도구의 단순 3/1/0 승점이며 종목별 공식 규정이 아닙니다.",
+      "11ラウンドで66試合。会場1面で1ラウンド休憩込み約125分、週1ラウンドの11週間リーグとしての計画例です。1日で終える日程ではありません。 各チームに報告係を決め、用具の規則を確認します。競技エリアの入口を空けておきましょう。 前のラウンド終了後に次へ進み、間に5分休憩します。交代時間も枠内に含めます。実際の時間は変わります。リーグの勝点は簡易的な3/1/0で、競技別の公式規則ではありません。",
+      "66 partidos en 11 rondas. Ejemplo: una ronda por semana en 1 zona, unos 125 minutos por ronda con pausa: una liga de 11 semanas, no un solo día. Asigna un responsable del resultado por equipo y confirma las reglas de material. Mantén libre el acceso. Cada ronda termina antes de iniciar la siguiente, con cinco minutos de pausa. El cambio debe caber en el turno; la duración real varía. La liga usa el sistema simple 3/1/0 de la herramienta, no reglas oficiales del deporte."
     ],
     "mode": "league",
     "count": 12,
@@ -5178,24 +5178,24 @@ export const activityExpansion = [
       "Amistoso de ultimate · 24 eliminación"
     ],
     "desc": [
-      "23 matches in 5 rounds. Example: 1 playing areas, 25-minute matches, 595 minutes including round breaks.",
-      "5라운드 총 23경기. 경기장 1곳, 경기당 25분, 라운드 휴식 포함 595분 운영 예시입니다.",
-      "5ラウンドで23試合。会場1面、1試合25分、休憩込み595分の計画例。",
-      "23 partidos en 5 rondas. Ejemplo: 1 zonas, partidos de 25 minutos y 595 minutos con pausas."
+      "23 matches in 5 rounds. Example: 2 playing areas, 25-minute matches, 320 minutes including round breaks.",
+      "5라운드 총 23경기. 경기장 2곳, 경기당 25분, 라운드 휴식 포함 320분 운영 예시입니다.",
+      "5ラウンドで23試合。会場2面、1試合25分、休憩込み320分の計画例。",
+      "23 partidos en 5 rondas. Ejemplo: 2 zonas, partidos de 25 minutos y 320 minutos con pausas."
     ],
     "guide": [
-      "23 matches in 5 rounds. Example: 1 playing areas, 25-minute matches, 595 minutes including round breaks. Agree on a local points or time cap. Ask both teams to confirm the final score before advancing the bracket. The plan assumes each round finishes before the next begins, with five-minute round breaks. Changeovers must fit within the slot. Actual durations vary. League scoring is the tool’s simple 3/1/0 system, not sport-specific official rules.",
-      "5라운드 총 23경기. 경기장 1곳, 경기당 25분, 라운드 휴식 포함 595분 운영 예시입니다. 자체 점수 또는 시간 제한을 합의하세요. 대진을 진행하기 전에 두 팀이 최종 점수를 확인하게 하세요. 앞 라운드가 모두 끝난 뒤 다음 라운드를 시작하고 라운드 사이 5분을 쉽니다. 교대 시간은 경기 슬롯에 포함해야 하며 실제 소요 시간은 달라집니다. 리그는 도구의 단순 3/1/0 승점이며 종목별 공식 규정이 아닙니다.",
-      "5ラウンドで23試合。会場1面、1試合25分、休憩込み595分の計画例。 独自の得点上限か時間制限を決めます。次へ進む前に両チームで最終得点を確認しましょう。 前のラウンド終了後に次へ進み、間に5分休憩します。交代時間も枠内に含めます。実際の時間は変わります。リーグの勝点は簡易的な3/1/0で、競技別の公式規則ではありません。",
-      "23 partidos en 5 rondas. Ejemplo: 1 zonas, partidos de 25 minutos y 595 minutos con pausas. Acordad un límite local de puntos o tiempo. Ambos equipos deben confirmar el resultado antes de avanzar. Cada ronda termina antes de iniciar la siguiente, con cinco minutos de pausa. El cambio debe caber en el turno; la duración real varía. La liga usa el sistema simple 3/1/0 de la herramienta, no reglas oficiales del deporte."
+      "23 matches in 5 rounds. Example: 2 playing areas, 25-minute matches, 320 minutes including round breaks. Agree on a local points or time cap. Ask both teams to confirm the final score before advancing the bracket. The plan assumes each round finishes before the next begins, with five-minute round breaks. Changeovers must fit within the slot. Actual durations vary. League scoring is the tool’s simple 3/1/0 system, not sport-specific official rules.",
+      "5라운드 총 23경기. 경기장 2곳, 경기당 25분, 라운드 휴식 포함 320분 운영 예시입니다. 자체 점수 또는 시간 제한을 합의하세요. 대진을 진행하기 전에 두 팀이 최종 점수를 확인하게 하세요. 앞 라운드가 모두 끝난 뒤 다음 라운드를 시작하고 라운드 사이 5분을 쉽니다. 교대 시간은 경기 슬롯에 포함해야 하며 실제 소요 시간은 달라집니다. 리그는 도구의 단순 3/1/0 승점이며 종목별 공식 규정이 아닙니다.",
+      "5ラウンドで23試合。会場2面、1試合25分、休憩込み320分の計画例。 独自の得点上限か時間制限を決めます。次へ進む前に両チームで最終得点を確認しましょう。 前のラウンド終了後に次へ進み、間に5分休憩します。交代時間も枠内に含めます。実際の時間は変わります。リーグの勝点は簡易的な3/1/0で、競技別の公式規則ではありません。",
+      "23 partidos en 5 rondas. Ejemplo: 2 zonas, partidos de 25 minutos y 320 minutos con pausas. Acordad un límite local de puntos o tiempo. Ambos equipos deben confirmar el resultado antes de avanzar. Cada ronda termina antes de iniciar la siguiente, con cinco minutos de pausa. El cambio debe caber en el turno; la duración real varía. La liga usa el sistema simple 3/1/0 de la herramienta, no reglas oficiales del deporte."
     ],
     "mode": "knockout",
     "count": 24,
     "plan": {
-      "courts": 1,
+      "courts": 2,
       "matchMinutes": 25,
       "breakMinutes": 5,
-      "totalMinutes": 595,
+      "totalMinutes": 320,
       "roundMatches": [
         8,
         8,
@@ -5214,16 +5214,16 @@ export const activityExpansion = [
       "Amistoso de ultimate · 8 todos contra todos"
     ],
     "desc": [
-      "28 matches in 7 rounds. Example: 1 playing areas, 25-minute matches, 730 minutes including round breaks.",
-      "7라운드 총 28경기. 경기장 1곳, 경기당 25분, 라운드 휴식 포함 730분 운영 예시입니다.",
-      "7ラウンドで28試合。会場1面、1試合25分、休憩込み730分の計画例。",
-      "28 partidos en 7 rondas. Ejemplo: 1 zonas, partidos de 25 minutos y 730 minutos con pausas."
+      "28 matches in 7 rounds. Example: one round per weekly session on 1 playing area, about 105 minutes per round including a break — a 7-week league, not a single day.",
+      "7라운드 총 28경기. 경기장 1곳에서 라운드당 휴식 포함 약 105분씩, 주 1라운드 7주 리그 운영 예시입니다. 하루 일정으로 몰아서 하지 마세요.",
+      "7ラウンドで28試合。会場1面で1ラウンド休憩込み約105分、週1ラウンドの7週間リーグとしての計画例です。1日で終える日程ではありません。",
+      "28 partidos en 7 rondas. Ejemplo: una ronda por semana en 1 zona, unos 105 minutos por ronda con pausa: una liga de 7 semanas, no un solo día."
     ],
     "guide": [
-      "28 matches in 7 rounds. Example: 1 playing areas, 25-minute matches, 730 minutes including round breaks. Agree on a local points or time cap. Ask both teams to confirm the final score before advancing the bracket. The plan assumes each round finishes before the next begins, with five-minute round breaks. Changeovers must fit within the slot. Actual durations vary. League scoring is the tool’s simple 3/1/0 system, not sport-specific official rules.",
-      "7라운드 총 28경기. 경기장 1곳, 경기당 25분, 라운드 휴식 포함 730분 운영 예시입니다. 자체 점수 또는 시간 제한을 합의하세요. 대진을 진행하기 전에 두 팀이 최종 점수를 확인하게 하세요. 앞 라운드가 모두 끝난 뒤 다음 라운드를 시작하고 라운드 사이 5분을 쉽니다. 교대 시간은 경기 슬롯에 포함해야 하며 실제 소요 시간은 달라집니다. 리그는 도구의 단순 3/1/0 승점이며 종목별 공식 규정이 아닙니다.",
-      "7ラウンドで28試合。会場1面、1試合25分、休憩込み730分の計画例。 独自の得点上限か時間制限を決めます。次へ進む前に両チームで最終得点を確認しましょう。 前のラウンド終了後に次へ進み、間に5分休憩します。交代時間も枠内に含めます。実際の時間は変わります。リーグの勝点は簡易的な3/1/0で、競技別の公式規則ではありません。",
-      "28 partidos en 7 rondas. Ejemplo: 1 zonas, partidos de 25 minutos y 730 minutos con pausas. Acordad un límite local de puntos o tiempo. Ambos equipos deben confirmar el resultado antes de avanzar. Cada ronda termina antes de iniciar la siguiente, con cinco minutos de pausa. El cambio debe caber en el turno; la duración real varía. La liga usa el sistema simple 3/1/0 de la herramienta, no reglas oficiales del deporte."
+      "28 matches in 7 rounds. Example: one round per weekly session on 1 playing area, about 105 minutes per round including a break — a 7-week league, not a single day. Agree on a local points or time cap. Ask both teams to confirm the final score before advancing the bracket. The plan assumes each round finishes before the next begins, with five-minute round breaks. Changeovers must fit within the slot. Actual durations vary. League scoring is the tool’s simple 3/1/0 system, not sport-specific official rules.",
+      "7라운드 총 28경기. 경기장 1곳에서 라운드당 휴식 포함 약 105분씩, 주 1라운드 7주 리그 운영 예시입니다. 하루 일정으로 몰아서 하지 마세요. 자체 점수 또는 시간 제한을 합의하세요. 대진을 진행하기 전에 두 팀이 최종 점수를 확인하게 하세요. 앞 라운드가 모두 끝난 뒤 다음 라운드를 시작하고 라운드 사이 5분을 쉽니다. 교대 시간은 경기 슬롯에 포함해야 하며 실제 소요 시간은 달라집니다. 리그는 도구의 단순 3/1/0 승점이며 종목별 공식 규정이 아닙니다.",
+      "7ラウンドで28試合。会場1面で1ラウンド休憩込み約105分、週1ラウンドの7週間リーグとしての計画例です。1日で終える日程ではありません。 独自の得点上限か時間制限を決めます。次へ進む前に両チームで最終得点を確認しましょう。 前のラウンド終了後に次へ進み、間に5分休憩します。交代時間も枠内に含めます。実際の時間は変わります。リーグの勝点は簡易的な3/1/0で、競技別の公式規則ではありません。",
+      "28 partidos en 7 rondas. Ejemplo: una ronda por semana en 1 zona, unos 105 minutos por ronda con pausa: una liga de 7 semanas, no un solo día. Acordad un límite local de puntos o tiempo. Ambos equipos deben confirmar el resultado antes de avanzar. Cada ronda termina antes de iniciar la siguiente, con cinco minutos de pausa. El cambio debe caber en el turno; la duración real varía. La liga usa el sistema simple 3/1/0 de la herramienta, no reglas oficiales del deporte."
     ],
     "mode": "league",
     "count": 8,
@@ -5252,16 +5252,16 @@ export const activityExpansion = [
       "Amistoso de ultimate · 12 todos contra todos"
     ],
     "desc": [
-      "66 matches in 11 rounds. Example: 1 playing areas, 25-minute matches, 1700 minutes including round breaks.",
-      "11라운드 총 66경기. 경기장 1곳, 경기당 25분, 라운드 휴식 포함 1700분 운영 예시입니다.",
-      "11ラウンドで66試合。会場1面、1試合25分、休憩込み1700分の計画例。",
-      "66 partidos en 11 rondas. Ejemplo: 1 zonas, partidos de 25 minutos y 1700 minutos con pausas."
+      "66 matches in 11 rounds. Example: one round per weekly session on 1 playing area, about 155 minutes per round including a break — an 11-week league, not a single day.",
+      "11라운드 총 66경기. 경기장 1곳에서 라운드당 휴식 포함 약 155분씩, 주 1라운드 11주 리그 운영 예시입니다. 하루 일정으로 몰아서 하지 마세요.",
+      "11ラウンドで66試合。会場1面で1ラウンド休憩込み約155分、週1ラウンドの11週間リーグとしての計画例です。1日で終える日程ではありません。",
+      "66 partidos en 11 rondas. Ejemplo: una ronda por semana en 1 zona, unos 155 minutos por ronda con pausa: una liga de 11 semanas, no un solo día."
     ],
     "guide": [
-      "66 matches in 11 rounds. Example: 1 playing areas, 25-minute matches, 1700 minutes including round breaks. Agree on a local points or time cap. Ask both teams to confirm the final score before advancing the bracket. The plan assumes each round finishes before the next begins, with five-minute round breaks. Changeovers must fit within the slot. Actual durations vary. League scoring is the tool’s simple 3/1/0 system, not sport-specific official rules.",
-      "11라운드 총 66경기. 경기장 1곳, 경기당 25분, 라운드 휴식 포함 1700분 운영 예시입니다. 자체 점수 또는 시간 제한을 합의하세요. 대진을 진행하기 전에 두 팀이 최종 점수를 확인하게 하세요. 앞 라운드가 모두 끝난 뒤 다음 라운드를 시작하고 라운드 사이 5분을 쉽니다. 교대 시간은 경기 슬롯에 포함해야 하며 실제 소요 시간은 달라집니다. 리그는 도구의 단순 3/1/0 승점이며 종목별 공식 규정이 아닙니다.",
-      "11ラウンドで66試合。会場1面、1試合25分、休憩込み1700分の計画例。 独自の得点上限か時間制限を決めます。次へ進む前に両チームで最終得点を確認しましょう。 前のラウンド終了後に次へ進み、間に5分休憩します。交代時間も枠内に含めます。実際の時間は変わります。リーグの勝点は簡易的な3/1/0で、競技別の公式規則ではありません。",
-      "66 partidos en 11 rondas. Ejemplo: 1 zonas, partidos de 25 minutos y 1700 minutos con pausas. Acordad un límite local de puntos o tiempo. Ambos equipos deben confirmar el resultado antes de avanzar. Cada ronda termina antes de iniciar la siguiente, con cinco minutos de pausa. El cambio debe caber en el turno; la duración real varía. La liga usa el sistema simple 3/1/0 de la herramienta, no reglas oficiales del deporte."
+      "66 matches in 11 rounds. Example: one round per weekly session on 1 playing area, about 155 minutes per round including a break — an 11-week league, not a single day. Agree on a local points or time cap. Ask both teams to confirm the final score before advancing the bracket. The plan assumes each round finishes before the next begins, with five-minute round breaks. Changeovers must fit within the slot. Actual durations vary. League scoring is the tool’s simple 3/1/0 system, not sport-specific official rules.",
+      "11라운드 총 66경기. 경기장 1곳에서 라운드당 휴식 포함 약 155분씩, 주 1라운드 11주 리그 운영 예시입니다. 하루 일정으로 몰아서 하지 마세요. 자체 점수 또는 시간 제한을 합의하세요. 대진을 진행하기 전에 두 팀이 최종 점수를 확인하게 하세요. 앞 라운드가 모두 끝난 뒤 다음 라운드를 시작하고 라운드 사이 5분을 쉽니다. 교대 시간은 경기 슬롯에 포함해야 하며 실제 소요 시간은 달라집니다. 리그는 도구의 단순 3/1/0 승점이며 종목별 공식 규정이 아닙니다.",
+      "11ラウンドで66試合。会場1面で1ラウンド休憩込み約155分、週1ラウンドの11週間リーグとしての計画例です。1日で終える日程ではありません。 独自の得点上限か時間制限を決めます。次へ進む前に両チームで最終得点を確認しましょう。 前のラウンド終了後に次へ進み、間に5分休憩します。交代時間も枠内に含めます。実際の時間は変わります。リーグの勝点は簡易的な3/1/0で、競技別の公式規則ではありません。",
+      "66 partidos en 11 rondas. Ejemplo: una ronda por semana en 1 zona, unos 155 minutos por ronda con pausa: una liga de 11 semanas, no un solo día. Acordad un límite local de puntos o tiempo. Ambos equipos deben confirmar el resultado antes de avanzar. Cada ronda termina antes de iniciar la siguiente, con cinco minutos de pausa. El cambio debe caber en el turno; la duración real varía. La liga usa el sistema simple 3/1/0 de la herramienta, no reglas oficiales del deporte."
     ],
     "mode": "league",
     "count": 12,
@@ -5403,16 +5403,16 @@ export const activityExpansion = [
       "Encuentro de balón prisionero · 12 todos contra todos"
     ],
     "desc": [
-      "66 matches in 11 rounds. Example: 1 playing areas, 12-minute matches, 842 minutes including round breaks.",
-      "11라운드 총 66경기. 경기장 1곳, 경기당 12분, 라운드 휴식 포함 842분 운영 예시입니다.",
-      "11ラウンドで66試合。会場1面、1試合12分、休憩込み842分の計画例。",
-      "66 partidos en 11 rondas. Ejemplo: 1 zonas, partidos de 12 minutos y 842 minutos con pausas."
+      "66 matches in 11 rounds. Example: one round per weekly session on 1 playing area, about 77 minutes per round including a break — an 11-week league, not a single day.",
+      "11라운드 총 66경기. 경기장 1곳에서 라운드당 휴식 포함 약 77분씩, 주 1라운드 11주 리그 운영 예시입니다. 하루 일정으로 몰아서 하지 마세요.",
+      "11ラウンドで66試合。会場1面で1ラウンド休憩込み約77分、週1ラウンドの11週間リーグとしての計画例です。1日で終える日程ではありません。",
+      "66 partidos en 11 rondas. Ejemplo: una ronda por semana en 1 zona, unos 77 minutos por ronda con pausa: una liga de 11 semanas, no un solo día."
     ],
     "guide": [
-      "66 matches in 11 rounds. Example: 1 playing areas, 12-minute matches, 842 minutes including round breaks. Publish the local rules and give every team the same explanation. Build in a pause to reset the court between rounds. The plan assumes each round finishes before the next begins, with five-minute round breaks. Changeovers must fit within the slot. Actual durations vary. League scoring is the tool’s simple 3/1/0 system, not sport-specific official rules.",
-      "11라운드 총 66경기. 경기장 1곳, 경기당 12분, 라운드 휴식 포함 842분 운영 예시입니다. 자체 규칙을 공지하고 모든 팀에 같은 설명을 제공하세요. 라운드 사이 코트 정리 시간을 두세요. 앞 라운드가 모두 끝난 뒤 다음 라운드를 시작하고 라운드 사이 5분을 쉽니다. 교대 시간은 경기 슬롯에 포함해야 하며 실제 소요 시간은 달라집니다. 리그는 도구의 단순 3/1/0 승점이며 종목별 공식 규정이 아닙니다.",
-      "11ラウンドで66試合。会場1面、1試合12分、休憩込み842分の計画例。 独自のルールを全チームへ同じように説明します。ラウンド間にコートを整える時間を設けます。 前のラウンド終了後に次へ進み、間に5分休憩します。交代時間も枠内に含めます。実際の時間は変わります。リーグの勝点は簡易的な3/1/0で、競技別の公式規則ではありません。",
-      "66 partidos en 11 rondas. Ejemplo: 1 zonas, partidos de 12 minutos y 842 minutos con pausas. Publica las reglas locales para todos por igual. Deja una pausa para preparar la pista entre rondas. Cada ronda termina antes de iniciar la siguiente, con cinco minutos de pausa. El cambio debe caber en el turno; la duración real varía. La liga usa el sistema simple 3/1/0 de la herramienta, no reglas oficiales del deporte."
+      "66 matches in 11 rounds. Example: one round per weekly session on 1 playing area, about 77 minutes per round including a break — an 11-week league, not a single day. Publish the local rules and give every team the same explanation. Build in a pause to reset the court between rounds. The plan assumes each round finishes before the next begins, with five-minute round breaks. Changeovers must fit within the slot. Actual durations vary. League scoring is the tool’s simple 3/1/0 system, not sport-specific official rules.",
+      "11라운드 총 66경기. 경기장 1곳에서 라운드당 휴식 포함 약 77분씩, 주 1라운드 11주 리그 운영 예시입니다. 하루 일정으로 몰아서 하지 마세요. 자체 규칙을 공지하고 모든 팀에 같은 설명을 제공하세요. 라운드 사이 코트 정리 시간을 두세요. 앞 라운드가 모두 끝난 뒤 다음 라운드를 시작하고 라운드 사이 5분을 쉽니다. 교대 시간은 경기 슬롯에 포함해야 하며 실제 소요 시간은 달라집니다. 리그는 도구의 단순 3/1/0 승점이며 종목별 공식 규정이 아닙니다.",
+      "11ラウンドで66試合。会場1面で1ラウンド休憩込み約77分、週1ラウンドの11週間リーグとしての計画例です。1日で終える日程ではありません。 独自のルールを全チームへ同じように説明します。ラウンド間にコートを整える時間を設けます。 前のラウンド終了後に次へ進み、間に5分休憩します。交代時間も枠内に含めます。実際の時間は変わります。リーグの勝点は簡易的な3/1/0で、競技別の公式規則ではありません。",
+      "66 partidos en 11 rondas. Ejemplo: una ronda por semana en 1 zona, unos 77 minutos por ronda con pausa: una liga de 11 semanas, no un solo día. Publica las reglas locales para todos por igual. Deja una pausa para preparar la pista entre rondas. Cada ronda termina antes de iniciar la siguiente, con cinco minutos de pausa. El cambio debe caber en el turno; la duración real varía. La liga usa el sistema simple 3/1/0 de la herramienta, no reglas oficiales del deporte."
     ],
     "mode": "league",
     "count": 12,
@@ -5554,24 +5554,24 @@ export const activityExpansion = [
       "Club de ajedrez rápido · 12 todos contra todos"
     ],
     "desc": [
-      "66 matches in 11 rounds. Example: 4 playing areas, 20-minute matches, 490 minutes including round breaks.",
-      "11라운드 총 66경기. 경기장 4곳, 경기당 20분, 라운드 휴식 포함 490분 운영 예시입니다.",
-      "11ラウンドで66試合。会場4面、1試合20分、休憩込み490分の計画例。",
-      "66 partidos en 11 rondas. Ejemplo: 4 zonas, partidos de 20 minutos y 490 minutos con pausas."
+      "66 matches in 11 rounds. Example: 6 playing areas, 20-minute matches, 270 minutes including round breaks.",
+      "11라운드 총 66경기. 경기장 6곳, 경기당 20분, 라운드 휴식 포함 270분 운영 예시입니다.",
+      "11ラウンドで66試合。会場6面、1試合20分、休憩込み270分の計画例。",
+      "66 partidos en 11 rondas. Ejemplo: 6 zonas, partidos de 20 minutos y 270 minutos con pausas."
     ],
     "guide": [
-      "66 matches in 11 rounds. Example: 4 playing areas, 20-minute matches, 490 minutes including round breaks. This is a knockout or round-robin template, not Swiss pairing. Agree on clock settings and how to handle draws in knockout rounds. The plan assumes each round finishes before the next begins, with five-minute round breaks. Changeovers must fit within the slot. Actual durations vary. League scoring is the tool’s simple 3/1/0 system, not sport-specific official rules.",
-      "11라운드 총 66경기. 경기장 4곳, 경기당 20분, 라운드 휴식 포함 490분 운영 예시입니다. 스위스 방식이 아닌 토너먼트 또는 풀리그 양식입니다. 시계 설정과 토너먼트 무승부 처리 방법을 합의하세요. 앞 라운드가 모두 끝난 뒤 다음 라운드를 시작하고 라운드 사이 5분을 쉽니다. 교대 시간은 경기 슬롯에 포함해야 하며 실제 소요 시간은 달라집니다. 리그는 도구의 단순 3/1/0 승점이며 종목별 공식 규정이 아닙니다.",
-      "11ラウンドで66試合。会場4面、1試合20分、休憩込み490分の計画例。 スイス式ではなく勝ち抜き戦か総当たりです。持ち時間と勝ち抜き戦の引き分け処理を決めます。 前のラウンド終了後に次へ進み、間に5分休憩します。交代時間も枠内に含めます。実際の時間は変わります。リーグの勝点は簡易的な3/1/0で、競技別の公式規則ではありません。",
-      "66 partidos en 11 rondas. Ejemplo: 4 zonas, partidos de 20 minutos y 490 minutos con pausas. Es eliminación o todos contra todos, no sistema suizo. Acordad el reloj y cómo resolver tablas en eliminatorias. Cada ronda termina antes de iniciar la siguiente, con cinco minutos de pausa. El cambio debe caber en el turno; la duración real varía. La liga usa el sistema simple 3/1/0 de la herramienta, no reglas oficiales del deporte."
+      "66 matches in 11 rounds. Example: 6 playing areas, 20-minute matches, 270 minutes including round breaks. This is a knockout or round-robin template, not Swiss pairing. Agree on clock settings and how to handle draws in knockout rounds. The plan assumes each round finishes before the next begins, with five-minute round breaks. Changeovers must fit within the slot. Actual durations vary. League scoring is the tool’s simple 3/1/0 system, not sport-specific official rules.",
+      "11라운드 총 66경기. 경기장 6곳, 경기당 20분, 라운드 휴식 포함 270분 운영 예시입니다. 스위스 방식이 아닌 토너먼트 또는 풀리그 양식입니다. 시계 설정과 토너먼트 무승부 처리 방법을 합의하세요. 앞 라운드가 모두 끝난 뒤 다음 라운드를 시작하고 라운드 사이 5분을 쉽니다. 교대 시간은 경기 슬롯에 포함해야 하며 실제 소요 시간은 달라집니다. 리그는 도구의 단순 3/1/0 승점이며 종목별 공식 규정이 아닙니다.",
+      "11ラウンドで66試合。会場6面、1試合20分、休憩込み270分の計画例。 スイス式ではなく勝ち抜き戦か総当たりです。持ち時間と勝ち抜き戦の引き分け処理を決めます。 前のラウンド終了後に次へ進み、間に5分休憩します。交代時間も枠内に含めます。実際の時間は変わります。リーグの勝点は簡易的な3/1/0で、競技別の公式規則ではありません。",
+      "66 partidos en 11 rondas. Ejemplo: 6 zonas, partidos de 20 minutos y 270 minutos con pausas. Es eliminación o todos contra todos, no sistema suizo. Acordad el reloj y cómo resolver tablas en eliminatorias. Cada ronda termina antes de iniciar la siguiente, con cinco minutos de pausa. El cambio debe caber en el turno; la duración real varía. La liga usa el sistema simple 3/1/0 de la herramienta, no reglas oficiales del deporte."
     ],
     "mode": "league",
     "count": 12,
     "plan": {
-      "courts": 4,
+      "courts": 6,
       "matchMinutes": 20,
       "breakMinutes": 5,
-      "totalMinutes": 490,
+      "totalMinutes": 270,
       "roundMatches": [
         6,
         6,
@@ -5856,24 +5856,24 @@ export const activityExpansion = [
       "Club de go inicial · 12 todos contra todos"
     ],
     "desc": [
-      "66 matches in 11 rounds. Example: 4 playing areas, 25-minute matches, 600 minutes including round breaks.",
-      "11라운드 총 66경기. 경기장 4곳, 경기당 25분, 라운드 휴식 포함 600분 운영 예시입니다.",
-      "11ラウンドで66試合。会場4面、1試合25分、休憩込み600分の計画例。",
-      "66 partidos en 11 rondas. Ejemplo: 4 zonas, partidos de 25 minutos y 600 minutos con pausas."
+      "66 matches in 11 rounds. Example: 6 playing areas, 25-minute matches, 325 minutes including round breaks.",
+      "11라운드 총 66경기. 경기장 6곳, 경기당 25분, 라운드 휴식 포함 325분 운영 예시입니다.",
+      "11ラウンドで66試合。会場6面、1試合25分、休憩込み325分の計画例。",
+      "66 partidos en 11 rondas. Ejemplo: 6 zonas, partidos de 25 minutos y 325 minutos con pausas."
     ],
     "guide": [
-      "66 matches in 11 rounds. Example: 4 playing areas, 25-minute matches, 600 minutes including round breaks. Agree on board size and scoring method before play. This tool does not calculate territory, handicap stones or tie-break systems. The plan assumes each round finishes before the next begins, with five-minute round breaks. Changeovers must fit within the slot. Actual durations vary. League scoring is the tool’s simple 3/1/0 system, not sport-specific official rules.",
-      "11라운드 총 66경기. 경기장 4곳, 경기당 25분, 라운드 휴식 포함 600분 운영 예시입니다. 시작 전에 바둑판 크기와 계가 방식을 합의하세요. 집 계산, 접바둑 돌, 동률 규정은 이 도구가 계산하지 않습니다. 앞 라운드가 모두 끝난 뒤 다음 라운드를 시작하고 라운드 사이 5분을 쉽니다. 교대 시간은 경기 슬롯에 포함해야 하며 실제 소요 시간은 달라집니다. 리그는 도구의 단순 3/1/0 승점이며 종목별 공식 규정이 아닙니다.",
-      "11ラウンドで66試合。会場4面、1試合25分、休憩込み600分の計画例。 盤の大きさと得点方法を事前に決めます。地や置き石、同点順位の計算はこのツールでは行いません。 前のラウンド終了後に次へ進み、間に5分休憩します。交代時間も枠内に含めます。実際の時間は変わります。リーグの勝点は簡易的な3/1/0で、競技別の公式規則ではありません。",
-      "66 partidos en 11 rondas. Ejemplo: 4 zonas, partidos de 25 minutos y 600 minutos con pausas. Acordad tamaño del tablero y puntuación. La herramienta no calcula territorio, hándicap ni desempates especiales. Cada ronda termina antes de iniciar la siguiente, con cinco minutos de pausa. El cambio debe caber en el turno; la duración real varía. La liga usa el sistema simple 3/1/0 de la herramienta, no reglas oficiales del deporte."
+      "66 matches in 11 rounds. Example: 6 playing areas, 25-minute matches, 325 minutes including round breaks. Agree on board size and scoring method before play. This tool does not calculate territory, handicap stones or tie-break systems. The plan assumes each round finishes before the next begins, with five-minute round breaks. Changeovers must fit within the slot. Actual durations vary. League scoring is the tool’s simple 3/1/0 system, not sport-specific official rules.",
+      "11라운드 총 66경기. 경기장 6곳, 경기당 25분, 라운드 휴식 포함 325분 운영 예시입니다. 시작 전에 바둑판 크기와 계가 방식을 합의하세요. 집 계산, 접바둑 돌, 동률 규정은 이 도구가 계산하지 않습니다. 앞 라운드가 모두 끝난 뒤 다음 라운드를 시작하고 라운드 사이 5분을 쉽니다. 교대 시간은 경기 슬롯에 포함해야 하며 실제 소요 시간은 달라집니다. 리그는 도구의 단순 3/1/0 승점이며 종목별 공식 규정이 아닙니다.",
+      "11ラウンドで66試合。会場6面、1試合25分、休憩込み325分の計画例。 盤の大きさと得点方法を事前に決めます。地や置き石、同点順位の計算はこのツールでは行いません。 前のラウンド終了後に次へ進み、間に5分休憩します。交代時間も枠内に含めます。実際の時間は変わります。リーグの勝点は簡易的な3/1/0で、競技別の公式規則ではありません。",
+      "66 partidos en 11 rondas. Ejemplo: 6 zonas, partidos de 25 minutos y 325 minutos con pausas. Acordad tamaño del tablero y puntuación. La herramienta no calcula territorio, hándicap ni desempates especiales. Cada ronda termina antes de iniciar la siguiente, con cinco minutos de pausa. El cambio debe caber en el turno; la duración real varía. La liga usa el sistema simple 3/1/0 de la herramienta, no reglas oficiales del deporte."
     ],
     "mode": "league",
     "count": 12,
     "plan": {
-      "courts": 4,
+      "courts": 6,
       "matchMinutes": 25,
       "breakMinutes": 5,
-      "totalMinutes": 600,
+      "totalMinutes": 325,
       "roundMatches": [
         6,
         6,
@@ -6762,24 +6762,24 @@ export const activityExpansion = [
       "Parejas de petanca · 12 todos contra todos"
     ],
     "desc": [
-      "66 matches in 11 rounds. Example: 2 playing areas, 30-minute matches, 1040 minutes including round breaks.",
-      "11라운드 총 66경기. 경기장 2곳, 경기당 30분, 라운드 휴식 포함 1040분 운영 예시입니다.",
-      "11ラウンドで66試合。会場2面、1試合30分、休憩込み1040分の計画例。",
-      "66 partidos en 11 rondas. Ejemplo: 2 zonas, partidos de 30 minutos y 1040 minutos con pausas."
+      "66 matches in 11 rounds. Example: 6 playing areas, 30-minute matches, 380 minutes including round breaks.",
+      "11라운드 총 66경기. 경기장 6곳, 경기당 30분, 라운드 휴식 포함 380분 운영 예시입니다.",
+      "11ラウンドで66試合。会場6面、1試合30分、休憩込み380分の計画例。",
+      "66 partidos en 11 rondas. Ejemplo: 6 zonas, partidos de 30 minutos y 380 minutos con pausas."
     ],
     "guide": [
-      "66 matches in 11 rounds. Example: 2 playing areas, 30-minute matches, 1040 minutes including round breaks. Use one entry for each pair and label the playing lanes. Allow time to collect equipment before the next round. The plan assumes each round finishes before the next begins, with five-minute round breaks. Changeovers must fit within the slot. Actual durations vary. League scoring is the tool’s simple 3/1/0 system, not sport-specific official rules.",
-      "11라운드 총 66경기. 경기장 2곳, 경기당 30분, 라운드 휴식 포함 1040분 운영 예시입니다. 조마다 한 항목을 사용하고 경기 구역을 표시하세요. 다음 라운드 전에 장비를 모을 시간을 두세요. 앞 라운드가 모두 끝난 뒤 다음 라운드를 시작하고 라운드 사이 5분을 쉽니다. 교대 시간은 경기 슬롯에 포함해야 하며 실제 소요 시간은 달라집니다. 리그는 도구의 단순 3/1/0 승점이며 종목별 공식 규정이 아닙니다.",
-      "11ラウンドで66試合。会場2面、1試合30分、休憩込み1040分の計画例。 ペアごとに1項目を使い、レーンを表示します。次のラウンド前に道具を集める時間を取りましょう。 前のラウンド終了後に次へ進み、間に5分休憩します。交代時間も枠内に含めます。実際の時間は変わります。リーグの勝点は簡易的な3/1/0で、競技別の公式規則ではありません。",
-      "66 partidos en 11 rondas. Ejemplo: 2 zonas, partidos de 30 minutos y 1040 minutos con pausas. Introduce una entrada por pareja y señala las pistas. Deja tiempo para recoger material entre rondas. Cada ronda termina antes de iniciar la siguiente, con cinco minutos de pausa. El cambio debe caber en el turno; la duración real varía. La liga usa el sistema simple 3/1/0 de la herramienta, no reglas oficiales del deporte."
+      "66 matches in 11 rounds. Example: 6 playing areas, 30-minute matches, 380 minutes including round breaks. Use one entry for each pair and label the playing lanes. Allow time to collect equipment before the next round. The plan assumes each round finishes before the next begins, with five-minute round breaks. Changeovers must fit within the slot. Actual durations vary. League scoring is the tool’s simple 3/1/0 system, not sport-specific official rules.",
+      "11라운드 총 66경기. 경기장 6곳, 경기당 30분, 라운드 휴식 포함 380분 운영 예시입니다. 조마다 한 항목을 사용하고 경기 구역을 표시하세요. 다음 라운드 전에 장비를 모을 시간을 두세요. 앞 라운드가 모두 끝난 뒤 다음 라운드를 시작하고 라운드 사이 5분을 쉽니다. 교대 시간은 경기 슬롯에 포함해야 하며 실제 소요 시간은 달라집니다. 리그는 도구의 단순 3/1/0 승점이며 종목별 공식 규정이 아닙니다.",
+      "11ラウンドで66試合。会場6面、1試合30分、休憩込み380分の計画例。 ペアごとに1項目を使い、レーンを表示します。次のラウンド前に道具を集める時間を取りましょう。 前のラウンド終了後に次へ進み、間に5分休憩します。交代時間も枠内に含めます。実際の時間は変わります。リーグの勝点は簡易的な3/1/0で、競技別の公式規則ではありません。",
+      "66 partidos en 11 rondas. Ejemplo: 6 zonas, partidos de 30 minutos y 380 minutos con pausas. Introduce una entrada por pareja y señala las pistas. Deja tiempo para recoger material entre rondas. Cada ronda termina antes de iniciar la siguiente, con cinco minutos de pausa. El cambio debe caber en el turno; la duración real varía. La liga usa el sistema simple 3/1/0 de la herramienta, no reglas oficiales del deporte."
     ],
     "mode": "league",
     "count": 12,
     "plan": {
-      "courts": 2,
+      "courts": 6,
       "matchMinutes": 30,
       "breakMinutes": 5,
-      "totalMinutes": 1040,
+      "totalMinutes": 380,
       "roundMatches": [
         6,
         6,
@@ -6913,24 +6913,24 @@ export const activityExpansion = [
       "Encuentro de bochas · 12 todos contra todos"
     ],
     "desc": [
-      "66 matches in 11 rounds. Example: 2 playing areas, 25-minute matches, 875 minutes including round breaks.",
-      "11라운드 총 66경기. 경기장 2곳, 경기당 25분, 라운드 휴식 포함 875분 운영 예시입니다.",
-      "11ラウンドで66試合。会場2面、1試合25分、休憩込み875分の計画例。",
-      "66 partidos en 11 rondas. Ejemplo: 2 zonas, partidos de 25 minutos y 875 minutos con pausas."
+      "66 matches in 11 rounds. Example: 6 playing areas, 25-minute matches, 325 minutes including round breaks.",
+      "11라운드 총 66경기. 경기장 6곳, 경기당 25분, 라운드 휴식 포함 325분 운영 예시입니다.",
+      "11ラウンドで66試合。会場6面、1試合25分、休憩込み325分の計画例。",
+      "66 partidos en 11 rondas. Ejemplo: 6 zonas, partidos de 25 minutos y 325 minutos con pausas."
     ],
     "guide": [
-      "66 matches in 11 rounds. Example: 2 playing areas, 25-minute matches, 875 minutes including round breaks. Agree on the local game format and measurement procedure. Record confirmed scores only after both sides agree. The plan assumes each round finishes before the next begins, with five-minute round breaks. Changeovers must fit within the slot. Actual durations vary. League scoring is the tool’s simple 3/1/0 system, not sport-specific official rules.",
-      "11라운드 총 66경기. 경기장 2곳, 경기당 25분, 라운드 휴식 포함 875분 운영 예시입니다. 자체 경기 방식과 거리 측정 절차를 합의하세요. 양쪽이 동의한 점수만 기록하세요. 앞 라운드가 모두 끝난 뒤 다음 라운드를 시작하고 라운드 사이 5분을 쉽니다. 교대 시간은 경기 슬롯에 포함해야 하며 실제 소요 시간은 달라집니다. 리그는 도구의 단순 3/1/0 승점이며 종목별 공식 규정이 아닙니다.",
-      "11ラウンドで66試合。会場2面、1試合25分、休憩込み875分の計画例。 独自の形式と測定手順を決めます。双方が同意した得点だけを入力します。 前のラウンド終了後に次へ進み、間に5分休憩します。交代時間も枠内に含めます。実際の時間は変わります。リーグの勝点は簡易的な3/1/0で、競技別の公式規則ではありません。",
-      "66 partidos en 11 rondas. Ejemplo: 2 zonas, partidos de 25 minutos y 875 minutos con pausas. Acordad el formato y cómo medir. Registra los puntos después de la confirmación de ambas partes. Cada ronda termina antes de iniciar la siguiente, con cinco minutos de pausa. El cambio debe caber en el turno; la duración real varía. La liga usa el sistema simple 3/1/0 de la herramienta, no reglas oficiales del deporte."
+      "66 matches in 11 rounds. Example: 6 playing areas, 25-minute matches, 325 minutes including round breaks. Agree on the local game format and measurement procedure. Record confirmed scores only after both sides agree. The plan assumes each round finishes before the next begins, with five-minute round breaks. Changeovers must fit within the slot. Actual durations vary. League scoring is the tool’s simple 3/1/0 system, not sport-specific official rules.",
+      "11라운드 총 66경기. 경기장 6곳, 경기당 25분, 라운드 휴식 포함 325분 운영 예시입니다. 자체 경기 방식과 거리 측정 절차를 합의하세요. 양쪽이 동의한 점수만 기록하세요. 앞 라운드가 모두 끝난 뒤 다음 라운드를 시작하고 라운드 사이 5분을 쉽니다. 교대 시간은 경기 슬롯에 포함해야 하며 실제 소요 시간은 달라집니다. 리그는 도구의 단순 3/1/0 승점이며 종목별 공식 규정이 아닙니다.",
+      "11ラウンドで66試合。会場6面、1試合25分、休憩込み325分の計画例。 独自の形式と測定手順を決めます。双方が同意した得点だけを入力します。 前のラウンド終了後に次へ進み、間に5分休憩します。交代時間も枠内に含めます。実際の時間は変わります。リーグの勝点は簡易的な3/1/0で、競技別の公式規則ではありません。",
+      "66 partidos en 11 rondas. Ejemplo: 6 zonas, partidos de 25 minutos y 325 minutos con pausas. Acordad el formato y cómo medir. Registra los puntos después de la confirmación de ambas partes. Cada ronda termina antes de iniciar la siguiente, con cinco minutos de pausa. El cambio debe caber en el turno; la duración real varía. La liga usa el sistema simple 3/1/0 de la herramienta, no reglas oficiales del deporte."
     ],
     "mode": "league",
     "count": 12,
     "plan": {
-      "courts": 2,
+      "courts": 6,
       "matchMinutes": 25,
       "breakMinutes": 5,
-      "totalMinutes": 875,
+      "totalMinutes": 325,
       "roundMatches": [
         6,
         6,
@@ -7064,24 +7064,24 @@ export const activityExpansion = [
       "Parejas de cornhole · 12 todos contra todos"
     ],
     "desc": [
-      "66 matches in 11 rounds. Example: 2 playing areas, 15-minute matches, 545 minutes including round breaks.",
-      "11라운드 총 66경기. 경기장 2곳, 경기당 15분, 라운드 휴식 포함 545분 운영 예시입니다.",
-      "11ラウンドで66試合。会場2面、1試合15分、休憩込み545分の計画例。",
-      "66 partidos en 11 rondas. Ejemplo: 2 zonas, partidos de 15 minutos y 545 minutos con pausas."
+      "66 matches in 11 rounds. Example: 3 playing areas, 15-minute matches, 380 minutes including round breaks.",
+      "11라운드 총 66경기. 경기장 3곳, 경기당 15분, 라운드 휴식 포함 380분 운영 예시입니다.",
+      "11ラウンドで66試合。会場3面、1試合15分、休憩込み380分の計画例。",
+      "66 partidos en 11 rondas. Ejemplo: 3 zonas, partidos de 15 minutos y 380 minutos con pausas."
     ],
     "guide": [
-      "66 matches in 11 rounds. Example: 2 playing areas, 15-minute matches, 545 minutes including round breaks. Enter fixed pairs and agree on the scoring convention. Leave a clear changeover between matches. The plan assumes each round finishes before the next begins, with five-minute round breaks. Changeovers must fit within the slot. Actual durations vary. League scoring is the tool’s simple 3/1/0 system, not sport-specific official rules.",
-      "11라운드 총 66경기. 경기장 2곳, 경기당 15분, 라운드 휴식 포함 545분 운영 예시입니다. 고정된 조와 점수 방식을 정하세요. 경기 사이 교대 시간을 분명히 두세요. 앞 라운드가 모두 끝난 뒤 다음 라운드를 시작하고 라운드 사이 5분을 쉽니다. 교대 시간은 경기 슬롯에 포함해야 하며 실제 소요 시간은 달라집니다. 리그는 도구의 단순 3/1/0 승점이며 종목별 공식 규정이 아닙니다.",
-      "11ラウンドで66試合。会場2面、1試合15分、休憩込み545分の計画例。 固定ペアと得点方式を決めます。試合間の交代時間を確保しましょう。 前のラウンド終了後に次へ進み、間に5分休憩します。交代時間も枠内に含めます。実際の時間は変わります。リーグの勝点は簡易的な3/1/0で、競技別の公式規則ではありません。",
-      "66 partidos en 11 rondas. Ejemplo: 2 zonas, partidos de 15 minutos y 545 minutos con pausas. Introduce parejas fijas y acuerda la puntuación. Deja tiempo para cambiar de jugadores. Cada ronda termina antes de iniciar la siguiente, con cinco minutos de pausa. El cambio debe caber en el turno; la duración real varía. La liga usa el sistema simple 3/1/0 de la herramienta, no reglas oficiales del deporte."
+      "66 matches in 11 rounds. Example: 3 playing areas, 15-minute matches, 380 minutes including round breaks. Enter fixed pairs and agree on the scoring convention. Leave a clear changeover between matches. The plan assumes each round finishes before the next begins, with five-minute round breaks. Changeovers must fit within the slot. Actual durations vary. League scoring is the tool’s simple 3/1/0 system, not sport-specific official rules.",
+      "11라운드 총 66경기. 경기장 3곳, 경기당 15분, 라운드 휴식 포함 380분 운영 예시입니다. 고정된 조와 점수 방식을 정하세요. 경기 사이 교대 시간을 분명히 두세요. 앞 라운드가 모두 끝난 뒤 다음 라운드를 시작하고 라운드 사이 5분을 쉽니다. 교대 시간은 경기 슬롯에 포함해야 하며 실제 소요 시간은 달라집니다. 리그는 도구의 단순 3/1/0 승점이며 종목별 공식 규정이 아닙니다.",
+      "11ラウンドで66試合。会場3面、1試合15分、休憩込み380分の計画例。 固定ペアと得点方式を決めます。試合間の交代時間を確保しましょう。 前のラウンド終了後に次へ進み、間に5分休憩します。交代時間も枠内に含めます。実際の時間は変わります。リーグの勝点は簡易的な3/1/0で、競技別の公式規則ではありません。",
+      "66 partidos en 11 rondas. Ejemplo: 3 zonas, partidos de 15 minutos y 380 minutos con pausas. Introduce parejas fijas y acuerda la puntuación. Deja tiempo para cambiar de jugadores. Cada ronda termina antes de iniciar la siguiente, con cinco minutos de pausa. El cambio debe caber en el turno; la duración real varía. La liga usa el sistema simple 3/1/0 de la herramienta, no reglas oficiales del deporte."
     ],
     "mode": "league",
     "count": 12,
     "plan": {
-      "courts": 2,
+      "courts": 3,
       "matchMinutes": 15,
       "breakMinutes": 5,
-      "totalMinutes": 545,
+      "totalMinutes": 380,
       "roundMatches": [
         6,
         6,
@@ -7366,24 +7366,24 @@ export const activityExpansion = [
       "Duelo de equipos de puzles · 12 todos contra todos"
     ],
     "desc": [
-      "66 matches in 11 rounds. Example: 2 playing areas, 20-minute matches, 710 minutes including round breaks.",
-      "11라운드 총 66경기. 경기장 2곳, 경기당 20분, 라운드 휴식 포함 710분 운영 예시입니다.",
-      "11ラウンドで66試合。会場2面、1試合20分、休憩込み710分の計画例。",
-      "66 partidos en 11 rondas. Ejemplo: 2 zonas, partidos de 20 minutos y 710 minutos con pausas."
+      "66 matches in 11 rounds. Example: 6 playing areas, 20-minute matches, 270 minutes including round breaks.",
+      "11라운드 총 66경기. 경기장 6곳, 경기당 20분, 라운드 휴식 포함 270분 운영 예시입니다.",
+      "11ラウンドで66試合。会場6面、1試合20分、休憩込み270分の計画例。",
+      "66 partidos en 11 rondas. Ejemplo: 6 zonas, partidos de 20 minutos y 270 minutos con pausas."
     ],
     "guide": [
-      "66 matches in 11 rounds. Example: 2 playing areas, 20-minute matches, 710 minutes including round breaks. Give teams equivalent puzzle sets and the same time limit. Record an agreed numeric result rather than private answer sheets. The plan assumes each round finishes before the next begins, with five-minute round breaks. Changeovers must fit within the slot. Actual durations vary. League scoring is the tool’s simple 3/1/0 system, not sport-specific official rules.",
-      "11라운드 총 66경기. 경기장 2곳, 경기당 20분, 라운드 휴식 포함 710분 운영 예시입니다. 같은 난도의 퍼즐과 같은 제한 시간을 제공하세요. 개인 답안지 대신 합의한 숫자 결과를 기록하세요. 앞 라운드가 모두 끝난 뒤 다음 라운드를 시작하고 라운드 사이 5분을 쉽니다. 교대 시간은 경기 슬롯에 포함해야 하며 실제 소요 시간은 달라집니다. 리그는 도구의 단순 3/1/0 승점이며 종목별 공식 규정이 아닙니다.",
-      "11ラウンドで66試合。会場2面、1試合20分、休憩込み710分の計画例。 同程度のパズルと同じ制限時間を用意します。個人の解答用紙ではなく、合意した数値結果を記録します。 前のラウンド終了後に次へ進み、間に5分休憩します。交代時間も枠内に含めます。実際の時間は変わります。リーグの勝点は簡易的な3/1/0で、競技別の公式規則ではありません。",
-      "66 partidos en 11 rondas. Ejemplo: 2 zonas, partidos de 20 minutos y 710 minutos con pausas. Ofrece puzles equivalentes y el mismo tiempo. Registra un resultado numérico acordado, no hojas privadas. Cada ronda termina antes de iniciar la siguiente, con cinco minutos de pausa. El cambio debe caber en el turno; la duración real varía. La liga usa el sistema simple 3/1/0 de la herramienta, no reglas oficiales del deporte."
+      "66 matches in 11 rounds. Example: 6 playing areas, 20-minute matches, 270 minutes including round breaks. Give teams equivalent puzzle sets and the same time limit. Record an agreed numeric result rather than private answer sheets. The plan assumes each round finishes before the next begins, with five-minute round breaks. Changeovers must fit within the slot. Actual durations vary. League scoring is the tool’s simple 3/1/0 system, not sport-specific official rules.",
+      "11라운드 총 66경기. 경기장 6곳, 경기당 20분, 라운드 휴식 포함 270분 운영 예시입니다. 같은 난도의 퍼즐과 같은 제한 시간을 제공하세요. 개인 답안지 대신 합의한 숫자 결과를 기록하세요. 앞 라운드가 모두 끝난 뒤 다음 라운드를 시작하고 라운드 사이 5분을 쉽니다. 교대 시간은 경기 슬롯에 포함해야 하며 실제 소요 시간은 달라집니다. 리그는 도구의 단순 3/1/0 승점이며 종목별 공식 규정이 아닙니다.",
+      "11ラウンドで66試合。会場6面、1試合20分、休憩込み270分の計画例。 同程度のパズルと同じ制限時間を用意します。個人の解答用紙ではなく、合意した数値結果を記録します。 前のラウンド終了後に次へ進み、間に5分休憩します。交代時間も枠内に含めます。実際の時間は変わります。リーグの勝点は簡易的な3/1/0で、競技別の公式規則ではありません。",
+      "66 partidos en 11 rondas. Ejemplo: 6 zonas, partidos de 20 minutos y 270 minutos con pausas. Ofrece puzles equivalentes y el mismo tiempo. Registra un resultado numérico acordado, no hojas privadas. Cada ronda termina antes de iniciar la siguiente, con cinco minutos de pausa. El cambio debe caber en el turno; la duración real varía. La liga usa el sistema simple 3/1/0 de la herramienta, no reglas oficiales del deporte."
     ],
     "mode": "league",
     "count": 12,
     "plan": {
-      "courts": 2,
+      "courts": 6,
       "matchMinutes": 20,
       "breakMinutes": 5,
-      "totalMinutes": 710,
+      "totalMinutes": 270,
       "roundMatches": [
         6,
         6,

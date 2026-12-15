@@ -4,11 +4,11 @@ import { activityExpansion } from '../scripts/activity-expansion.mjs';
 import { presets } from '../src/content.js';
 import { expandedPresets } from '../scripts/catalog.mjs';
 import { entries, elimination, roundRobin } from '../src/core.js';
-test('200 expansion activities in four languages, 300 total without slug or payload duplicates',()=>{
+test('200 expansion activities in four languages, 304 total without slug or payload duplicates',()=>{
  const kind='bracket';
  const all=[...presets[kind],...expandedPresets[kind]];
- assert.equal(activityExpansion.length,200); assert.equal(all.length,300);
- assert.equal(new Set(all.map(p=>p.slug)).size,300);
+ assert.equal(activityExpansion.length,200); assert.equal(all.length,304);
+ assert.equal(new Set(all.map(p=>p.slug)).size,304);
  for(let lang=0;lang<4;lang++){
   assert.equal(new Set(activityExpansion.map(p=>p.title[lang])).size,200);
   if(kind==='type')assert.equal(new Set(activityExpansion.map(p=>p.text[lang])).size,200);
@@ -28,4 +28,21 @@ test('200 expansion activities in four languages, 300 total without slug or payl
   assert.equal(p.plan.totalMinutes,p.plan.roundMatches.reduce((n,m)=>n+Math.ceil(m/p.plan.courts)*p.plan.matchMinutes,0)+(p.plan.roundMatches.length-1)*p.plan.breakMinutes);
   assert.ok(rounds.length>0);
  }
+});
+
+test('club presets cover 32 knockout and 16 league with consistent plans',()=>{
+ const slugs=['table-tennis-club-32-knockout','badminton-club-32-knockout','table-tennis-club-16-league','badminton-club-16-league'];
+ for(const slug of slugs){
+  const p=expandedPresets.bracket.find(x=>x.slug===slug);
+  assert.ok(p,slug);
+  assert.equal(p.plan.totalMinutes,p.plan.roundMatches.reduce((n,m)=>n+Math.ceil(m/p.plan.courts)*p.plan.matchMinutes,0)+(p.plan.roundMatches.length-1)*p.plan.breakMinutes);
+  assert.equal(p.plan.roundMatches.reduce((a,b)=>a+b,0),p.mode==='league'?p.count*(p.count-1)/2:p.count-1);
+ }
+});
+
+test('no preset presents an unrealistic single-session minute total',()=>{
+ const all=[...presets.bracket,...expandedPresets.bracket];
+ for(const p of all) for(const field of ['desc','guide']) for(const text of p[field]||[])
+  for(const m of text.matchAll(/(\d+)\s*(?:minutes|분|分|minutos)/g))
+   assert.ok(Number(m[1])<=480,`${p.slug}: ${m[0]}`);
 });
