@@ -579,6 +579,36 @@ export const presets = {
       ],
       { mode: "league", count: 4 },
     ),
+    P(
+      "christmas-movie-bracket",
+      [
+        "Best Christmas movie bracket (16 movies)",
+        "크리스마스 영화 월드컵·최고의 크리스마스 영화 대진표",
+        "クリスマス映画トーナメント（16作品）",
+        "Torneo de la mejor película de Navidad (16 películas)",
+      ],
+      [
+        "Vote head-to-head through 16 Christmas movies and crown your group's favorite.",
+        "크리스마스 영화 16편을 1대1로 겨뤄 우리 모임의 최고 크리스마스 영화를 뽑아요.",
+        "クリスマス映画16作品を対決させ、みんなのお気に入りを決めましょう。",
+        "Enfrenta 16 películas navideñas y corona la favorita de tu grupo.",
+      ],
+      {
+        count: 16,
+        list: [
+          ["Home Alone", "Elf", "The Grinch", "The Polar Express", "Love Actually", "Die Hard", "A Christmas Carol", "It's a Wonderful Life", "Miracle on 34th Street", "The Holiday", "Frozen", "Klaus", "Arthur Christmas", "Christmas Vacation", "White Christmas", "Rudolph the Red-Nosed Reindeer"],
+          ["나 홀로 집에", "엘프", "그린치", "폴라 익스프레스", "러브 액츄얼리", "다이 하드", "크리스마스 캐럴", "멋진 인생", "34번가의 기적", "로맨틱 홀리데이", "겨울왕국", "클라우스", "아더 크리스마스", "크리스마스 대소동", "화이트 크리스마스", "루돌프 사슴코"],
+          ["ホーム・アローン", "エルフ", "グリンチ", "ポーラー・エクスプレス", "ラブ・アクチュアリー", "ダイ・ハード", "クリスマス・キャロル", "素晴らしき哉、人生!", "三十四丁目の奇蹟", "ホリデイ", "アナと雪の女王", "クロース", "アーサー・クリスマスの大冒険", "クリスマス・バケーション", "ホワイト・クリスマス", "赤鼻のトナカイ ルドルフ"],
+          ["Solo en casa", "Elf", "El Grinch", "El expreso polar", "Love Actually", "Jungla de cristal", "Cuento de Navidad", "¡Qué bello es vivir!", "Milagro en la calle 34", "The Holiday", "Frozen", "Klaus", "Arthur Christmas", "Vacaciones de Navidad", "Navidad blanca", "Rodolfo, el reno de la nariz roja"],
+        ],
+        guide: [
+          "Sixteen Christmas movies start in a four-round knockout: eight first-round votes, then quarterfinals, semifinals and a final. For each matchup, let the group vote and record the winner as a 1–0 score so it advances. Keep the list order to seed your favorites, or shuffle before generating for a surprise draw. Swap in your own family or classroom favorites by editing the entries; any 16 titles work the same way. When a champion is crowned, download the result card or share the bracket link in your group chat and let everyone argue with the result.",
+          "크리스마스 영화 16편이 4라운드 토너먼트로 겨룹니다. 1라운드 8경기부터 8강·4강·결승까지, 대진마다 모임에서 투표하고 이긴 영화에 1-0 점수를 기록하면 다음 라운드로 올라갑니다. 목록 순서를 그대로 두면 좋아하는 영화 순으로 시드가 정해지고, 대진표 생성 전에 섞으면 예상 밖의 대진이 나옵니다. 가족·학급 취향에 맞게 영화 제목을 바꿔 넣어도 되며 16편이면 같은 방식으로 진행됩니다. 우승 영화가 정해지면 결과 카드를 내려받거나 대진표 링크를 단톡방에 공유해 다 같이 결과를 두고 이야기해 보세요.",
+          "クリスマス映画16作品が4ラウンドの勝ち抜き戦で対決します。1回戦8試合から準々決勝・準決勝・決勝まで、各対戦でみんなで投票し、勝った映画に1-0のスコアを記録すると次へ進みます。リストの順番のままならお気に入り順のシードになり、生成前にシャッフルすると意外な組み合わせになります。家族やクラスの好みに合わせてタイトルを入れ替えても、16作品なら同じように進められます。優勝が決まったら結果カードをダウンロードしたり、対戦表のリンクをグループチャットで共有して盛り上がりましょう。",
+          "Dieciséis películas navideñas compiten en cuatro rondas: ocho votaciones iniciales, cuartos, semifinales y final. En cada duelo, el grupo vota y registras la ganadora con un 1–0 para que avance. Mantén el orden para sembrar tus favoritas o mezcla antes de generar para un cuadro sorpresa. Sustituye los títulos por los favoritos de tu familia o clase; con 16 funciona igual. Al coronar a la campeona, descarga la tarjeta de resultados o comparte el enlace en tu chat de grupo.",
+        ],
+      },
+    ),
   ],
 };
 export const paragraphs = {

@@ -77,6 +77,7 @@ const content = {
   },
   "bracket": {
     "paths": [
+      "christmas-movie-bracket",
       "8-team",
       "16-team",
       "round-robin",
