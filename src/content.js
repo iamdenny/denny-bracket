@@ -609,6 +609,36 @@ export const presets = {
         ],
       },
     ),
+    P(
+      "new-year-party-games-bracket",
+      [
+        "Best New Year party game bracket (16 games)",
+        "새해 파티 게임 월드컵·연말연시 모임 게임 대진표",
+        "新年パーティーゲームトーナメント（16種）",
+        "Torneo del mejor juego de fiesta de Año Nuevo (16 juegos)",
+      ],
+      [
+        "Vote head-to-head through 16 party games and pick the one your New Year group plays first.",
+        "파티 게임 16종을 1대1로 겨뤄 새해 모임에서 가장 먼저 할 게임을 뽑아요.",
+        "パーティーゲーム16種を対決させ、新年の集まりで最初に遊ぶゲームを決めましょう。",
+        "Enfrenta 16 juegos de fiesta y elige cuál jugará primero tu grupo en Año Nuevo.",
+      ],
+      {
+        count: 16,
+        list: [
+          ["Charades", "Pictionary", "Bingo", "Musical Chairs", "Treasure Hunt", "Two Truths and a Lie", "Balloon Pop Race", "Minute to Win It", "Quiz Bowl", "Board Game Night", "Karaoke Battle", "Photo Scavenger Hunt", "Pass the Parcel", "Limbo", "Cup Stacking", "Resolution Guessing Game"],
+          ["몸으로 말해요", "그림 퀴즈", "빙고", "의자 뺏기", "보물찾기", "진실 둘 거짓 하나", "풍선 터뜨리기 경주", "1분 챌린지", "퀴즈 대결", "보드게임 나이트", "노래방 배틀", "사진 보물찾기", "선물 돌리기", "림보", "컵 쌓기", "새해 다짐 맞히기"],
+          ["ジェスチャーゲーム", "お絵かきクイズ", "ビンゴ", "椅子取りゲーム", "宝探し", "二つの真実と一つの嘘", "風船割りレース", "1分チャレンジ", "クイズ対決", "ボードゲーム大会", "カラオケバトル", "写真宝探し", "プレゼント回し", "リンボー", "カップ積み", "新年の抱負当てゲーム"],
+          ["Mímica", "Pictionary", "Bingo", "Sillas musicales", "Búsqueda del tesoro", "Dos verdades y una mentira", "Carrera de globos", "Retos de un minuto", "Concurso de preguntas", "Noche de juegos de mesa", "Batalla de karaoke", "Búsqueda fotográfica", "Pasa el paquete", "Limbo", "Apilar vasos", "Adivina el propósito de Año Nuevo"],
+        ],
+        guide: [
+          "Sixteen party games start in a four-round knockout: eight first-round votes, then quarterfinals, semifinals and a final. For each matchup, let the group vote and record the winner as a 1–0 score so it advances. The champion is the game your New Year party, family gathering or classroom plays first, and the semifinalists make a ready-made backup list for later in the evening. Swap in games your group actually owns by editing the entries; any 16 games work the same way. When a champion is crowned, download the result card or share the bracket link in your group chat so everyone knows what to bring.",
+          "파티 게임 16종이 4라운드 토너먼트로 겨룹니다. 1라운드 8경기부터 8강·4강·결승까지, 대진마다 모임에서 투표하고 이긴 게임에 1-0 점수를 기록하면 다음 라운드로 올라갑니다. 우승 게임은 새해 파티·가족 모임·학급에서 가장 먼저 할 게임이 되고, 4강에 오른 게임들은 그날 저녁 이어서 할 후보 목록이 됩니다. 실제로 준비할 수 있는 게임으로 목록을 바꿔 넣어도 되며 16종이면 같은 방식으로 진행됩니다. 우승 게임이 정해지면 결과 카드를 내려받거나 대진표 링크를 단톡방에 공유해 준비물을 미리 알려 주세요.",
+          "パーティーゲーム16種が4ラウンドの勝ち抜き戦で対決します。1回戦8試合から準々決勝・準決勝・決勝まで、各対戦でみんなで投票し、勝ったゲームに1-0のスコアを記録すると次へ進みます。優勝ゲームは新年パーティーや家族の集まり、クラスで最初に遊ぶゲームになり、準決勝のゲームはその後の候補リストになります。実際に用意できるゲームに入れ替えても、16種なら同じように進められます。優勝が決まったら結果カードをダウンロードしたり、対戦表のリンクをグループチャットで共有して準備物を知らせましょう。",
+          "Dieciséis juegos de fiesta compiten en cuatro rondas: ocho votaciones iniciales, cuartos, semifinales y final. En cada duelo, el grupo vota y registras el ganador con un 1–0 para que avance. El campeón es el juego que tu fiesta de Año Nuevo, reunión familiar o clase jugará primero, y los semifinalistas quedan como lista de reserva para el resto de la noche. Sustituye los juegos por los que tu grupo sí tenga; con 16 funciona igual. Al coronar al campeón, descarga la tarjeta de resultados o comparte el enlace en tu chat de grupo para que todos sepan qué traer.",
+        ],
+      },
+    ),
   ],
 };
 export const paragraphs = {
