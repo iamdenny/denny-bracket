@@ -52,3 +52,34 @@ test("home discovery links the new year party games bracket preset first", () =>
       html.indexOf("christmas-movie-bracket"),
   );
 });
+
+const lunar = presets.bracket.find(
+  (p) => p.slug === "lunar-new-year-traditional-games-bracket",
+);
+
+test("lunar new year traditional games bracket preset exists with 16 games per language", () => {
+  assert.ok(lunar);
+  assert.ok(lunar.title[0].includes("Korean traditional game"));
+  assert.ok(lunar.title[1].includes("전통놀이"));
+  assert.equal(lunar.count, 16);
+  for (const field of [lunar.title, lunar.desc, lunar.guide]) {
+    assert.equal(field.length, 4);
+    assert.ok(field.every((s) => typeof s === "string" && s.trim().length > 0));
+  }
+  assert.equal(lunar.list.length, 4);
+  for (const list of lunar.list) {
+    assert.equal(list.length, 16);
+    assert.equal(new Set(list).size, 16);
+  }
+});
+
+test("home discovery links the lunar new year traditional games bracket preset first", () => {
+  const html = discovery("bracket", "ko", presets.bracket, (p) => `/ko/tools/${p.slug}/`);
+  assert.ok(
+    html.includes('href="/ko/tools/lunar-new-year-traditional-games-bracket/"'),
+  );
+  assert.ok(
+    html.indexOf("lunar-new-year-traditional-games-bracket") <
+      html.indexOf("new-year-party-games-bracket"),
+  );
+});

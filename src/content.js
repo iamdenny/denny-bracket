@@ -639,6 +639,36 @@ export const presets = {
         ],
       },
     ),
+    P(
+      "lunar-new-year-traditional-games-bracket",
+      [
+        "Best Korean traditional game bracket for Lunar New Year (16 games)",
+        "설날 전통놀이 월드컵·최고의 한국 전통놀이 대진표",
+        "韓国の伝統遊びトーナメント（旧正月・16種）",
+        "Torneo del mejor juego tradicional coreano de Año Nuevo Lunar (16 juegos)",
+      ],
+      [
+        "Vote head-to-head through 16 Korean traditional games and pick the one your Lunar New Year gathering plays first.",
+        "한국 전통놀이 16종을 1대1로 겨뤄 설날 모임에서 가장 먼저 할 놀이를 뽑아요.",
+        "韓国の伝統遊び16種を対決させ、旧正月の集まりで最初に遊ぶものを決めましょう。",
+        "Enfrenta 16 juegos tradicionales coreanos y elige cuál jugará primero tu reunión de Año Nuevo Lunar.",
+      ],
+      {
+        count: 16,
+        list: [
+          ["Yutnori (stick game)", "Jegichagi (shuttlecock kicking)", "Tuho (arrow throwing)", "Neolttwigi (seesaw jumping)", "Yeonnalligi (kite flying)", "Paengi (top spinning)", "Gonggi (five stones)", "Ddakji (paper tile flipping)", "Ssireum (Korean wrestling)", "Ganggangsullae (circle dance)", "Juldarigi (tug of war)", "Biseokchigi (stone knocking)", "Gonu (board game)", "Seunggyeongdo (board game)", "Jachigi (stick game)", "Mugunghwa Flower Has Bloomed"],
+          ["윷놀이", "제기차기", "투호", "널뛰기", "연날리기", "팽이치기", "공기놀이", "딱지치기", "씨름", "강강술래", "줄다리기", "비석치기", "고누", "승경도", "자치기", "무궁화꽃이 피었습니다"],
+          ["ユンノリ", "チェギチャギ", "トゥホ（投壺）", "ノルティギ", "ヨンナルリギ（凧揚げ）", "ペンイ（こま回し）", "コンギ", "タクチ", "シルム", "カンカンスルレ", "チュルダリギ（綱引き）", "ビソクチギ", "コヌ", "スンギョンド", "チャチギ", "ムグンファの花が咲きました"],
+          ["Yutnori (juego de palos)", "Jegichagi (volante con el pie)", "Tuho (lanzamiento de flechas)", "Neolttwigi (balancín)", "Yeonnalligi (cometas)", "Paengi (trompo)", "Gonggi (cinco piedras)", "Ddakji (voltear fichas)", "Ssireum (lucha coreana)", "Ganggangsullae (danza en círculo)", "Juldarigi (tira y afloja)", "Biseokchigi (derribar piedras)", "Gonu (juego de tablero)", "Seunggyeongdo (juego de tablero)", "Jachigi (juego de palos)", "La flor Mugunghwa ha florecido"],
+        ],
+        guide: [
+          "Sixteen Korean traditional games start in a four-round knockout: eight first-round votes, then quarterfinals, semifinals and a final. For each matchup, let the family or class vote and record the winner as a 1–0 score so it advances. The champion is the game your Lunar New Year gathering plays first, and the semifinalists make a ready-made list for the rest of the holiday. Swap in games you can actually set up at home or school by editing the entries; any 16 games work the same way. When a champion is crowned, download the result card or share the bracket link in your group chat so everyone knows what to prepare.",
+          "한국 전통놀이 16종이 4라운드 토너먼트로 겨룹니다. 1라운드 8경기부터 8강·4강·결승까지, 대진마다 가족·학급에서 투표하고 이긴 놀이에 1-0 점수를 기록하면 다음 라운드로 올라갑니다. 우승 놀이는 설날 모임에서 가장 먼저 할 놀이가 되고, 4강에 오른 놀이들은 연휴 내내 이어서 할 후보 목록이 됩니다. 집이나 학교에서 실제로 준비할 수 있는 놀이로 목록을 바꿔 넣어도 되며 16종이면 같은 방식으로 진행됩니다. 우승 놀이가 정해지면 결과 카드를 내려받거나 대진표 링크를 단톡방에 공유해 준비물을 미리 알려 주세요.",
+          "韓国の伝統遊び16種が4ラウンドの勝ち抜き戦で対決します。1回戦8試合から準々決勝・準決勝・決勝まで、各対戦で家族やクラスで投票し、勝った遊びに1-0のスコアを記録すると次へ進みます。優勝した遊びは旧正月の集まりで最初に遊ぶものになり、準決勝の遊びは連休中の候補リストになります。家や学校で実際に用意できる遊びに入れ替えても、16種なら同じように進められます。優勝が決まったら結果カードをダウンロードしたり、対戦表のリンクをグループチャットで共有して準備物を知らせましょう。",
+          "Dieciséis juegos tradicionales coreanos compiten en cuatro rondas: ocho votaciones iniciales, cuartos, semifinales y final. En cada duelo, la familia o la clase vota y registras el ganador con un 1–0 para que avance. El campeón es el juego que tu reunión de Año Nuevo Lunar jugará primero, y los semifinalistas quedan como lista para el resto de las fiestas. Sustituye los juegos por los que sí puedas preparar en casa o en la escuela; con 16 funciona igual. Al coronar al campeón, descarga la tarjeta de resultados o comparte el enlace en tu chat de grupo para que todos sepan qué preparar.",
+        ],
+      },
+    ),
   ],
 };
 export const paragraphs = {

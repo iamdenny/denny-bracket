@@ -77,6 +77,7 @@ const content = {
   },
   "bracket": {
     "paths": [
+      "lunar-new-year-traditional-games-bracket",
       "new-year-party-games-bracket",
       "christmas-movie-bracket",
       "8-team",
