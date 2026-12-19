@@ -305,9 +305,19 @@ $("download-card").onclick = () => {
   ctx.fillRect(0, 0, width, height);
   ctx.fillStyle = "#754bce";
   ctx.fillRect(0, 0, width, 14);
+  const cardTitle =
+    document.querySelector("h1")?.textContent?.trim() ||
+    (mode === "league" ? t("league") : t("knockout"));
   ctx.fillStyle = "#292a25";
-  ctx.font = "700 52px sans-serif";
-  ctx.fillText(mode === "league" ? t("league") : t("knockout"), pad, pad + 56);
+  ctx.font = "700 44px sans-serif";
+  let titleText = cardTitle;
+  while (ctx.measureText(titleText).width > width - pad * 2 && titleText.length > 4)
+    titleText = titleText.slice(0, -2);
+  if (titleText !== cardTitle) titleText += "…";
+  ctx.fillText(titleText, pad, pad + 52);
+  ctx.fillStyle = "#754bce";
+  ctx.font = "600 30px sans-serif";
+  ctx.fillText(mode === "league" ? t("league") : t("knockout"), pad, pad + 100);
   ctx.font = "400 34px sans-serif";
   lines.forEach((line, i) => {
     const heading = !line.startsWith(" ") && !/^\d+\./.test(line);
@@ -322,14 +332,32 @@ $("download-card").onclick = () => {
   ctx.fillStyle = "#66685e";
   ctx.font = "400 30px sans-serif";
   ctx.fillText("bracket.iamdenny.com", pad, height - pad + 8);
-  canvas.toBlob((blob) => {
+  canvas.toBlob(async (blob) => {
     if (!blob) return;
+    track("download_card");
+    const pageUrl = location.origin + location.pathname;
+    const file = new File([blob], "denny-bracket-card.png", {
+      type: "image/png",
+    });
+    if (navigator.canShare?.({ files: [file] })) {
+      try {
+        await navigator.share({
+          files: [file],
+          title: cardTitle,
+          text: `${cardTitle}\n${pageUrl}`,
+          url: pageUrl,
+        });
+        status(t("cardSaved"));
+        return;
+      } catch {
+        // Fall through to a plain download when sharing is cancelled/unavailable.
+      }
+    }
     const url = URL.createObjectURL(blob), a = document.createElement("a");
     a.href = url;
     a.download = "denny-bracket-card.png";
     a.click();
     setTimeout(() => URL.revokeObjectURL(url), 1000);
-    track("download_card");
     status(t("cardSaved"));
   }, "image/png");
 };
