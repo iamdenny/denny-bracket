@@ -74,12 +74,15 @@ function cards(lang, full = false, current = null) {
   return `<section class="subsection"><div class="section-title"><h2>${t("pick")}</h2><span>${presets[kind].length}</span></div>${full ? `<label for="catalog-search">${search}</label><input type="search" id="catalog-search" class="catalog-search" autocomplete="off" aria-controls="catalog-grid"><p id="catalog-count" class="small" role="status">${items.length} / ${items.length}</p>` : ""}<div class="cards" ${full ? 'id="catalog-grid"' : ""}>${items.map((p, i) => `<a class="card" href="${local(lang, "tools/" + p.slug + "/")}"><span class="card-icon" aria-hidden="true">${["✳", "↗", "◷", "⌘", "⤢", "≋", "↻", "＋"][i % 8]}</span><h3>${e(L(p.title, lang))}</h3><p>${e(L(p.desc, lang))}</p></a>`).join("")}</div>${full ? "" : `<p><a class="button secondary" href="${local(lang,"explore/")}">${more} (${presets[kind].length}) →</a></p>`}</section>`;
 }
 function presetNotes(lang, p) {
-  if (!p.guide) return "";
+  if (!p.guide && !p.faq) return "";
   const vocabulary = p.vocabulary || p.list;
   const label = {en:"Inside this activity",ko:"이 콘텐츠 활용하기",ja:"このコンテンツの使い方",es:"Cómo aprovechar esta actividad"}[lang];
   const headings={en:["Example round plan","Round","Matches","Time slots","Minutes","Based on the preset participant count; changing the entries does not update this planning table."],ko:["라운드 운영 예시","라운드","경기 수","시간 슬롯","분","기본 참가 인원 기준입니다. 명단을 수정해도 이 계획표는 바뀌지 않습니다."],ja:["ラウンド計画例","ラウンド","試合数","時間枠","分","初期参加数に基づく表です。名簿を変えてもこの表は更新されません。"],es:["Plan de rondas de ejemplo","Ronda","Partidos","Turnos","Minutos","Se basa en el número inicial; cambiar participantes no actualiza esta tabla."]}[lang];
   const plan=p.plan?`<section><h3>${headings[0]}</h3><p>${headings[5]}</p><div class="table-wrap"><table><thead><tr>${headings.slice(1,5).map(x=>`<th scope="col">${x}</th>`).join("")}</tr></thead><tbody>${p.plan.roundMatches.map((n,i)=>`<tr><th scope="row">${i+1}</th><td>${n}</td><td>${Math.ceil(n/p.plan.courts)}</td><td>${Math.ceil(n/p.plan.courts)*p.plan.matchMinutes}</td></tr>`).join("")}</tbody></table></div></section>`:"";
-  return `<article class="article"><h2>${label}</h2><p>${e(L(p.guide,lang))}</p>${plan}${vocabulary ? `<ul class="vocabulary-list">${L(vocabulary,lang).map(word=>`<li>${e(word)}</li>`).join("")}</ul>` : ""}</article>`;
+  const faqLabel = {en:"Frequently asked questions",ko:"자주 묻는 질문",ja:"よくある質問",es:"Preguntas frecuentes"}[lang];
+  const guide = p.guide ? `<article class="article"><h2>${label}</h2><p>${e(L(p.guide,lang))}</p>${plan}${vocabulary ? `<ul class="vocabulary-list">${L(vocabulary,lang).map(word=>`<li>${e(word)}</li>`).join("")}</ul>` : ""}</article>` : "";
+  const faq = p.faq ? `<article class="article"><h2>${faqLabel}</h2>${p.faq.map(([q,a])=>`<h3>${e(L(q,lang))}</h3><p>${e(L(a,lang))}</p>`).join("")}</article>` : "";
+  return guide + faq;
 }
 function how(lang) {
   const t = translator(lang);
@@ -168,6 +171,15 @@ function page(lang, p, title, desc, body, preset = null, noindex = false) {
       browserRequirements: "Requires JavaScript",
       inLanguage: lang,
       offers: { "@type": "Offer", price: "0", priceCurrency: "USD" },
+    });
+  if (preset && preset.faq)
+    graph.push({
+      "@type": "FAQPage",
+      mainEntity: preset.faq.map(([q, a]) => ({
+        "@type": "Question",
+        name: L(q, lang),
+        acceptedAnswer: { "@type": "Answer", text: L(a, lang) },
+      })),
     });
   if (p)
     graph.push({
