@@ -3778,22 +3778,44 @@ export const activityExpansion = [
   {
     "slug": "table-tennis-club-16-knockout",
     "title": [
-      "Table tennis club · 16 knockout",
-      "탁구 모임 · 16 토너먼트",
+      "Table tennis bracket maker · 16-player knockout",
+      "탁구 대진표 만들기 · 16명 토너먼트",
       "卓球クラブ · 16 勝ち抜き戦",
       "Club de tenis de mesa · 16 eliminación"
     ],
     "desc": [
       "15 matches in 4 rounds. Example: 2 playing areas, 12-minute matches, 111 minutes including round breaks.",
-      "4라운드 총 15경기. 경기장 2곳, 경기당 12분, 라운드 휴식 포함 111분 운영 예시입니다.",
+      "탁구 대진표 만들기 무료 도구. 16명 토너먼트 15경기, 탁구대 2대·경기당 12분 기준 약 111분 운영 예시와 점수 기록·공유 링크를 제공합니다.",
       "4ラウンドで15試合。会場2面、1試合12分、休憩込み111分の計画例。",
       "15 partidos en 4 rondas. Ejemplo: 2 zonas, partidos de 12 minutos y 111 minutos con pausas."
     ],
     "guide": [
       "15 matches in 4 rounds. Example: 2 playing areas, 12-minute matches, 111 minutes including round breaks. Number the tables and ask the winner to report the result before leaving. Record games won as the score if that is your agreed format. The plan assumes each round finishes before the next begins, with five-minute round breaks. Changeovers must fit within the slot. Actual durations vary. League scoring is the tool’s simple 3/1/0 system, not sport-specific official rules.",
-      "4라운드 총 15경기. 경기장 2곳, 경기당 12분, 라운드 휴식 포함 111분 운영 예시입니다. 탁구대에 번호를 붙이고 승자가 자리를 떠나기 전에 결과를 알리게 하세요. 합의한 방식이 게임 승수라면 이를 점수로 적으세요. 앞 라운드가 모두 끝난 뒤 다음 라운드를 시작하고 라운드 사이 5분을 쉽니다. 교대 시간은 경기 슬롯에 포함해야 하며 실제 소요 시간은 달라집니다. 리그는 도구의 단순 3/1/0 승점이며 종목별 공식 규정이 아닙니다.",
+      "탁구 모임·동호회 대회 대진표를 가입 없이 바로 만들 수 있습니다. 참가자 이름을 부수·실력 순으로 입력하면 그 순서가 시드가 되어 강한 선수가 초반에 만나지 않게 배치되고, 인원이 2의 거듭제곱이 아니면 상위 시드부터 부전승이 자동 배정됩니다. 4라운드 총 15경기. 탁구대 2대, 경기당 12분, 라운드 휴식 포함 111분 운영 예시입니다. 탁구대에 번호를 붙이고 승자가 자리를 떠나기 전에 결과를 알리게 하세요. 합의한 방식이 게임 승수라면 이를 점수로 적으세요. 앞 라운드가 모두 끝난 뒤 다음 라운드를 시작하고 라운드 사이 5분을 쉽니다. 교대 시간은 경기 슬롯에 포함해야 하며 실제 소요 시간은 달라집니다. 리그는 도구의 단순 3/1/0 승점이며 종목별 공식 규정이 아닙니다.",
       "4ラウンドで15試合。会場2面、1試合12分、休憩込み111分の計画例。 台に番号を付け、勝者は離れる前に結果を報告します。事前に合意した方式なら、勝ったゲーム数を記録します。 前のラウンド終了後に次へ進み、間に5分休憩します。交代時間も枠内に含めます。実際の時間は変わります。リーグの勝点は簡易的な3/1/0で、競技別の公式規則ではありません。",
       "15 partidos en 4 rondas. Ejemplo: 2 zonas, partidos de 12 minutos y 111 minutos con pausas. Numera las mesas y pide al ganador que comunique el resultado. Registra juegos ganados si ese es el formato acordado. Cada ronda termina antes de iniciar la siguiente, con cinco minutos de pausa. El cambio debe caber en el turno; la duración real varía. La liga usa el sistema simple 3/1/0 de la herramienta, no reglas oficiales del deporte."
+    ],
+    "faq": [
+      [
+        ["How many players can join, and what happens with an odd count?", "몇 명까지 참가할 수 있고, 인원이 안 맞으면 어떻게 되나요?", "何名まで参加でき、人数が合わない場合はどうなりますか？", "¿Cuántos jugadores pueden participar y qué pasa si el número no encaja?"],
+        ["Knockout brackets support 2–64 players and round-robin leagues up to 35. If the count is not a power of two, byes are assigned automatically starting from the top seeds, so nobody is left without a place in the bracket.", "토너먼트는 2~64명, 풀리그는 최대 35명까지 만들 수 있습니다. 인원이 2의 거듭제곱이 아니면 상위 시드부터 부전승이 자동 배정되어, 누구도 대진에서 빠지지 않습니다.", "勝ち抜き戦は2〜64名、総当たりリーグは最大35名まで作成できます。人数が2の累乗でない場合は上位シードから不戦勝が自動で割り当てられ、誰も対戦表から外れません。", "La eliminación admite de 2 a 64 jugadores y la liga de todos contra todos hasta 35. Si el número no es potencia de dos, los pases automáticos se asignan empezando por los cabezas de serie principales, así nadie queda fuera del cuadro."]
+      ],
+      [
+        ["How do I seed players by division or skill?", "부수·실력 순으로 시드를 배치하려면 어떻게 하나요?", "級や実力順にシードを配置するにはどうしますか？", "¿Cómo ordeno a los cabezas de serie por división o nivel?"],
+        ["Enter names in order from strongest to weakest (for example by division) and leave the shuffle option off: input order becomes seed order, so top seeds are spread across the bracket and meet only in later rounds. Turn shuffle on instead for a random draw.", "이름을 강한 순(예: 부수 순)으로 입력하고 순서 섞기를 끄면 입력 순서가 그대로 시드가 됩니다. 상위 시드가 대진 곳곳에 분산되어 후반 라운드에서야 만나게 됩니다. 무작위 추첨을 원하면 순서 섞기를 켜세요.", "名前を強い順（例：級順）に入力し、シャッフルをオフにすると、入力順がそのままシードになります。上位シードが対戦表に分散し、後半のラウンドで初めて対戦します。抽選にしたい場合はシャッフルをオンにしてください。", "Introduce los nombres de más fuerte a más débil (por ejemplo, por división) y deja desactivada la opción de mezclar: el orden de entrada se convierte en orden de cabezas de serie, así los principales se reparten por el cuadro y solo se cruzan en rondas finales. Activa la mezcla para un sorteo aleatorio."]
+      ],
+      [
+        ["Can I record scores and see standings?", "점수를 기록하고 순위를 볼 수 있나요?", "スコアを記録して順位を確認できますか？", "¿Puedo registrar resultados y ver la clasificación?"],
+        ["Yes. Enter each match score (for example games won, 3–1) and the winner advances automatically. In league mode the standings table updates with wins, points and score difference as results come in.", "네. 경기마다 점수(예: 게임 승수 3-1)를 입력하면 승자가 자동으로 다음 라운드로 올라갑니다. 풀리그에서는 결과가 쌓일수록 승패·승점·득실 순위가 자동 갱신됩니다.", "はい。各試合のスコア（例：勝ったゲーム数3-1）を入力すると、勝者が自動で次へ進みます。リーグでは結果が入るたびに勝敗・勝点・得失点の順位表が自動更新されます。", "Sí. Introduce el resultado de cada partido (por ejemplo, juegos ganados, 3–1) y el ganador avanza automáticamente. En modo liga, la tabla se actualiza con victorias, puntos y diferencia a medida que entran los resultados."]
+      ],
+      [
+        ["Can I print the bracket or share it with my club?", "대진표를 인쇄하거나 동호회 단톡방에 공유할 수 있나요?", "対戦表を印刷したりクラブに共有できますか？", "¿Puedo imprimir el cuadro o compartirlo con mi club?"],
+        ["Yes. Print the bracket for the venue wall, download a result card image, or copy the share link into your group chat. The link carries a snapshot of the current bracket and scores, so reshare it after big updates.", "네. 대진표를 인쇄해 탁구장에 붙이거나, 결과 카드 이미지를 내려받거나, 공유 링크를 단톡방에 복사해 보낼 수 있습니다. 링크에는 현재 대진과 점수가 담기므로 큰 변동이 있으면 다시 공유해 주세요.", "はい。対戦表を印刷して会場に貼ったり、結果カード画像をダウンロードしたり、共有リンクをグループチャットに送ったりできます。リンクには現在の対戦とスコアが含まれるので、大きな更新後は再共有してください。", "Sí. Imprime el cuadro para el local, descarga una tarjeta de resultados o copia el enlace para tu chat de grupo. El enlace lleva una copia del cuadro y los resultados actuales, así que vuelve a compartirlo tras cambios importantes."]
+      ],
+      [
+        ["Is it free? Do I need to sign up? Can I run group stage plus knockout?", "무료인가요? 가입이 필요한가요? 조별리그 후 토너먼트도 되나요?", "無料ですか？登録は必要ですか？グループリーグ後の決勝トーナメントもできますか？", "¿Es gratis? ¿Necesito registrarme? ¿Puedo hacer fase de grupos más eliminación?"],
+        ["It is free with no sign-up; everything runs in your browser. A combined group-stage-plus-knockout format is not built in yet — run each group as its own round-robin league first, then create a separate knockout bracket with the players who advance.", "무료이고 가입도 필요 없습니다. 전부 브라우저에서 실행됩니다. 조별리그와 토너먼트를 한 번에 잇는 복합 방식은 아직 없습니다. 조별로 풀리그를 먼저 돌린 뒤, 진출자로 토너먼트 대진표를 따로 만들어 주세요.", "無料で登録も不要です。すべてブラウザで動作します。グループリーグと決勝トーナメントを一度につなぐ形式はまだありません。各グループで総当たりを行い、進出者で別途勝ち抜き戦を作成してください。", "Es gratis y sin registro; todo funciona en tu navegador. El formato combinado de grupos más eliminación aún no está integrado: juega cada grupo como su propia liga y después crea un cuadro de eliminación aparte con quienes avancen."]
+      ]
     ],
     "mode": "knockout",
     "count": 16,
