@@ -97,3 +97,21 @@ progress::-moz-progress-bar { background: var(--accent); border-radius: 8px; }
   .round .matches[hidden] { display: flex !important; }
   .round-toggle { display: flex !important; }
 }
+
+/* ===== Apple design layer (2027-01-01) — workspace 최소 오버라이드 ===== */
+.app { box-shadow: 0 4px 24px rgba(0, 0, 0, .06); }
+.app-top { background: var(--paper); }
+.app-top h2 { font-size: 1.0625rem; font-weight: 600; letter-spacing: -.01em; }
+.control-card { background: #f2f2f7; border-radius: 18px; }
+.result-panel { border: 1px solid var(--line); border-radius: 18px; background: #ffffff; }
+.winner-grid li { border-radius: 12px; background: #f2f2f7; }
+.passage { border-radius: 12px; background: #ffffff; }
+progress { background: #e5e5ea; }
+progress::-webkit-progress-bar { background: #e5e5ea; }
+.discovery { border: 1px solid var(--line); border-radius: 18px; background: #ffffff; box-shadow: 0 4px 24px rgba(0, 0, 0, .06); }
+.discovery-links a { border: 1px solid var(--line); border-radius: 12px; }
+.discovery-links a:hover { background: #f2f2f7; }
+.discovery-links a:focus-visible, .discovery summary:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+.discovery details { border-top: 1px solid var(--line); }
+.vocabulary-list li { border-radius: 999px; background: #f2f2f7; }
+@media print { .app, .discovery { box-shadow: none; } }
