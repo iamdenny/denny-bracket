@@ -367,4 +367,16 @@ if (shared) restore(shared);
 else {
   rounds = mode === "league" ? roundRobin(names) : elimination(names);
   render();
+  // Resume guide: a saved tournament on this device should greet returning
+  // organizers instead of hiding behind the restore button at the bottom.
+  try {
+    const saved = JSON.parse(localStorage.getItem("denny-bracket-session-v1") || "null");
+    const count = Array.isArray(saved?.names) ? saved.names.length : 0;
+    if (count >= 2 && $("resume-banner")) {
+      $("resume-body").textContent = t("resumeBody").replace("{count}", String(count));
+      $("resume-banner").hidden = false;
+      $("resume-saved").onclick = () => { $("resume-banner").hidden = true; $("load")?.click(); track("resume_saved_tournament"); };
+      $("resume-dismiss").onclick = () => { $("resume-banner").hidden = true; $("entries")?.focus({ preventScroll: true }); };
+    }
+  } catch {}
 }

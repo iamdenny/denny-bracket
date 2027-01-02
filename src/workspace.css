@@ -115,3 +115,9 @@ progress::-webkit-progress-bar { background: #e5e5ea; }
 .discovery details { border-top: 1px solid var(--line); }
 .vocabulary-list li { border-radius: 999px; background: #f2f2f7; }
 @media print { .app, .discovery { box-shadow: none; } }
+
+.resume-banner { display:flex; justify-content:space-between; align-items:center; gap:12px 20px; flex-wrap:wrap; margin:16px 24px 0; padding:16px 18px; border:1px solid var(--accent); border-radius:16px; background:var(--soft); }
+.resume-banner[hidden] { display:none; }
+.resume-banner p { margin:4px 0 0; }
+@media(max-width:800px){ .resume-banner{ margin:12px 16px 0; } .resume-banner .row{ width:100%; } }
+@media print { .resume-banner { display:none !important; } }

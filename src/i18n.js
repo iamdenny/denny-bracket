@@ -110,6 +110,10 @@ const rows = {
     "この端末に保存しました",
     "Guardado en este dispositivo",
   ],
+  resumeTitle: ["Continue your saved tournament?", "저장한 대회를 이어서 할까요?", "保存した大会を続けますか？", "¿Continuar tu torneo guardado?"],
+  resumeBody: ["A saved bracket with {count} participants is on this device. Resume it, or start fresh below — your saved copy stays until you save again.", "이 기기에 참가자 {count}명의 저장한 대진표가 있어요. 이어서 하거나 아래에서 새로 시작하세요. 다시 저장하기 전까지 저장본은 그대로 남아요.", "この端末に{count}人の保存済み表があります。続けるか、下から新しく始めてください。再度保存するまで保存内容は残ります。", "Hay un cuadro guardado con {count} participantes en este dispositivo. Continúalo o empieza de nuevo abajo; la copia guardada se conserva hasta que guardes otra vez."],
+  resumeButton: ["Resume saved tournament", "저장한 대회 이어하기", "保存した大会を続ける", "Continuar torneo guardado"],
+  resumeDismiss: ["Start fresh", "새로 시작하기", "新しく始める", "Empezar de nuevo"],
   missing: [
     "No saved session yet.",
     "아직 저장한 내용이 없어요.",
